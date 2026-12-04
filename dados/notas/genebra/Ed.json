@@ -1,0 +1,5370 @@
+{
+  "schema": "notas-genebra-v1",
+  "livro": "Ed",
+  "titulo": "Esdras",
+  "fonte": {
+    "titulo": "Bíblia de Estudo de Genebra",
+    "arquivo": "biblia-de-estudo-genebra.pdf",
+    "paginas_pdf": [
+      554,
+      569
+    ],
+    "observacao": "Texto transcrito do PDF fornecido; inconsistências linguísticas da fonte não foram corrigidas por suposição."
+  },
+  "estado_editorial": "revisao_estrutural_lote_2_com_pendencias",
+  "notas": [
+    {
+      "id": "gen-ed-0001",
+      "referencia": "1:1-1:3",
+      "capitulo": 1,
+      "versiculos": [
+        1,
+        2,
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "1:1-1:3",
+      "pagina_original": 554,
+      "remissoes": [],
+      "texto": "As mesmas palavras, com pequenas diferenças, perto de 2 Crônicas. Esdras pega a história da redenção onde Chronicles sai fora.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 554,
+        "rotulo_impresso": "1:1-1:3"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0002",
+      "referencia": "1:1",
+      "capitulo": 1,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "1:1",
+      "pagina_original": 554,
+      "remissoes": [],
+      "texto": "primeiro ano. 538 AC , o primeiro ano do reinado de Ciro. Ele conquistou a Babilônia em outubro de 539 e reinou sobre a Pérsia 550-530. que a palavra do SENHOR ... para que se cumprisse. Jeremias havia profetizado setenta anos de cativeiro na Babilônia ( Jer 25:11-12. ; 29:10 ; ver Dan 9:02. ). Desde 605, quando os primeiros cativos foram deportados, a 538 quando o decreto foi emitido para voltar, é 67 anos. Outras profecias também pode ser vista em ( Jeremias 16:14- 15. ; 27:22 ). O Senhor estava soberanamente levar a efeito a palavra que ele tinha falado mais de meio século antes. o SENHOR . suscitou o espírito Esta frase expressa o tema principal do livro: Deus age soberanamente por meio de agentes humanos responsáveis para realizar Seu plano redentor ( 06:22 ; 07:27 ). Nas palavras deProv. 21:01 , o Senhor dirigiu o espírito de Ciro, como \"um fluxo de água ... ele o inclina para onde ele vai.\"",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 554,
+        "rotulo_impresso": "1:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jer 25:11",
+          "livro": "Jr",
+          "capitulo": 25,
+          "versiculo": 11
+        },
+        {
+          "texto": "Dan 9:02",
+          "livro": "Dn",
+          "capitulo": 9,
+          "versiculo": 2
+        },
+        {
+          "texto": "Jeremias 16:14",
+          "livro": "Jr",
+          "capitulo": 16,
+          "versiculo": 14
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0003",
+      "referencia": "1:2-1:4",
+      "capitulo": 1,
+      "versiculos": [
+        2,
+        3,
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "1:2-1:4",
+      "pagina_original": 555,
+      "remissoes": [],
+      "texto": "O decreto pode ter sido escrito com a ajuda de assessores judeus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 555,
+        "rotulo_impresso": "1:2-1:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0004",
+      "referencia": "1:2",
+      "capitulo": 1,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "1:2",
+      "pagina_original": 555,
+      "remissoes": [],
+      "texto": "O SENHOR , o Deus do céu. Um título que identifica o Senhor como a suprema autoridade e poder ( 05:12 ; 06:09 , 10 ; 07:12 , 21 , 23 ; . Neemias 1:04 , 5 ; 2 : 4 , 20 ;02:18 Dan. , 19 , 37 , 44 ; Jon 1:09. ). me deu ... me encarregou. depoimento de Ciro para a soberania de Deus foi, provavelmente, uma formalidade para ele, uma vez que o Cilindro de Ciro, diz coisas semelhantes sobre outros deuses (1:3 nota). uma casa em Jerusalém. Esta \"casa\" refere-se, em primeiro lugar para o templo, mas no final vai incluir a cidade de Deus e do povo de Deus. A reconstrução da \"casa\" de Deus é um tema dominante em Esdras e Neemias (Introdução: Características e temas).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 555,
+        "rotulo_impresso": "1:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Neemias 1:04",
+          "livro": "Ne",
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0005",
+      "referencia": "1:3",
+      "capitulo": 1,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "1:3",
+      "pagina_original": 555,
+      "remissoes": [],
+      "texto": "Cyrus tratado Israel, da mesma forma como seus outros povos submetidos. Seu propósito era recorrer aos deuses desses povos em seu próprio serviço (observe a motivação de Dario em 06:10 e de Artaxerxes, em 7:23 ). Fins de controle do Senhor, no entanto, é continuar o progresso da redenção. . de todo o Seu povo a comissão de Cyrus é dirigido a todas as pessoas, e não os líderes, expressando o tema principal do livro (Introdução: Características e temas): o povo de Deus como um todo são vitais para a efectuarem plano redentor de Deus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 555,
+        "rotulo_impresso": "1:3"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0006",
+      "referencia": "1:4",
+      "capitulo": 1,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "1:4",
+      "pagina_original": 555,
+      "remissoes": [],
+      "texto": "em qualquer lugar que ele peregrina. Esta frase se refere aos judeus que ficaram na Babilônia e, talvez, para os gentios. ser assistido. no êxodo do Egito, os egípcios enviaram a Israel com os presentes ( Ex. 12:35-36 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 555,
+        "rotulo_impresso": "1:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex. 12:35",
+          "livro": "Ex",
+          "capitulo": 12,
+          "versiculo": 35
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0007",
+      "referencia": "1:5",
+      "capitulo": 1,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "1:5",
+      "pagina_original": 555,
+      "remissoes": [],
+      "texto": "A resposta é descrita em linguagem paralelo com o decreto, enfatizando a resposta imediata das pessoas ao decreto de Ciro, e de Deus que levou.chefes das casas dos pais. Estes foram os patriarcas de famílias. Judá e Benjamin. As duas tribos exiladas pelos babilônios. os sacerdotes e os levitas. Restauração do serviço do templo exigido o seu retorno ( 8:1517 ). Deus tinha mexido. A mesma frase em hebraico como em v 1 . Poder soberano de Deus gerou o decreto ea resposta.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 555,
+        "rotulo_impresso": "1:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0008",
+      "referencia": "1:8",
+      "capitulo": 1,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "1:8",
+      "pagina_original": 555,
+      "remissoes": [],
+      "texto": "Mitredate. Uma autoridade persa. Sesbazar. Identificado por alguns como Zorobabel. No entanto, Sesbazar parece ser uma figura um tanto desconhecido no 5:14-16 , enquanto Zorobabel é bem conhecida ( 5:23 ). Provavelmente Sesbazar era o líder oficial, talvez um persa, designado por Ciro, enquanto Zorobabel era o líder popular.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 555,
+        "rotulo_impresso": "1:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0009",
+      "referencia": "1:9-1:11",
+      "capitulo": 1,
+      "versiculos": [
+        9,
+        10,
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "1:9-1:11",
+      "pagina_original": 555,
+      "remissoes": [],
+      "texto": "O total dos números em vv. 9-10 é 2499, e não 5400 como relatado no v 11 . A razão para esta discrepância não é conhecido. A dificuldade é agravada por não saber exatamente o que as \"bacias\" e \"taças\" eram.A produção destes tesouros deve ter encorajado os espíritos do povo de Deus, uma vez que Jeremias havia profetizado que eles seriam preservados e levados de volta a Jerusalém ( Jer. 27:22 ). O retorno do exílio. Quando Ciro, o persa capturou a Babilônia em 539 aC, o caminho estava aberto para Judá cativo começar o retorno à sua terra natal. O edital de Ciro em 538 aC permitidos exilados judeus não só para voltar a Judá, mas também para reconstruir o templo. Embora houvesse provavelmente várias caravanas de exilados, duas grandes expedições são relatados. A primeira liderada por Sesbazar ocorreu logo após o edital, possivelmente em 537 aC O datre tradicional do segundo retun liderada por Esdras é 458 aC Outras possibilidades são 428 ou 398 aC",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 555,
+        "rotulo_impresso": "1:9-1:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jer. 27:22",
+          "livro": "Jr",
+          "capitulo": 27,
+          "versiculo": 22
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0010",
+      "referencia": "1:11",
+      "capitulo": 1,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "1:11",
+      "pagina_original": 556,
+      "remissoes": [],
+      "texto": "Os exilados voltaram para Jerusalém com os artigos para o templo de acordo com o decreto de Ciro. O Senhor cumpriu Sua promessa de que depois de castigar o Seu povo para quebrar o pacto Ele iria trazê-los de volta para a Terra Prometida ( Deut. 30:1- 5 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 556,
+        "rotulo_impresso": "1:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 30:1",
+          "livro": "Dt",
+          "capitulo": 30,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0011",
+      "referencia": "2:1-2:70",
+      "capitulo": 2,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 18
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 19
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 20
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 21
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 22
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 23
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 24
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 25
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 26
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 27
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 28
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 29
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 30
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 31
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 32
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 33
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 34
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 35
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 36
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 37
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 38
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 39
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 40
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 41
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 42
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 43
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 44
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 45
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 46
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 47
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 48
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 49
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 50
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 51
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 52
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 53
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 54
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 55
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 56
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 57
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 58
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 59
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 60
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 61
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 62
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 63
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 64
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 65
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 66
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 67
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 68
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 69
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 70
+        }
+      ],
+      "titulo": "2:1-2:70",
+      "pagina_original": 556,
+      "remissoes": [],
+      "texto": "Esta lista de exilados que retornaram não pode aparecer teologicamente importante, mas a repetição da mesma lista, com algumas variações, em Neemias. 7 sugeriria o contrário. Em primeiro lugar, o Senhor conhece o seu povo pessoalmente. A relação de aliança entre o Senhor eo Seu povo é um vínculo de amizade íntima. Segundo, as pessoas comuns são vitais para a efectuarem plano redentor de Deus (Introdução: Características e temas). Não são apenas os líderes religiosos e políticos A imagem não pode ser exibida. Talvez o computador não tenha memória suficiente para abrir a imagem ou talvez ela esteja corrompida. Reinicie o computador e abra o arquivo novamente. Se ainda assim aparecer o x vermelho, poderá ser necessário excluir a imagem e inseri-la novamente. importantes na reconstrução da casa de Deus, mas assim são as pessoas comuns. De fato, \"o resto das pessoas\" contribuiu mais para a reconstrução do que \"os chefes das casas dos pais\" eo governador ( Neemias. 7:70-72 ). Em terceiro lugar, a enumeração se assemelha àqueles encontrados em Números e Josué ( Num. 1. ; 26 ; . Js 18 ; 19 ). Como o Senhor formou a comunidade da aliança após o Êxodo do Egito, para que Ele recria-lo após o retorno da Babilônia.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 556,
+        "rotulo_impresso": "2:1-2:70"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Neemias. 7:70",
+          "livro": "Ne",
+          "capitulo": 7,
+          "versiculo": 70
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0012",
+      "referencia": "2:2",
+      "capitulo": 2,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "2:2",
+      "pagina_original": 557,
+      "remissoes": [],
+      "texto": "Zorobabel. Um descendente de David e um neto do rei Joaquim, ele era o líder responsável, que a fundação do templo ( 3:8-10 ). . Jesuá Ele era o sumo sacerdote na época da restauração ( Ag 1:1. ; . Zc 3:1 ). Neemias. Neemias Não é o mesmo que mais tarde supervisionou a reconstrução das muralhas de Jerusalém. Mordecai. Não é o mesmo que Mordecai era primo de Ester.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 557,
+        "rotulo_impresso": "2:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ag 1:1",
+          "livro": "Ag",
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "texto": "Zc 3:1",
+          "livro": "Zc",
+          "capitulo": 3,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0013",
+      "referencia": "2:2-2:35",
+      "capitulo": 2,
+      "versiculos": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 18
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 19
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 20
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 21
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 22
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 23
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 24
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 25
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 26
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 27
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 28
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 29
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 30
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 31
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 32
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 33
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 34
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 35
+        }
+      ],
+      "titulo": "2:2-2:35",
+      "pagina_original": 557,
+      "remissoes": [],
+      "texto": "O primeiro grupo listado é o laicato. A lista está em duas partes: a primeira parte (vv. 3-20 ) dá os nomes de família dos retornados, e parte dois (vv. 21-35 ) enumera suas cidades. Os leigos são mencionados à frente do clero, de acordo com a ênfase em Esdras e Neemias sobre a importância das pessoas comuns na reconstrução do reino (2:1-70 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 557,
+        "rotulo_impresso": "2:2-2:35"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0014",
+      "referencia": "2:36-2:58",
+      "capitulo": 2,
+      "versiculos": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 36
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 37
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 38
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 39
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 40
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 41
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 42
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 43
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 44
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 45
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 46
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 47
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 48
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 49
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 50
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 51
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 52
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 53
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 54
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 55
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 56
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 57
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 58
+        }
+      ],
+      "titulo": "2:36-2:58",
+      "pagina_original": 557,
+      "remissoes": [],
+      "texto": "Os próximos grupos foram oficialmente associada ao serviço do templo: sacerdotes (vv. 36-39 ), os levitas (v. 40 ), cantores (v. 41 ), porteiros (v. 42 ), servidores do templo (vv . 43-54 ), e os servos de Salomão (vv. 55-57 ). Servos de Salomão provavelmente servido no templo, uma vez que eles são contados em conjunto com os servidores do templo em v 58 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 557,
+        "rotulo_impresso": "2:36-2:58"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0015",
+      "referencia": "2:59-2:63",
+      "capitulo": 2,
+      "versiculos": [
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 59
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 60
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 61
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 62
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 63
+        }
+      ],
+      "titulo": "2:59-2:63",
+      "pagina_original": 557,
+      "remissoes": [],
+      "texto": "O último grupo de repatriados é composta por aqueles que não podiam provar que eram israelitas. Mais uma vez, os leigos é listado primeiro (v. 60 ), então os sacerdotes (v. 61 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 557,
+        "rotulo_impresso": "2:59-2:63"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0016",
+      "referencia": "2:62",
+      "capitulo": 2,
+      "versiculos": [
+        62
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 62
+        }
+      ],
+      "titulo": "2:62",
+      "pagina_original": 557,
+      "remissoes": [],
+      "texto": "excluídos ... como impuro. Um homem teve que ser descendente de Arão, a fim de ser um sacerdote ( Ex 29:44. ; . Num 03:03 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 557,
+        "rotulo_impresso": "2:62"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex 29:44",
+          "livro": "Ex",
+          "capitulo": 29,
+          "versiculo": 44
+        },
+        {
+          "texto": "Num 03:03",
+          "livro": "Nm",
+          "capitulo": 3,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0017",
+      "referencia": "2:63",
+      "capitulo": 2,
+      "versiculos": [
+        63
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 63
+        }
+      ],
+      "titulo": "2:63",
+      "pagina_original": 557,
+      "remissoes": [],
+      "texto": "o alimento mais sagrado. Apenas um sacerdote ou um membro da sua família pode comer a parte do sacrifício atribuída aos sacerdotes ( Lv. 22:10 ). Urim e Tumim. Dispositivo para a tomada de decisões ( Ex. 28:30 ), necessário, neste caso, para determinar a ascendência desses sacerdotes.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 557,
+        "rotulo_impresso": "2:63"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Lv. 22:10",
+          "livro": "Lv",
+          "capitulo": 22,
+          "versiculo": 10
+        },
+        {
+          "texto": "Ex. 28:30",
+          "livro": "Ex",
+          "capitulo": 28,
+          "versiculo": 30
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0018",
+      "referencia": "2:64",
+      "capitulo": 2,
+      "versiculos": [
+        64
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 64
+        }
+      ],
+      "titulo": "2:64",
+      "pagina_original": 557,
+      "remissoes": [],
+      "texto": "42360. Este é o mesmo total, como em Neemias. 7:66 . A soma dos valores na lista em Esdras é, entretanto, apenas 29.818, enquanto a soma da lista de Neemias. 7 é 31.089. Alguns grupos podem ter sido contadas sem figurar, ou um erro pode ter ocorrido em copiar manuscritos.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 557,
+        "rotulo_impresso": "2:64"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Neemias. 7:66",
+          "livro": "Ne",
+          "capitulo": 7,
+          "versiculo": 66
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0019",
+      "referencia": "2:68",
+      "capitulo": 2,
+      "versiculos": [
+        68
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 68
+        }
+      ],
+      "titulo": "2:68",
+      "pagina_original": 557,
+      "remissoes": [],
+      "texto": "ofertas voluntárias. O primeiro templo foi construído também com ofertas voluntárias ( 1 Cr.. 29:1-9 ), não com o dízimo. O princípio de dar além do dízimo de boa vontade e de acordo com a capacidade da pessoa ainda está trabalhando na edificação do reino sob a nova aliança ( 2 Coríntios. 08:11 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 557,
+        "rotulo_impresso": "2:68"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Coríntios. 08:11",
+          "livro": "2Co",
+          "capitulo": 8,
+          "versiculo": 11
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0020",
+      "referencia": "2:70",
+      "capitulo": 2,
+      "versiculos": [
+        70
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 70
+        }
+      ],
+      "titulo": "2:70",
+      "pagina_original": 557,
+      "remissoes": [],
+      "texto": "Este verso final fecha a seção por ecoando v 1 . No v 1 que \"veio\" e \"voltou\"; no v 70 eles \"viviam em suas cidades.\" O Senhor havia retornado ao povo da promessa para a Terra da Promessa.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 557,
+        "rotulo_impresso": "2:70"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0021",
+      "referencia": "3:1-6:22",
+      "capitulo": 3,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 18
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 19
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 20
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 21
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 22
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 23
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 24
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 18
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 19
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 20
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 21
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 22
+        }
+      ],
+      "titulo": "3:1-6:22",
+      "pagina_original": 558,
+      "remissoes": [],
+      "texto": "O povo reconstruir o altar, retomar os sacrifícios ( 3:1-6 ), e depois reconstruir o templo em si ( 3:07-6:22 ). Estimulado pelos profetas Ageu e Zacarias ( 5:12 ) e abençoado por Deus ( 05:05 ), eles conseguem, apesar da oposição dos povos ao seu redor (cap. 4 ) eo governador da \"província Além da Rio, \"( 05:03-06:12 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 558,
+        "rotulo_impresso": "3:1-6:22"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0022",
+      "referencia": "3:1",
+      "capitulo": 3,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "3:1",
+      "pagina_original": 558,
+      "remissoes": [],
+      "texto": "do sétimo mês. Este foi Tishri (setembro-outubro), o mês da Festa dos Tabernáculos ( Lv. 23:33-44 ). O desejo de celebrar esta festa ( 3:04 ), sem dúvida, desde que o estímulo necessário para reconstruir o altar.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 558,
+        "rotulo_impresso": "3:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Lv. 23:33",
+          "livro": "Lv",
+          "capitulo": 23,
+          "versiculo": 33
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0023",
+      "referencia": "3:2",
+      "capitulo": 3,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "3:2",
+      "pagina_original": 558,
+      "remissoes": [],
+      "texto": "holocaustos. holocaustos foram as ofertas primárias ( Lev. 1 ), mas os outros também estão em vista (v. 5 ). O holocausto foi a base contínua sobre a qual um povo pecador pode viver na presença de um Deus santo ( Ex. 29:42 ), olhando para a frente, como fez com o sacrifício de Cristo, como o sacrifício final que traz os pecadores à presença de Deus ( Heb. 10:19-20 ). como está escrito. A palavra escrita é um poderoso instrumento usado por Deus para realizar Seu plano redentor.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 558,
+        "rotulo_impresso": "3:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex. 29:42",
+          "livro": "Ex",
+          "capitulo": 29,
+          "versiculo": 42
+        },
+        {
+          "texto": "Heb. 10:19",
+          "livro": "Hb",
+          "capitulo": 10,
+          "versiculo": 19
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0024",
+      "referencia": "3:3",
+      "capitulo": 3,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "3:3",
+      "pagina_original": 558,
+      "remissoes": [],
+      "texto": "medo era sobre eles. Eles tiveram a coragem de construir o altar e colocar a fundação do templo. Mas sua coragem em breve ser testado ( 4:4-5 ), eo trabalho seria interrompido ( 04:24 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 558,
+        "rotulo_impresso": "3:3"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0025",
+      "referencia": "3:4-3:6",
+      "capitulo": 3,
+      "versiculos": [
+        4,
+        5,
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "3:4-3:6",
+      "pagina_original": 558,
+      "remissoes": [],
+      "texto": "Não só foi a Festa dos Tabernáculos celebrada, mas todo o sistema sacrificial foi colocado em movimento, porque os sacrifícios eram uma parte de manter a relação de aliança ( Heb. 9:22 ). Tão importante foram os sacrifícios que foram iniciados antes do templo em si estava acabado.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 558,
+        "rotulo_impresso": "3:4-3:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Heb. 9:22",
+          "livro": "Hb",
+          "capitulo": 9,
+          "versiculo": 22
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0026",
+      "referencia": "3:7",
+      "capitulo": 3,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "3:7",
+      "pagina_original": 558,
+      "remissoes": [],
+      "texto": "As provisões foram feitas imediatamente para começar a reconstruir o templo. A linguagem do v 7 recorda os materiais reunidos para o templo de Salomão ( 1 Crônicas 22:2-4. ; . 2 Cr 2:8-16 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 558,
+        "rotulo_impresso": "3:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Crônicas 22:2",
+          "livro": "1Cr",
+          "capitulo": 22,
+          "versiculo": 2
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0027",
+      "referencia": "3:8",
+      "capitulo": 3,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "3:8",
+      "pagina_original": 558,
+      "remissoes": [],
+      "texto": "o segundo ano. 536 AC do segundo mês. Este é Ziv (ou Iyar, abril-maio), a mesma época do ano que Salomão começou a construir o templo original ( 2 Cr. 03:02 ). para supervisionar a obra da casa do SENHOR . Esta frase é praticamente idêntico ao da linguagem utilizada sobre o templo de Salomão ( 1 Cr.. 23:04 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 558,
+        "rotulo_impresso": "3:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0028",
+      "referencia": "3:10",
+      "capitulo": 3,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "3:10",
+      "pagina_original": 558,
+      "remissoes": [],
+      "texto": "Quando os edificadores lançaram os alicerces. O foco da narrativa é a resposta do povo, em vez de a mecânica da construção. Se o retorno dos artigos do templo animou os espíritos das pessoas (1:9-11 nota), muito mais do que a colocação da fundação confirmar a sua fé em Deus, que havia prometido a restauração após o exílio ( Deut. 30:15 ). Sua expressão de louvor ecoa exatamente a dedicação do templo de Salomão ( 2 Cr. 05:13 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 558,
+        "rotulo_impresso": "3:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 30:15",
+          "livro": "Dt",
+          "capitulo": 30,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0029",
+      "referencia": "3:12",
+      "capitulo": 3,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "3:12",
+      "pagina_original": 558,
+      "remissoes": [],
+      "texto": "Mas muitos ... chorou. As lágrimas dos membros mais velhos da comunidade não eram lágrimas de alegria, mas lágrimas de decepção por causa do contraste entre este pequeno começo (cf. Zac. 04:10 ) eo esplendor do templo de Salomão . Similar decepção mais tarde chamaria de repreensão ( Ag. 2:1-5 ), mas para o momento em que a alegria do Senhor é a força de muitos.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 558,
+        "rotulo_impresso": "3:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ag. 2:1",
+          "livro": "Ag",
+          "capitulo": 2,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0030",
+      "referencia": "4:1",
+      "capitulo": 4,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "4:1",
+      "pagina_original": 558,
+      "remissoes": [],
+      "texto": "os adversários. Embora essas pessoas vieram com boas intenções, aparentemente, eles são referidos como \"adversários\", já que mais tarde tentou minar o trabalho de restauração. Houve alguma motivação política neste conflito, pois apenas repatriados tinham autorização de Ciro para empreender a construção ( 1:2-4 ). Mas, finalmente, o problema era religioso. Os \"adversários\" eram pessoas de vários lugares que tinham sido transplantados em Samaria, a área ao norte de Judá, depois da destruição do reino do norte de Israel em 722 AC (4:9-10 nota). Eles adoravam muitos deuses e adoração incorporada do Senhor em seu politeísmo ( 2 Kin. 17:24-41 ). A animosidade entre os judeus e os samaritanos que desceram a partir desses \"adversários\" faz parte do plano de fundo do Novo Testamento (cf. João 4:1-42 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 558,
+        "rotulo_impresso": "4:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Kin. 17:24",
+          "livro": "2Rs",
+          "capitulo": 17,
+          "versiculo": 24
+        },
+        {
+          "texto": "João 4:1",
+          "livro": "Jo",
+          "capitulo": 4,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0031",
+      "referencia": "4:3",
+      "capitulo": 4,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "4:3",
+      "pagina_original": 559,
+      "remissoes": [],
+      "texto": "nós sozinhos a construir. A discriminação não era racial ou política, mas religiosa. Desde os primeiros dias de vida na Terra Prometida ( Jz. 03:06 ) e ao longo de sua história ( 2 Kin. 17:7-17 ), alianças com estrangeiros conduziu os israelitas na idolatria e, finalmente, para o exílio da terra ( 2 Kin . 17:18-23 ). O fracasso dos repatriados para separar-se da população indígena tornou-se um problema em pouco tempo ( Esdras 9 ; 10 ). O mesmo princípio de separação religiosa ainda é operatório sob a nova aliança ( 2 Coríntios. 06:14 - 07:01 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 559,
+        "rotulo_impresso": "4:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jz. 03:06",
+          "livro": "Jz",
+          "capitulo": 3,
+          "versiculo": 6
+        },
+        {
+          "texto": "2 Kin. 17:7",
+          "livro": "2Rs",
+          "capitulo": 17,
+          "versiculo": 7
+        },
+        {
+          "texto": "2 Coríntios. 06:14",
+          "livro": "2Co",
+          "capitulo": 6,
+          "versiculo": 14
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0032",
+      "referencia": "4:4",
+      "capitulo": 4,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "4:4",
+      "pagina_original": 559,
+      "remissoes": [],
+      "texto": "o povo da terra. \"adversários\" de v 1 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 559,
+        "rotulo_impresso": "4:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0033",
+      "referencia": "4:5",
+      "capitulo": 4,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "4:5",
+      "pagina_original": 559,
+      "remissoes": [],
+      "texto": "conselheiros subornados. Talvez estes eram funcionários persas. Os esforços obstrutivas dos adversários causou um atraso na obra desde o tempo de Ciro (550530 AC ) até o segundo ano de Dario (522-486AC ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 559,
+        "rotulo_impresso": "4:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0034",
+      "referencia": "4:6-4:23",
+      "capitulo": 4,
+      "versiculos": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 18
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 19
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 20
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 21
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 22
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 23
+        }
+      ],
+      "titulo": "4:6-4:23",
+      "pagina_original": 559,
+      "remissoes": [],
+      "texto": "Este material é uma seção separada, descrevendo oposição à reconstrução da parede depois de Darius e durante os reinados de Xerxes (486-465 AC ) e Artaxerxes I (465-424 AC ). A narrativa justifica chamar os povos vizinhos de v 1 \"adversários\". Segundo, mostra que a oposição não foi uma breve e passando problema, mas uma antecipação da oposição prolongada para o povo de Deus na reconstrução \"casa\" de Deuso templo, mas também a cidade e da nação.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 559,
+        "rotulo_impresso": "4:6-4:23"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0035",
+      "referencia": "4:6",
+      "capitulo": 4,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "4:6",
+      "pagina_original": 559,
+      "remissoes": [],
+      "texto": "Assuero. Assuero (Xerxes), conseguiu Darius e foi rei da Pérsia 486-465 AC escreveram uma acusação. O sujeito do verbo não é especificado, mas o contexto mostra que os desordeiros eram uma geração depois dos \"adversários\" de v 1 . Nada é dito sobre a natureza da acusação.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 559,
+        "rotulo_impresso": "4:6"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0036",
+      "referencia": "4:7",
+      "capitulo": 4,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "4:7",
+      "pagina_original": 559,
+      "remissoes": [],
+      "texto": "Artaxerxes. Artaxerxes I, sucessor de Assuero (Xerxes) e rei da Pérsia 465-424 AC escreveu a Artaxerxes. Não há informações sobre o conteúdo da carta, mas considerando o contexto, foi, sem dúvida, um esforço para evitar a reconstrução da parede. Aramaico. Esta era a linguagem da diplomacia internacional no antigo Oriente Próximo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 559,
+        "rotulo_impresso": "4:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0037",
+      "referencia": "4:8-6:18",
+      "capitulo": 4,
+      "versiculos": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 18
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 19
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 20
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 21
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 22
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 23
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 24
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "4:8-6:18",
+      "pagina_original": 559,
+      "remissoes": [],
+      "texto": "Esta seção não está escrito em hebraico, mas aramaico, a língua dos documentos originais. A correspondência expressa a preocupação de vários funcionários gentios sobre o andamento dos trabalhos dos judeus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 559,
+        "rotulo_impresso": "4:8-6:18"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0038",
+      "referencia": "4:8",
+      "capitulo": 4,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "4:8",
+      "pagina_original": 559,
+      "remissoes": [],
+      "texto": "escriba. escribas eram altos funcionários que escreveram a correspondência oficial e mantidos registos para o governo provincial (07:06 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 559,
+        "rotulo_impresso": "4:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0039",
+      "referencia": "4:9",
+      "capitulo": 4,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "4:9",
+      "pagina_original": 559,
+      "remissoes": [],
+      "texto": "o resto de seus associados. A oposição não veio de alguns, mas foi generalizado.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 559,
+        "rotulo_impresso": "4:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0040",
+      "referencia": "4:10",
+      "capitulo": 4,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "4:10",
+      "pagina_original": 559,
+      "remissoes": [],
+      "texto": "Osnappar. Provavelmente Assurbanipal, o último sucesso, rei da Assíria (668627 AC ), que transplantaram vários povos em Samaria. Esta prática foi iniciada após a queda de Samaria em 722 AC , provavelmente por Sargão II ( 2 Kin. 17:24 ). Além do River. A área a oeste do Eufrates, incluindo Síria, Fenícia e Palestina.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 559,
+        "rotulo_impresso": "4:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Kin. 17:24",
+          "livro": "2Rs",
+          "capitulo": 17,
+          "versiculo": 24
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0041",
+      "referencia": "4:12",
+      "capitulo": 4,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "4:12",
+      "pagina_original": 560,
+      "remissoes": [],
+      "texto": "acabamento das paredes. Vide nota 4:6-23.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 560,
+        "rotulo_impresso": "4:12"
+      },
+      "citacoes_validadas": [],
+      "links_notas": [
+        {
+          "livro": "Ed",
+          "capitulo": 4,
+          "versiculo": 6,
+          "origem_textual": "Vide nota 4:6"
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0042",
+      "referencia": "4:14",
+      "capitulo": 4,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "4:14",
+      "pagina_original": 560,
+      "remissoes": [],
+      "texto": "que comemos do sal do palácio. Lit. \". Temos salgado com o sal do palácio\" Provavelmente esta é uma maneira de se referir à obrigação da aliança de um vassalo ao seu senhor (cf. Lv 02:13. ; . Num 18:19 ; . 2 Cr 13:05 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 560,
+        "rotulo_impresso": "4:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Lv 02:13",
+          "livro": "Lv",
+          "capitulo": 2,
+          "versiculo": 13
+        },
+        {
+          "texto": "Num 18:19",
+          "livro": "Nm",
+          "capitulo": 18,
+          "versiculo": 19
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0043",
+      "referencia": "4:15",
+      "capitulo": 4,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "4:15",
+      "pagina_original": 560,
+      "remissoes": [],
+      "texto": "livro dos recordes. Os vários documentos aramaicos usados em escrever esta seção de Esdras teria sido mantido em um arquivo similar.uma cidade rebelde ... foi devastado. Veja 2 Kin. 18:07 ; 24:1 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 560,
+        "rotulo_impresso": "4:15"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Kin. 18:07",
+          "livro": "2Rs",
+          "capitulo": 18,
+          "versiculo": 7
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0044",
+      "referencia": "4:16",
+      "capitulo": 4,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "4:16",
+      "pagina_original": 560,
+      "remissoes": [],
+      "texto": "não tem nenhuma posse. Obviamente um exagero, essas palavras tinham a intenção de influenciar Artaxerxes.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 560,
+        "rotulo_impresso": "4:16"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0045",
+      "referencia": "4:18",
+      "capitulo": 4,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "4:18",
+      "pagina_original": 560,
+      "remissoes": [],
+      "texto": "foi claramente lida. O rei não foi dado um resumo da carta; que foi lido para ele palavra por palavra.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 560,
+        "rotulo_impresso": "4:18"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0046",
+      "referencia": "4:20",
+      "capitulo": 4,
+      "versiculos": [
+        20
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 20
+        }
+      ],
+      "titulo": "4:20",
+      "pagina_original": 560,
+      "remissoes": [],
+      "texto": "Israel uma vez que recebeu tributo de outras nações, sob Davi e Salomão. Agora, apesar de ter retornado para a Terra Prometida, o povo de Deus deve submeter-se a regra dos ímpios ( 9:09 e nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 560,
+        "rotulo_impresso": "4:20"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0047",
+      "referencia": "4:24",
+      "capitulo": 4,
+      "versiculos": [
+        24
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 24
+        }
+      ],
+      "titulo": "4:24",
+      "pagina_original": 560,
+      "remissoes": [],
+      "texto": "Após a seção de lidar com a oposição para a reconstrução do muro (vv. 6-23 ), o autor retorna ao tema da vv. 1-5 , a reconstrução do templo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 560,
+        "rotulo_impresso": "4:24"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0048",
+      "referencia": "5:1-5:2",
+      "capitulo": 5,
+      "versiculos": [
+        1,
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "5:1-5:2",
+      "pagina_original": 560,
+      "remissoes": [],
+      "texto": "O ano de Ageu e Zacarias começou a profetizar era o mesmo ano, referido no 4:24 , o segundo ano de Dario ( Ag 1:1. ; . Zc 01:01 ). O trabalho no templo não retomou por causa de um decreto de Dario, mas por causa da pregação dos profetas de Deus ea resposta obediente do povo de Deus ( Ag. 01:14 , 15 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 560,
+        "rotulo_impresso": "5:1-5:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ag 1:1",
+          "livro": "Ag",
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "texto": "Zc 01:01",
+          "livro": "Zc",
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "texto": "Ag. 01:14",
+          "livro": "Ag",
+          "capitulo": 1,
+          "versiculo": 14
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0049",
+      "referencia": "5:1",
+      "capitulo": 5,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "5:1",
+      "pagina_original": 560,
+      "remissoes": [],
+      "texto": "sobre eles. Tanto as pessoas ( Deut. 28:10 ) e os profetas ( Jer. 15:16 ) pertencia a Deus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 560,
+        "rotulo_impresso": "5:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 28:10",
+          "livro": "Dt",
+          "capitulo": 28,
+          "versiculo": 10
+        },
+        {
+          "texto": "Jer. 15:16",
+          "livro": "Jr",
+          "capitulo": 15,
+          "versiculo": 16
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0050",
+      "referencia": "5:2",
+      "capitulo": 5,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "5:2",
+      "pagina_original": 560,
+      "remissoes": [],
+      "texto": "apoiá-los. A ajuda tomou a forma de pregação corajosa e estímulo constante (como nos livros de Ageu e Zacarias).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 560,
+        "rotulo_impresso": "5:2"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0051",
+      "referencia": "5:3-5:4",
+      "capitulo": 5,
+      "versiculos": [
+        3,
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "5:3-5:4",
+      "pagina_original": 560,
+      "remissoes": [],
+      "texto": "Assim que o trabalho no templo foi renovado, os funcionários persas da região renovaram a sua oposição a ela.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 560,
+        "rotulo_impresso": "5:3-5:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0052",
+      "referencia": "5:5",
+      "capitulo": 5,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "5:5",
+      "pagina_original": 560,
+      "remissoes": [],
+      "texto": "Desta vez Deus escolheu para intervir, e os funcionários permitiu o trabalho para continuar até que eles devem ouvir de Darius. Aqui, como em toda a Esdras e Neemias, Deus interveio através das ações de pessoas (cf. nota sobre 1:1).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 560,
+        "rotulo_impresso": "5:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0053",
+      "referencia": "5:8",
+      "capitulo": 5,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "5:8",
+      "pagina_original": 560,
+      "remissoes": [],
+      "texto": "província de Judá. Judéia era uma província do Império Persa, e não um estado político independente. prospera em suas mãos. Ele prosperou devido ao cuidado de Deus (v. 5 ), a pregação dos profetas (vv. 1 , 2 ), ea liderança de Zorobabel e Josué (v. 2 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 560,
+        "rotulo_impresso": "5:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0054",
+      "referencia": "5:9",
+      "capitulo": 5,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "5:9",
+      "pagina_original": 560,
+      "remissoes": [],
+      "texto": "Quem vos deu ordem. A questão ressalta a falta de independência de Judá.5:11-16 A resposta dos líderes judaicos às perguntas dos funcionários persa (vv. 3-4 ) está incluído na carta a Dario.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 560,
+        "rotulo_impresso": "5:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0055",
+      "referencia": "5:11",
+      "capitulo": 5,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "5:11",
+      "pagina_original": 560,
+      "remissoes": [],
+      "texto": "Deus do céu e da terra. Esta foi uma forma mais completa do título mais freqüente \"Deus do céu\" (1:2 nota). um grande rei de Israel. Salomão construiu o templo original, nos anos 966-959 AC ( 1 Kin. 06:01 , 38 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 560,
+        "rotulo_impresso": "5:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Kin. 06:01",
+          "livro": "1Rs",
+          "capitulo": 6,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0056",
+      "referencia": "5:12",
+      "capitulo": 5,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "5:12",
+      "pagina_original": 561,
+      "remissoes": [],
+      "texto": "os entregou na mão. Deus deu a Israel na mão de Nabucodonosor, para puni-los por quebrar o pacto. Aqueles que confiam em Cristo estão a salvo de justa ira de Deus ( 1 João 4:17-18 ), porque Deus, o Pai deu a Cristo nas mãos de homens ímpios, e Cristo suportou a ira de Deus em nome dos eleitos ( Marcos 9:31 ; Lucas 09:44 ; 24:7 ; . Rom 08:32 ). Caldeu. Os caldeus viviam no sul da Mesopotâmia e estabeleceu o Império NeoBabilônico por derrubar os assírios em 612 AC O novo império continuou até derrubado pelos persas em 539.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 561,
+        "rotulo_impresso": "5:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 João 4:17",
+          "livro": "1Jo",
+          "capitulo": 4,
+          "versiculo": 17
+        },
+        {
+          "texto": "Marcos 9:31",
+          "livro": "Mc",
+          "capitulo": 9,
+          "versiculo": 31
+        },
+        {
+          "texto": "Lucas 09:44",
+          "livro": "Lc",
+          "capitulo": 9,
+          "versiculo": 44
+        },
+        {
+          "texto": "Rom 08:32",
+          "livro": "Rm",
+          "capitulo": 8,
+          "versiculo": 32
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0057",
+      "referencia": "5:13",
+      "capitulo": 5,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "5:13",
+      "pagina_original": 561,
+      "remissoes": [],
+      "texto": "feito um decreto. Aqui está a resposta, no plano humano, à questão colocada em 5:03 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 561,
+        "rotulo_impresso": "5:13"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0058",
+      "referencia": "5:14",
+      "capitulo": 5,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "5:14",
+      "pagina_original": 561,
+      "remissoes": [],
+      "texto": "Sesbazar. Ver nota 01:08.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 561,
+        "rotulo_impresso": "5:14"
+      },
+      "citacoes_validadas": [],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      },
+      "links_notas": [
+        {
+          "livro": "Ed",
+          "capitulo": 1,
+          "versiculo": 8,
+          "origem_textual": "Ver nota 01:08"
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0059",
+      "referencia": "5:16",
+      "capitulo": 5,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "5:16",
+      "pagina_original": 561,
+      "remissoes": [],
+      "texto": "daquele tempo ... edifício. O trabalho não foi feito de forma contínua, mas com uma quebra de cerca de 17 anos (04:24 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 561,
+        "rotulo_impresso": "5:16"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0060",
+      "referencia": "5:17",
+      "capitulo": 5,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "5:17",
+      "pagina_original": 561,
+      "remissoes": [],
+      "texto": ". ser feita pesquisa let Esta é a segunda referência a uma pesquisa de arquivo, ressaltando o tema da energia de documentos escritos (Introdução: Características e temas). A primeira pesquisa ( 04:15 ) tinha parado a construção do muro. A segunda pesquisa poderia resultar na conclusão do templo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 561,
+        "rotulo_impresso": "5:17"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0061",
+      "referencia": "6:1-6:2",
+      "capitulo": 6,
+      "versiculos": [
+        1,
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "6:1-6:2",
+      "pagina_original": 561,
+      "remissoes": [],
+      "texto": "Darius respondeu ao pedido de Tatenai. A pesquisa começou em tesouraria na Babilônia, mas o decreto foi encontrado em Achmetha (Ecbátana), uma cidade de quase 300 milhas a nordeste de Babilônia, e provavelmente a cidade a partir do qual Ciro emitiu o decreto.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 561,
+        "rotulo_impresso": "6:1-6:2"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0062",
+      "referencia": "6:3-6:5",
+      "capitulo": 6,
+      "versiculos": [
+        3,
+        4,
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "6:3-6:5",
+      "pagina_original": 561,
+      "remissoes": [],
+      "texto": "Esta cópia do decreto difere um pouco do que em 1:2-4 ; por exemplo, o nome de Deus não é usado (\"Senhor\"). A cópia em 1:2-4 é o que os arautos proclamou aos judeus, enquanto que esta cópia é a ata mantidos como um registro oficial.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 561,
+        "rotulo_impresso": "6:3-6:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0063",
+      "referencia": "6:3",
+      "capitulo": 6,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "6:3",
+      "pagina_original": 561,
+      "remissoes": [],
+      "texto": "Sua altura será de sessenta côvados e sua largura de sessenta côvados. Estas dimensões são maiores que os do templo de Salomão ( 1 Rs. 06:02 ). Eles podem dar ao tamanho máximo permitido, em vez do que o tamanho previsto.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 561,
+        "rotulo_impresso": "6:3"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0064",
+      "referencia": "6:6-6:12",
+      "capitulo": 6,
+      "versiculos": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "6:6-6:12",
+      "pagina_original": 561,
+      "remissoes": [],
+      "texto": "Tendo encontrado o decreto de Ciro, Dario emitiu um segundo decreto reforçando- a. Na providência de Deus a oposição de Tatenai e seus associados se virou para o bem do projeto (cf. Gênesis 50:20 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 561,
+        "rotulo_impresso": "6:6-6:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 50:20",
+          "livro": "Gn",
+          "capitulo": 50,
+          "versiculo": 20
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0065",
+      "referencia": "6:9",
+      "capitulo": 6,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "6:9",
+      "pagina_original": 561,
+      "remissoes": [],
+      "texto": "o que for necessário. Como resultado da oposição, foi constituída provisão para continuar os serviços do templo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 561,
+        "rotulo_impresso": "6:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0066",
+      "referencia": "6:10",
+      "capitulo": 6,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "6:10",
+      "pagina_original": 561,
+      "remissoes": [],
+      "texto": "orem pela vida do rei. Ver nota 01:03.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 561,
+        "rotulo_impresso": "6:10"
+      },
+      "citacoes_validadas": [],
+      "links_notas": [
+        {
+          "livro": "Ed",
+          "capitulo": 1,
+          "versiculo": 3,
+          "origem_textual": "Ver nota 01:03"
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0067",
+      "referencia": "6:11",
+      "capitulo": 6,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "6:11",
+      "pagina_original": 561,
+      "remissoes": [],
+      "texto": "se alguém altera este edital. Era costume pronunciar maldições sobre quem mudou um documento oficial (cf. Ap 22:18-19 ). Como resultado da oposição, o povo de Deus foi concedido apoio irrevogável para reconstruir o templo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 561,
+        "rotulo_impresso": "6:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ap 22:18",
+          "livro": "Ap",
+          "capitulo": 22,
+          "versiculo": 18
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0068",
+      "referencia": "6:13",
+      "capitulo": 6,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "6:13",
+      "pagina_original": 561,
+      "remissoes": [],
+      "texto": "fez com toda a diligência o que Dario, o rei tinha ordenado. Darius ordenou que seu decreto ser \"com toda diligência\" ( 06:12 ), e ele foi.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 561,
+        "rotulo_impresso": "6:13"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0069",
+      "referencia": "6:14",
+      "capitulo": 6,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "6:14",
+      "pagina_original": 562,
+      "remissoes": [],
+      "texto": "profecia de Ageu ... e Zacarias. A pregação dos profetas moveu as pessoas para iniciar o trabalho novamente ( 5:1-2 ) e para completá-lo. Deus ... Cyrus. A mesma palavra é usada para o comando de Deus e os decretos dos reis persas. Decreto soberano de Deus não nega a responsabilidade humana, mas sim a estabelece. A referência a Artaxerxes pode parecer fora de lugar, já que o templo propriamente dito foi concluída antes de se tornar rei. No entanto, o templo não é explicitamente mencionado no texto aramaico de v 14 , de modo que a referência pode ser uma prévia para a conclusão da reconstrução de toda a \"casa de Deus\", incluindo a comunidade eo muro que foram reconstruídas sob a autoridade de Artaxerxes ( 7:11-26 ; . Neemias 2:01 , 8 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 562,
+        "rotulo_impresso": "6:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Neemias 2:01",
+          "livro": "Ne",
+          "capitulo": 2,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0070",
+      "referencia": "6:15",
+      "capitulo": 6,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "6:15",
+      "pagina_original": 562,
+      "remissoes": [],
+      "texto": "esta casa foi concluída. A data era março 12.515 AC , quatro anos depois o trabalho foi renovada ( Ag. 01:15 ), vinte anos após o trabalho foi iniciado ( 03:08 ), e quase exatamente 70 anos depois da Templo de Salomão foi destruído em 586.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 562,
+        "rotulo_impresso": "6:15"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ag. 01:15",
+          "livro": "Ag",
+          "capitulo": 1,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0072",
+      "referencia": "6:17",
+      "capitulo": 6,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "6:17",
+      "pagina_original": 562,
+      "remissoes": [],
+      "texto": "Eles ofereceram. O número de ofertas é pequena em comparação com as de Salomão ( 1 Rs. 8:62 , 63 ). A referência a uma oferta pelo pecado mostra uma consciência do pecado e da fé em Deus, que guarda a sua aliança de amor ( Deut. 07:09 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 562,
+        "rotulo_impresso": "6:17"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 07:09",
+          "livro": "Dt",
+          "capitulo": 7,
+          "versiculo": 9
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0073",
+      "referencia": "6:18",
+      "capitulo": 6,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "6:18",
+      "pagina_original": 562,
+      "remissoes": [],
+      "texto": "está escrito no livro de Moisés. texto escrito prescrito os deveres do templo e garantiu que eles seriam realizadas. A primeira seção aramaico de Esdras termina com este verso.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 562,
+        "rotulo_impresso": "6:18"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0074",
+      "referencia": "7:1",
+      "capitulo": 7,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "7:1",
+      "pagina_original": 562,
+      "remissoes": [],
+      "texto": "Agora, depois desta. Cerca de sessenta anos se passaram entre os acontecimentos no final do cap. 6 e aqueles no início do cap. 7 . A única informação que temos sobre este período de Esdras e Neemias diz respeito oposição nos dias de Assuero (4:6 nota)- os eventos no livro de Ester ocorreram durante este período ( Et. 01:01 ). Artaxerxes. Artaxerxes I, rei da Pérsia, 465-424 AC Esdras. A longa introdução de Esdras (vv. 1-10 ) sinaliza sua importância para o que se segue. A primeira informação dada sobre Esdras é a sua ascendência. A genealogia é completo, mas não está completa; a expressão \"filho de\" é muitas vezes usada para significar \"descendente\". linha de Esdras volta para Aaron, estabelecendo sua autoridade sacerdotal por suas ações subseqüentes.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 562,
+        "rotulo_impresso": "7:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Et. 01:01",
+          "livro": "Et",
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0075",
+      "referencia": "7:6",
+      "capitulo": 7,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "7:6",
+      "pagina_original": 562,
+      "remissoes": [],
+      "texto": "subiu de Babilônia. Nem todos os exilados piedosas tinha voltado com Sesbazar em 538 AC, a família de Esdras não tinha. Esdras não tinha provavelmente nascido na época do primeiro retorno. Ele cresceu na Babilônia, onde a maioria dos exilados viviam.. escriba hábil No Antigo Testamento, os escribas eram muitas vezes funcionários do governo que compõem os documentos oficiais (04:08 nota; . 2 Sam 08:17 ; . 1 Kin 04:03 ), tesourarias templo administrados ( 2 Kin. 12:10 , 11 ; 22:03 , 4 , 9 ; . Neemias 13:13 ), serviu como emissários judiciais ( 2 Kin 18:18-37. ), e desde funções literárias como tomar ditado ( Jer 36:32. ). Esdras tinha autoridade governamental (v. 25 ), mas a sua qualificação mais importante foi como um professor da lei de Deus (vv. 10 , 11 , 14 ; . Neemias 8:1-9 ). que o SENHOR ... tinha dado. A \"Lei de Moisés\" é de origem divina (cf. 2 Tm. 3:16 ). A referência aqui pode ser para os primeiros cinco livros da Bíblia. o rei lhe deu tudo o que ele pediu. As ações dos seres humanos responsáveis são rastreados de volta para a ação soberana de Deus: Esdras pediu e Artaxerxes cumprido porque Deus favoreceu Esdras.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 562,
+        "rotulo_impresso": "7:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Kin 04:03",
+          "livro": "1Rs",
+          "capitulo": 4,
+          "versiculo": 3
+        },
+        {
+          "texto": "2 Kin. 12:10",
+          "livro": "2Rs",
+          "capitulo": 12,
+          "versiculo": 10
+        },
+        {
+          "texto": "Neemias 13:13",
+          "livro": "Ne",
+          "capitulo": 13,
+          "versiculo": 13
+        },
+        {
+          "texto": "2 Kin 18:18",
+          "livro": "2Rs",
+          "capitulo": 18,
+          "versiculo": 18
+        },
+        {
+          "texto": "Jer 36:32",
+          "livro": "Jr",
+          "capitulo": 36,
+          "versiculo": 32
+        },
+        {
+          "texto": "Neemias 8:1",
+          "livro": "Ne",
+          "capitulo": 8,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0076",
+      "referencia": "7:7",
+      "capitulo": 7,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "7:7",
+      "pagina_original": 563,
+      "remissoes": [],
+      "texto": ", subia ... alguns. Esdras não estava sozinho, mas levando um segundo grupo de exilados. o sétimo ano. 458 AC",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 563,
+        "rotulo_impresso": "7:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0077",
+      "referencia": "7:9",
+      "capitulo": 7,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "7:9",
+      "pagina_original": 563,
+      "remissoes": [],
+      "texto": "chegou a Jerusalém. A viagem ocorreu na primavera, quando teria havido bastante água ao longo do caminho. Levou cerca de quatro meses.a boa mão do seu Deus. sucesso é atribuído à providência de Deus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 563,
+        "rotulo_impresso": "7:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0078",
+      "referencia": "7:10",
+      "capitulo": 7,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "7:10",
+      "pagina_original": 563,
+      "remissoes": [],
+      "texto": "Para. objetivo de Esdras em ir a Jerusalém é agora dado. Como ouvinte assíduo e cumpridor da Palavra ( Tiago 1:22 ), o objetivo de Esdras era ensinar os outros a fazerem o mesmo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 563,
+        "rotulo_impresso": "7:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Tiago 1:22",
+          "livro": "Tg",
+          "capitulo": 1,
+          "versiculo": 22
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0079",
+      "referencia": "7:11-7:26",
+      "capitulo": 7,
+      "versiculos": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 18
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 19
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 20
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 21
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 22
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 23
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 24
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 25
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 26
+        }
+      ],
+      "titulo": "7:11-7:26",
+      "pagina_original": 563,
+      "remissoes": [],
+      "texto": "uma cópia de uma carta do rei Artaxerxes registra sua comissão de Esdras a retornar a Jerusalém para perguntar sobre o estado espiritual do povo (v. 14 ), para fornecer suprimentos para o templo (vv. 15-24 ) , e mandar para a administração da justiça (vv. 25 , 26 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 563,
+        "rotulo_impresso": "7:11-7:26"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0080",
+      "referencia": "7:11",
+      "capitulo": 7,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "7:11",
+      "pagina_original": 563,
+      "remissoes": [],
+      "texto": "letra. A carta (vv. 12-26 ), escrito em aramaico (04:07 nota), Esdras dá a autoridade para levar a cabo as reformas registradas nos capítulos seguintes. A carta pode ter sido escrito por Esdras e, em seguida, assinado por Artaxerxes, ou Artaxerxes pode ter tido conselheiros judeus ajudam a compor a letra, como alguns dos detalhes parecem indicar.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 563,
+        "rotulo_impresso": "7:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0081",
+      "referencia": "7:12",
+      "capitulo": 7,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "7:12",
+      "pagina_original": 563,
+      "remissoes": [],
+      "texto": "rei dos reis. Um título usado pelos monarcas persas para indicar a sua supremacia sobre todos os reis sujeitos. Que Deus é o verdadeiro Rei dos reis está implícita no livro de Esdras (1:1 nota) e explícito em outro lugar nas Escrituras ( Ap. 17:14 ; 19:16 ).escriba. Veja a nota sobre v 6.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 563,
+        "rotulo_impresso": "7:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ap. 17:14",
+          "livro": "Ap",
+          "capitulo": 17,
+          "versiculo": 14
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0082",
+      "referencia": "7:13",
+      "capitulo": 7,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "7:13",
+      "pagina_original": 563,
+      "remissoes": [],
+      "texto": "Esta permissão para retornar estende-se a todos os que estão dispostos, como o fez o decreto original do Cyrus em 01:03 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 563,
+        "rotulo_impresso": "7:13"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0083",
+      "referencia": "7:14",
+      "capitulo": 7,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "7:14",
+      "pagina_original": 563,
+      "remissoes": [],
+      "texto": "de fazer perguntas. Considerando Cyrus encomendou os primeiros retornados \"para construir\" um templo, Artaxerxes encomendado Esdras para saber sobre a condição espiritual do povo. Seus esforços iria ajudar a reconstruir a comunidade do povo de Deus, \"casa\" de Deus ( Num.. 12:07 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 563,
+        "rotulo_impresso": "7:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0084",
+      "referencia": "7:15-7:17",
+      "capitulo": 7,
+      "versiculos": [
+        15,
+        16,
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "7:15-7:17",
+      "pagina_original": 563,
+      "remissoes": [],
+      "texto": "conhecimento dos detalhes do culto israelita Artaxerxes 'indica que Esdras ou conselheiros judeu escreveu a carta a si mesmos ou assistido ao escrevê-lo (1:2-4 nota).07:18 a vontade do vosso Deus. conformidade com a vontade de Deus é um tema importante no resto do livro.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 563,
+        "rotulo_impresso": "7:15-7:17"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0085",
+      "referencia": "7:20",
+      "capitulo": 7,
+      "versiculos": [
+        20
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 20
+        }
+      ],
+      "titulo": "7:20",
+      "pagina_original": 563,
+      "remissoes": [],
+      "texto": "que mais for necessário. A generosidade de Artaxerxes era como a de Darius ( 06:09 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 563,
+        "rotulo_impresso": "7:20"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0086",
+      "referencia": "7:23",
+      "capitulo": 7,
+      "versiculos": [
+        23
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 23
+        }
+      ],
+      "titulo": "7:23",
+      "pagina_original": 563,
+      "remissoes": [],
+      "texto": "para que sua ira. Ver nota 01:03.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 563,
+        "rotulo_impresso": "7:23"
+      },
+      "citacoes_validadas": [],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      },
+      "links_notas": [
+        {
+          "livro": "Ed",
+          "capitulo": 1,
+          "versiculo": 3,
+          "origem_textual": "Ver nota 01:03"
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0087",
+      "referencia": "7:25",
+      "capitulo": 7,
+      "versiculos": [
+        25
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 25
+        }
+      ],
+      "titulo": "7:25",
+      "pagina_original": 563,
+      "remissoes": [],
+      "texto": "O papel de Esdras era duplo: exercer a autoridade governamental e ensinar a lei de Deus (07:06 nota). todas as pessoas ... além do rio. Isto significa que os judeus que haviam retornado a Judá e Jerusalém.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 563,
+        "rotulo_impresso": "7:25"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0088",
+      "referencia": "7:26",
+      "capitulo": 7,
+      "versiculos": [
+        26
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 26
+        }
+      ],
+      "titulo": "7:26",
+      "pagina_original": 564,
+      "remissoes": [],
+      "texto": "a lei do teu Deus ea lei do rei. Os dois não são idênticos. A distinção entre lei religiosa e civil era mais importante para os judeus no exílio sob um poder civil estrangeira, que durante a monarquia, quando o Estado era da mesma religião que o povo. A segunda seção aramaico de Esdras termina com este verso. seja julgado rigorosamente executado. próprio Esdras não é dada a autoridade para punir neste versículo; os \"funcionários e os anciãos\" exercê-lo em 10:08 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 564,
+        "rotulo_impresso": "7:26"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0089",
+      "referencia": "7:27",
+      "capitulo": 7,
+      "versiculos": [
+        27
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 27
+        }
+      ],
+      "titulo": "7:27",
+      "pagina_original": 564,
+      "remissoes": [],
+      "texto": "colocar tal coisa ... no coração do rei. As ações de Artaxerxes são rastreados para a ação soberana de Deus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 564,
+        "rotulo_impresso": "7:27"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0090",
+      "referencia": "7:28",
+      "capitulo": 7,
+      "versiculos": [
+        28
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 28
+        }
+      ],
+      "titulo": "7:28",
+      "pagina_original": 564,
+      "remissoes": [],
+      "texto": "estendido para mim a sua misericórdia. \"benignidade\" representa a palavra hebraica hesed , que se refere à fidelidade da aliança de Deus. A mesma palavra ocorre em 9:09 . Favor 'Artaxerxes para Esdras é devido a fidelidade da aliança de Deus com o Seu povo. para mim. A primeira referência à Esdras na primeira pessoa e no início de \"memórias\" do Esdras (Introdução: Autor). a mão do SENHOR . consciência de controle providencial de Deus de Esdras era uma fonte de encorajamento para as tarefas que estavam por vir.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 564,
+        "rotulo_impresso": "7:28"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0091",
+      "referencia": "8:1-8:14",
+      "capitulo": 8,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "8:1-8:14",
+      "pagina_original": 564,
+      "remissoes": [],
+      "texto": "Nem todos os exilados voltaram, em resposta ao decreto de Ciro em 538 AC Um segundo, mas significativamente menor do grupo voltou com Esdras cerca de 80 anos após a primeira volta.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 564,
+        "rotulo_impresso": "8:1-8:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0092",
+      "referencia": "8:15",
+      "capitulo": 8,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "8:15",
+      "pagina_original": 564,
+      "remissoes": [],
+      "texto": "nenhum dos filhos de Levi. Esdras queria mais levitas para o serviço no templo (v. 17 ) e, talvez, para ajudar com os sacrifícios mencionados no v 35 . Ele também pode ter querido levitas para fazer parte da caravana para a Terra Prometida, como tinham sido na época do Êxodo do Egito eo primeiro retorno da Babilônia (1:2 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 564,
+        "rotulo_impresso": "8:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0093",
+      "referencia": "8:16",
+      "capitulo": 8,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "8:16",
+      "pagina_original": 564,
+      "remissoes": [],
+      "texto": "Então mandei para. Esdras selecionou um grupo de homens influentes para persuadir alguns levitas para voltar com ele.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 564,
+        "rotulo_impresso": "8:16"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0094",
+      "referencia": "8:17",
+      "capitulo": 8,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "8:17",
+      "pagina_original": 564,
+      "remissoes": [],
+      "texto": "o principal homem em Casífia. A localização não é certa, mas poderia ser Ctesifonte no rio Tigre ao norte da Babilônia. Uma vez que em anteriores ( Dt 12:05. ; . Jeremias 7:2-3 ) e tempos mais tarde, \"o lugar\" refere-se a um lugar sagrado, parece que Casífia foi o local de um santuário. Houve um santuário judeu em Elefantina, Egito, nesta mesma época. Levitas teria se concentrado em tal santuário, explicando por que Esdras enviou a delegação Casífia. Ido teria sido o líder no santuário.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 564,
+        "rotulo_impresso": "8:17"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Dt 12:05",
+          "livro": "Dt",
+          "capitulo": 12,
+          "versiculo": 5
+        },
+        {
+          "texto": "Jeremias 7:2",
+          "livro": "Jr",
+          "capitulo": 7,
+          "versiculo": 2
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0095",
+      "referencia": "8:18-8:20",
+      "capitulo": 8,
+      "versiculos": [
+        18,
+        19,
+        20
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 18
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 19
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 20
+        }
+      ],
+      "titulo": "8:18-8:20",
+      "pagina_original": 564,
+      "remissoes": [],
+      "texto": "a boa mão do nosso Deus. Esdras não cansado de atribuir seu sucesso ao controle providencial de Deus (07:06 nota). Trinta e oito levitas foram convencidos a voltar junto com três líderes levitas-chave e 220 servidores do templo (\"Nethinim\"). Assim como o Senhor tinha agitado os espíritos de Ciro ( 01:01 ), os primeiros retornados ( 01:05 ), e Artaxerxes ( 07:27 ), para que a sua boa mão se moveu estes levitas para aceitar o chamado de Esdras.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 564,
+        "rotulo_impresso": "8:18-8:20"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0096",
+      "referencia": "8:21",
+      "capitulo": 8,
+      "versiculos": [
+        21
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 21
+        }
+      ],
+      "titulo": "8:21",
+      "pagina_original": 564,
+      "remissoes": [],
+      "texto": "a. rápido jejum é um aspecto de \"humilhar-se\" com a finalidade de solicitar algo de Deus ( 2 Cr. 20:03 ).uma viagem segura. Segurança dos bandidos, entre outros perigos, está em vista (v. 31 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 564,
+        "rotulo_impresso": "8:21"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0097",
+      "referencia": "8:22",
+      "capitulo": 8,
+      "versiculos": [
+        22
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 22
+        }
+      ],
+      "titulo": "8:22",
+      "pagina_original": 565,
+      "remissoes": [],
+      "texto": "Eu tinha vergonha. Esdras tinha testemunhado o controle providencial de Deus, não só perante os santos, mas também antes de Artaxerxes. Teria parecido inconsistente com este testemunho para pedir uma escolta militar, além disso. Veja a nota Neh. 2:7-9 para um contraste entre Esdras e Neemias a este ponto.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 565,
+        "rotulo_impresso": "8:22"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0098",
+      "referencia": "8:23",
+      "capitulo": 8,
+      "versiculos": [
+        23
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 23
+        }
+      ],
+      "titulo": "8:23",
+      "pagina_original": 565,
+      "remissoes": [],
+      "texto": "ele ouviu a nossa súplica. Nem aqui e ali com as palavras, mas durante toda a viagem com ações (vv. 31 , 32 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 565,
+        "rotulo_impresso": "8:23"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0099",
+      "referencia": "8:24",
+      "capitulo": 8,
+      "versiculos": [
+        24
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 24
+        }
+      ],
+      "titulo": "8:24",
+      "pagina_original": 565,
+      "remissoes": [],
+      "texto": "doze. Doze sacerdotes e levitas, talvez doze como representantes de todo o Israel (cf. v 35 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 565,
+        "rotulo_impresso": "8:24"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0100",
+      "referencia": "8:25",
+      "capitulo": 8,
+      "versiculos": [
+        25
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 25
+        }
+      ],
+      "titulo": "8:25",
+      "pagina_original": 565,
+      "remissoes": [],
+      "texto": "o rei ... tinha oferecido. A contribuição total listado no v 26 é enorme, de tal forma que os críticos têm duvidado da autenticidade da lista. No entanto, os reis persas eram conhecidos por sua grande riqueza e generosidade para com as religiões de povos submetidos. Havia também ricas famílias judias na Babilônia por esta altura.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 565,
+        "rotulo_impresso": "8:25"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0101",
+      "referencia": "8:28",
+      "capitulo": 8,
+      "versiculos": [
+        28
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 28
+        }
+      ],
+      "titulo": "8:28",
+      "pagina_original": 565,
+      "remissoes": [],
+      "texto": "santo ao SENHOR . Santidade é um atributo de Deus ( Lev 19:02. ) e, por extensão, de alguém ou alguma coisa que pertence a ele, especialmente sacerdotes ( Lv 21:06. ), levitas ( Num 3.: 11-13 , onde o \"consagrado\" significa dedicado a Deus), e artigos do templo ( Ex. 30:22-29 ). Estrita ordem de Esdras decorre da ameaça espiritual que entre em contato com o profano representado para o santo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 565,
+        "rotulo_impresso": "8:28"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Lv 21:06",
+          "livro": "Lv",
+          "capitulo": 21,
+          "versiculo": 6
+        },
+        {
+          "texto": "Ex. 30:22",
+          "livro": "Ex",
+          "capitulo": 30,
+          "versiculo": 22
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0102",
+      "referencia": "8:31",
+      "capitulo": 8,
+      "versiculos": [
+        31
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 31
+        }
+      ],
+      "titulo": "8:31",
+      "pagina_original": 565,
+      "remissoes": [],
+      "texto": "décimo segundo dia. Segundo a 07:09 , a partida foi no primeiro dia. A diferença deve-se ao atraso experimentado, a fim de encontrar os levitas necessários. ele nos entregue. Novamente Esdras atribui seu sucesso ao controle providencial de Deus. O jejum e oração para uma viagem segura foi respondida com a chegada de pessoas e bens em Jerusalém (vv. 21 , 32 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 565,
+        "rotulo_impresso": "8:31"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0103",
+      "referencia": "8:32",
+      "capitulo": 8,
+      "versiculos": [
+        32
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 32
+        }
+      ],
+      "titulo": "8:32",
+      "pagina_original": 565,
+      "remissoes": [],
+      "texto": "lá ficamos três dias. Compare o resto semelhante de Neemias em Ne. 02:11 (cf. Js. 03:02 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 565,
+        "rotulo_impresso": "8:32"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ne. 02:11",
+          "livro": "Ne",
+          "capitulo": 2,
+          "versiculo": 11
+        },
+        {
+          "texto": "Js. 03:02",
+          "livro": "Js",
+          "capitulo": 3,
+          "versiculo": 2
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0104",
+      "referencia": "8:35",
+      "capitulo": 8,
+      "versiculos": [
+        35
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 35
+        }
+      ],
+      "titulo": "8:35",
+      "pagina_original": 565,
+      "remissoes": [],
+      "texto": "ofereceu holocaustos. Assim como as disposições tinham sido feitas ( 07:17 ), para que os sacrifícios eram oferecidos. Esta é uma imagem de sucesso.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 565,
+        "rotulo_impresso": "8:35"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0105",
+      "referencia": "9:1",
+      "capitulo": 9,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "9:1",
+      "pagina_original": 566,
+      "remissoes": [],
+      "texto": "Depois destas coisas, tinha sido feito. Ou seja, quatro meses e meio depois da chegada ( 07:09 ; 10:09 ). os funcionários se aproximou de mim e disse. Esdras tinha vindo para ensinar a lei (7:10 nota) e, agora, alguns dos líderes veio a ele para relatar certos pecados. Possivelmente eles estavam respondendo ao seu ensino. não se separaram. O ponto foi a diferença de religião, não de corrida, como os seguintes versos indicam (vv. 10-12 ; 04:03 nota). os povos de outras terras. dos listados, somente os amonitas, moabitas, e os egípcios estavam presentes nos dias de Esdras. Os outros estavam na terra durante a Conquista sob Josué, ea menção deles poderia ter trazido à mente as proibições originais contra os casamentos mistos ( Ex 34:10-16. ; . Deut 7:1-4 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 566,
+        "rotulo_impresso": "9:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex 34:10",
+          "livro": "Ex",
+          "capitulo": 34,
+          "versiculo": 10
+        },
+        {
+          "texto": "Deut 7:1",
+          "livro": "Dt",
+          "capitulo": 7,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0106",
+      "referencia": "9:2",
+      "capitulo": 9,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "9:2",
+      "pagina_original": 566,
+      "remissoes": [],
+      "texto": "a raça santa se tem misturado. O problema não era casamento entre diferentes grupos étnicos, mas a confusão daqueles separado como santo pela aliança com o Senhor, com aqueles que estavam fora da aliança e, portanto, impuros (8:28, 29 nota ; 9:11-12 nota). os funcionários. A palavra para \"funcionários\" aqui é o mesmo que no verso 1 . Nem todos os líderes levou as pessoas para o pecado; alguns liderou o caminho para a reforma.09:03 Eu rasguei a minha túnica eo meu manto. Esta ação foi uma forma típica de expressar tristeza ( 2 Sam. 13:19 ). arranquei os cabelos da minha cabeça e barba. Essa ação é incomum. Alguns anos depois, Neemias iria encontrar o mesmo pecado, mas ao invés de puxar seu próprio cabelo, ele iria puxar os cabelos dos infratores (Neh. 13:25 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 566,
+        "rotulo_impresso": "9:2"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0107",
+      "referencia": "9:4",
+      "capitulo": 9,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "9:4",
+      "pagina_original": 566,
+      "remissoes": [],
+      "texto": "todos os que tremiam. Havia um grupo que não tinham se casaram, mas que temiam o Senhor e manteve a Sua lei (cf. Is. 66:2 ). A imagem não pode ser exibida. Talvez o computador não tenha memória suficiente para abrir a imagem ou talvez ela esteja corrompida. Reinicie o computador e abra o arquivo novamente. Se ainda assim aparecer o x vermelho, poderá ser necessário excluir a imagem e inseri-la novamente. o sacrifício da tarde. meio da tarde, um tempo de oração, bem como sacrifício ( Sl. 141:2 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 566,
+        "rotulo_impresso": "9:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is. 66:2",
+          "livro": "Is",
+          "capitulo": 66,
+          "versiculo": 2
+        },
+        {
+          "texto": "Sl. 141:2",
+          "livro": "Sl",
+          "capitulo": 141,
+          "versiculo": 2
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0108",
+      "referencia": "9:5",
+      "capitulo": 9,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "9:5",
+      "pagina_original": 567,
+      "remissoes": [],
+      "texto": "caiu sobre os meus joelhos e estendi as minhas mãos. Veja 1 Kin. 08:54 . Ajuelhando expressa humildade diante do majestoso Senhor ( Sl. 95:6 ), e espalhando as mãos muitas vezes acompanha petições ( Sl. 28:2 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 567,
+        "rotulo_impresso": "9:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Kin. 08:54",
+          "livro": "1Rs",
+          "capitulo": 8,
+          "versiculo": 54
+        },
+        {
+          "texto": "Sl. 95:6",
+          "livro": "Sl",
+          "capitulo": 95,
+          "versiculo": 6
+        },
+        {
+          "texto": "Sl. 28:2",
+          "livro": "Sl",
+          "capitulo": 28,
+          "versiculo": 2
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0109",
+      "referencia": "9:6",
+      "capitulo": 9,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "9:6",
+      "pagina_original": 567,
+      "remissoes": [],
+      "texto": "confuso e envergonhado. Anteriormente, Esdras tinha vergonha de pedir Artaxerxes para a proteção na viagem de volta ( 08:22 ). Agora, sua vergonha é de um tipo diferente, uma vergonha se juntou com a culpa que resulta do pecado. nossas iniqüidades ... nossa culpa. Esdras tem plena consciência do pecado e da culpa do povo diante de Deus. Note também a súbita mudança de \"meu\" para \". Nosso\" Embora Esdras não era culpado de se casar no paganismo, ele identificou-se com as pessoas em seu pecado, assim como o Servo Sofredor de Isaías ( Is 53:12. ; 2 Cor . 05:21 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 567,
+        "rotulo_impresso": "9:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is 53:12",
+          "livro": "Is",
+          "capitulo": 53,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0110",
+      "referencia": "9:7",
+      "capitulo": 9,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "9:7",
+      "pagina_original": 567,
+      "remissoes": [],
+      "texto": "Desde os dias de nossos pais. Havia um sentimento de solidariedade corporativa e responsabilidade mútua que durou gerações.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 567,
+        "rotulo_impresso": "9:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0111",
+      "referencia": "9:8",
+      "capitulo": 9,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "9:8",
+      "pagina_original": 567,
+      "remissoes": [],
+      "texto": "um breve momento. A situação dos repatriados como os destinatários do favor de Deus estava em perigo. favor foi mostrado pelo SENHOR ... um remanescente. Justiça exigiu o fim absoluto do povo de Deus, mas a graça preservou um remanescente. Através deste remanescente o Messias viria e redenção seria realizado. garantir espera. A palavra traduzida como \"fixação segura\" significa uma participação que mantém uma barraca na posição ( Jz. 04:21 ) ou um prego que segura os objetos que estão pendurados sobre ele ( Is. 22:23-25 ). O Senhor tinha dado a Israel um lugar no Seu templo, como o pino de uma tenda, e tinha feito Esdras alguém que poderia ser confiável com cargas. alegrar os nossos olhos. Uma expressão idiomática para uma maior vigor ( Salmos 13:03 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 567,
+        "rotulo_impresso": "9:8"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jz. 04:21",
+          "livro": "Jz",
+          "capitulo": 4,
+          "versiculo": 21
+        },
+        {
+          "texto": "Is. 22:23",
+          "livro": "Is",
+          "capitulo": 22,
+          "versiculo": 23
+        },
+        {
+          "texto": "Salmos 13:03",
+          "livro": "Sl",
+          "capitulo": 13,
+          "versiculo": 3
+        }
+      ],
+      "texto_fonte_original": "um breve momento. A situação dos repatriados como os destinatários do favor de Deus estava em perigo. favor foi mostrado pelo SENHOR ... um remanescente. Justiça exigiu o fim absoluto do povo de Deus, mas a graça preservou um remanescente. Através deste remanescente o Messias viria e redenção seria realizado. garantir espera. A palavra traduzida como \"fixação segura\" significa uma participação que mantém uma barraca na posição ( Jz. 04:21 ) ou um prego que segura os objetos que estão pendurados sobre ele ( Is. 22:23-25 ). O Senhor tinha dado a Israel um lugar no Seu templo, como o pino de uma tenda, e tinha feito Esdras alguém que poderia ser confiável com cargas. alegrar os nossos olhos. Uma expressão idiomática para uma maior vigor ( Ester. 13:03 ).",
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "nome_livro_incompativel",
+            "original": "Ester. 13:03",
+            "corrigido": "Salmos 13:03",
+            "metodo": "Ester não possui este capítulo; o versículo foi encontrado em Salmos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gen-ed-0112",
+      "referencia": "9:9",
+      "capitulo": 9,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "9:9",
+      "pagina_original": 567,
+      "remissoes": [],
+      "texto": "somos escravos. Embora restaurado à sua terra, o povo de Deus não eram politicamente independente, uma vez que tinha sido durante a monarquia (4:19-23 nota). Deus não nos abandonou. promessa de Deus de não abandonar o país era, em seu exterior, aspecto tipológico, condicional (10:05 nota). Se Israel abandonou a Deus eo pacto por desrespeitar a lei, ela perderia as bênçãos e experimentar as maldições ( Dt 28:20. ; 29:24-25 ; 31:16-17 ). Mas, mesmo assim Deus nunca iria finalmente abandonar Israel, através de quem Cristo viria. Veja Lev. 26:44 , 45 ; Ester. 89:3037 ; É. 54:7 ;Rom. 11 . os reis da Pérsia. Especificamente, Cyrus (550-530 AC ), que emitiu o decreto para voltar, Dario (522-486 AC ), que confirmou o decreto, e de Artaxerxes (465-424 AC ), que encomendou Esdras para ensinar a pessoas. proteção na Judéia e de Jerusalém. Esta frase não se refere ao muro construído mais tarde por Neemias, mas é uma figura para a protecção conferida aos retornados (nota a outra linguagem figurada no v 8 , e que o muro de Neemias não foi construída em torno de todos de Judá).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 567,
+        "rotulo_impresso": "9:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Dt 28:20",
+          "livro": "Dt",
+          "capitulo": 28,
+          "versiculo": 20
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0113",
+      "referencia": "9:10",
+      "capitulo": 9,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "9:10",
+      "pagina_original": 568,
+      "remissoes": [],
+      "texto": "abandonado seus mandamentos. abandonando a mandamentos significa que maldições da aliança poderia cair sobre o povo, a qualquer momento (v. 10 nota em \"abandonou-nos\").",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 568,
+        "rotulo_impresso": "9:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0114",
+      "referencia": "9:11",
+      "capitulo": 9,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "9:11",
+      "pagina_original": 568,
+      "remissoes": [],
+      "texto": "ordenado ... dizendo. Moisés foi o profeta quem deu o comando inicialmente ( Deut. 7:1-3 ). As palavras não são uma citação de um texto único, mas um resumo da teologia da separação tirado de numerosos textos, como Lev. 18:25 ; Deut. 04:05 ; 07:03 ; 18:09 ; 27:3 ; 2 Kin. 21:16 . A separação não era étnica ou racial, mas religiosa. Casamentos com pessoas de fora do pacto introduziu uma tentação implacável para corromper ou abandonar a adoração do Deus vivo e verdadeiro (cf. Dt 07:03. , 4 ; . Jz 14:1-4 ; . 1 Kin 11:1-4 ; 2 Cor. 06:14 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 568,
+        "rotulo_impresso": "9:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 7:1",
+          "livro": "Dt",
+          "capitulo": 7,
+          "versiculo": 1
+        },
+        {
+          "texto": "Deut. 04:05",
+          "livro": "Dt",
+          "capitulo": 4,
+          "versiculo": 5
+        },
+        {
+          "texto": "2 Kin. 21:16",
+          "livro": "2Rs",
+          "capitulo": 21,
+          "versiculo": 16
+        },
+        {
+          "texto": "Dt 07:03",
+          "livro": "Dt",
+          "capitulo": 7,
+          "versiculo": 3
+        },
+        {
+          "texto": "Jz 14:1",
+          "livro": "Jz",
+          "capitulo": 14,
+          "versiculo": 1
+        },
+        {
+          "texto": "1 Kin 11:1",
+          "livro": "1Rs",
+          "capitulo": 11,
+          "versiculo": 1
+        },
+        {
+          "texto": "2 Cor. 06:14",
+          "livro": "2Co",
+          "capitulo": 6,
+          "versiculo": 14
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0115",
+      "referencia": "9:13",
+      "capitulo": 9,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "9:13",
+      "pagina_original": 568,
+      "remissoes": [],
+      "texto": "menos de nossas iniqüidades merecia. A restauração foi na base da graça e da promessa da aliança abraâmica ( Deut. 4:25-31 ). Assim também foi a entrada inicial para a terra ( Deut. 09:05 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 568,
+        "rotulo_impresso": "9:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 4:25",
+          "livro": "Dt",
+          "capitulo": 4,
+          "versiculo": 25
+        },
+        {
+          "texto": "Deut. 09:05",
+          "livro": "Dt",
+          "capitulo": 9,
+          "versiculo": 5
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0116",
+      "referencia": "9:14",
+      "capitulo": 9,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "9:14",
+      "pagina_original": 568,
+      "remissoes": [],
+      "texto": "nenhum remanescente. Esdras teme que a violação atual aliança pode resultar no julgamento final. Embora o julgamento mais tarde viria sobre a nação ( Lc 20:9-19 ), mesmo assim, haveria um remanescente segundo a graça ( Rom. 11:1-5 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 568,
+        "rotulo_impresso": "9:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Lc 20:9",
+          "livro": "Lc",
+          "capitulo": 20,
+          "versiculo": 9
+        },
+        {
+          "texto": "Rom. 11:1",
+          "livro": "Rm",
+          "capitulo": 11,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0117",
+      "referencia": "9:15",
+      "capitulo": 9,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "9:15",
+      "pagina_original": 568,
+      "remissoes": [],
+      "texto": "A conclusão de Esdras é que mesmo agora as pessoas vivem só por causa da graça de Deus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 568,
+        "rotulo_impresso": "9:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0118",
+      "referencia": "10:1",
+      "capitulo": 10,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 10,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "10:1",
+      "pagina_original": 568,
+      "remissoes": [],
+      "texto": "Esdras ... choro. Outros líderes havia estabelecido o ritmo para o pecado ( 9:02 ). Agora Esdras definir o ritmo de arrependimento, e não por exortando o povo a lamentar, mas por lamentar-se.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 568,
+        "rotulo_impresso": "10:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0119",
+      "referencia": "10:2",
+      "capitulo": 10,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 10,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "10:2",
+      "pagina_original": 568,
+      "remissoes": [],
+      "texto": "confissão de Esdras em 09:13 , 14 tornaram-se a confissão do povo através de um de seus líderes, Secanias. há esperança. Secanias encorajados Esdras que nem tudo estava perdido.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 568,
+        "rotulo_impresso": "10:2"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0120",
+      "referencia": "10:3",
+      "capitulo": 10,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 10,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "10:3",
+      "pagina_original": 568,
+      "remissoes": [],
+      "texto": "fazer um pacto. Esta não foi uma inteiramente nova aliança, mas a renovação da aliança mosaica, em termos de um juramento (v. 5 ) para manter a estipulação sobre casamentos mistos ( Dt 07:03. ;. cf . Jer 34 :8-22 para uma renovação do pacto similar). repudiar. Esta não é a frase hebraica usual para o divórcio, e é usado aqui apenas para arrumar uma esposa. A expressão hebraica em v 2 (\"ter se casado com mulheres ...\") não é a frase usual para o casamento, e é usado da mesma forma que somente em Neemias. 13 , em uma situação análoga. A escolha do autor de língua parece indicar que ele não considerava os sindicatos como casamentos legítimos, nem o envio de longe como o divórcio real. de acordo com a lei. A lei não prevê explicitamente para essa situação exata. A frase pode referir-se a enviar uma mulher para longe com seus filhos, algumas provisões ( Gn 21:14 ), e certos direitos legais ( Deut. 21:10-14 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 568,
+        "rotulo_impresso": "10:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Dt 07:03",
+          "livro": "Dt",
+          "capitulo": 7,
+          "versiculo": 3
+        },
+        {
+          "texto": "Jer 34 :8",
+          "livro": "Jr",
+          "capitulo": 34,
+          "versiculo": 8
+        },
+        {
+          "texto": "Gn 21:14",
+          "livro": "Gn",
+          "capitulo": 21,
+          "versiculo": 14
+        },
+        {
+          "texto": "Deut. 21:10",
+          "livro": "Dt",
+          "capitulo": 21,
+          "versiculo": 10
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0121",
+      "referencia": "10:5",
+      "capitulo": 10,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 10,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "10:5",
+      "pagina_original": 568,
+      "remissoes": [],
+      "texto": "Esdras se levantou. Esdras respondeu ao incentivo de Secanias e colocar o seu conselho em prática. feito ... todo o Israel prestar juramento. A aliança era condicional, como a tomada de posse do juramento pelos israelitas e não pelo Senhor indica (09:09 nota; . Jer 34:8-22 ).10:06 da câmara. Localizado no templo. nem comer pão nem beber água. Um jejum total era rara ( Deut. 09:18 ). O jejum indica que Esdras não acho que os exilados estavam imunes aos castigos do convênio, com base em um juramento sozinho.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 568,
+        "rotulo_impresso": "10:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jer 34:8",
+          "livro": "Jr",
+          "capitulo": 34,
+          "versiculo": 8
+        },
+        {
+          "texto": "Deut. 09:18",
+          "livro": "Dt",
+          "capitulo": 9,
+          "versiculo": 18
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0122",
+      "referencia": "10:8",
+      "capitulo": 10,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 10,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "10:8",
+      "pagina_original": 569,
+      "remissoes": [],
+      "texto": "dentro de três dias. Três dias foi tempo suficiente para que qualquer que desejasse viajar para Jerusalém, devido ao reduzido território de Judá. perdido ... banido. não cumprimento teria resultado na perda de propriedade e excomunhão ( 07:26 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 569,
+        "rotulo_impresso": "10:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0123",
+      "referencia": "10:9",
+      "capitulo": 10,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 10,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "10:9",
+      "pagina_original": 569,
+      "remissoes": [],
+      "texto": "Judá e Benjamin. Ver nota de 1:5. o nono mês, no vigésimo dia do mês. Era dezembro, na estação fria e chuvosa. Jerusalém é mais frio do que a maioria da zona rural em torno dele, e precipitação na região é mais concentrado do que em climas temperados.todas as pessoas. As pessoas como um todo responderam ao anúncio. tremendo por causa deste assunto. angústia de Esdras tinha se espalhado por toda a população (v. 1 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 569,
+        "rotulo_impresso": "10:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0124",
+      "referencia": "10:11",
+      "capitulo": 10,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 10,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "10:11",
+      "pagina_original": 569,
+      "remissoes": [],
+      "texto": "fazer uma confissão. Lit. \"Dar graças e louvor a.\" Quando uma pessoa confessa o pecado e confia em Deus por misericórdia, o louvor é dado a Deus. No Salmo 103 , o salmista \"abençoa\" Deus, confessando que é Deus eo que Ele tem feito.fazer a sua vontade. Confissão deve levar ao arrependimento (v. 6 nota). Apartai-vos. Veja a nota 9:11-12.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 569,
+        "rotulo_impresso": "10:11"
+      },
+      "citacoes_validadas": [],
+      "links_notas": [
+        {
+          "livro": "Ed",
+          "capitulo": 9,
+          "versiculo": 11,
+          "origem_textual": "Veja a nota 9:11"
+        }
+      ]
+    },
+    {
+      "id": "gen-ed-0125",
+      "referencia": "10:12",
+      "capitulo": 10,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 10,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "10:12",
+      "pagina_original": 569,
+      "remissoes": [],
+      "texto": "toda a congregação respondeu. Não só todos os homens estavam reunidos e expressou sua angústia (v. 9 ), mas eles também concordaram com Esdras quanto ao seu pecado e culpa.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 569,
+        "rotulo_impresso": "10:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0126",
+      "referencia": "10:13",
+      "capitulo": 10,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 10,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "10:13",
+      "pagina_original": 569,
+      "remissoes": [],
+      "texto": "Mas. Esta não foi uma tentativa de escapar da responsabilidade de se arrepender, mas uma expressão de preocupação genuína de que o arrependimento ser realizada também.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 569,
+        "rotulo_impresso": "10:13"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0127",
+      "referencia": "10:15",
+      "capitulo": 10,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 10,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "10:15",
+      "pagina_original": 569,
+      "remissoes": [],
+      "texto": "opuseram. Eles provavelmente se opôs ao atraso, embora possam se opuseram a mandar embora as mulheres estrangeiras.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 569,
+        "rotulo_impresso": "10:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ed-0128",
+      "referencia": "10:18-10:44",
+      "capitulo": 10,
+      "versiculos": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 10,
+          "versiculo": 18
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 19
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 20
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 21
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 22
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 23
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 24
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 25
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 26
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 27
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 28
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 29
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 30
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 31
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 32
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 33
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 34
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 35
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 36
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 37
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 38
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 39
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 40
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 41
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 42
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 43
+        },
+        {
+          "capitulo": 10,
+          "versiculo": 44
+        }
+      ],
+      "titulo": "10:18-10:44",
+      "pagina_original": 569,
+      "remissoes": [],
+      "texto": "A partir desta lista dos acusados de casamentos, é evidente que o indivíduo que pecados não podem encontrar refúgio dentro da comunidade maior ( Deut. 29:1921 ). Mas para aqueles que irão beneficiar do sacrifício providenciado por Deus há sempre perdão (v. 19 ). O LIVRO DE",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 569,
+        "rotulo_impresso": "10:18-10:44"
+      },
+      "citacoes_validadas": []
+    }
+  ],
+  "artigos": [],
+  "remissoes": []
+}

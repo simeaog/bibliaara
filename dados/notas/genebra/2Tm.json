@@ -1,0 +1,2710 @@
+{
+  "schema": "notas-genebra-v1",
+  "livro": "2Tm",
+  "titulo": "2 Timóteo",
+  "fonte": {
+    "titulo": "Bíblia de Estudo de Genebra",
+    "arquivo": "biblia-de-estudo-genebra.pdf",
+    "paginas_pdf": [
+      1598,
+      1607
+    ],
+    "observacao": "Texto transcrito do PDF fornecido; inconsistências linguísticas da fonte não foram corrigidas por suposição."
+  },
+  "estado_editorial": "revisao_estrutural_lote_2_com_pendencias",
+  "notas": [
+    {
+      "id": "gen-2tm-0001",
+      "referencia": "1:1-1:2",
+      "capitulo": 1,
+      "versiculos": [
+        1,
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "1:1-1:2",
+      "pagina_original": 1598,
+      "remissoes": [],
+      "texto": "saudação de abertura, incluindo o remetente, destinatário, e bênção.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1598,
+        "rotulo_impresso": "1:1-1:2"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0002",
+      "referencia": "1:1",
+      "capitulo": 1,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "1:1",
+      "pagina_original": 1598,
+      "remissoes": [],
+      "texto": "apóstolo de Cristo Jesus. Uma enviado como representante oficial de Cristo (2 Coríntios. 01:01 nota). . pela vontade de Deus, Paulo identifica Aquele que o comissionado ( 1 Co 1:01. ; . 2 Coríntios 1:01 ; . Ef 1:01 ; Colossenses 1:01 ). segundo a promessa da vida que está em Cristo Jesus. O papel do apóstolo é proclamar a vida que está em Cristo (1 Tm. 1:16 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1598,
+        "rotulo_impresso": "1:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Coríntios. 01:01",
+          "livro": "2Co",
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "texto": "2 Coríntios 1:01",
+          "livro": "2Co",
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "texto": "Ef 1:01",
+          "livro": "Ef",
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "texto": "Colossenses 1:01",
+          "livro": "Cl",
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0003",
+      "referencia": "1:2",
+      "capitulo": 1,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "1:2",
+      "pagina_original": 1598,
+      "remissoes": [],
+      "texto": ". filho amado Veja Introdução à 1 Timóteo: Data e ocasião; 1 Coríntios. 04:17 (cf. 1 Tm. 1:02 ). Graça ... nosso Senhor. Ver nota 1 Tm. 01:02.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1598,
+        "rotulo_impresso": "1:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Coríntios. 04:17",
+          "livro": "1Co",
+          "capitulo": 4,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0004",
+      "referencia": "1:3-1:5",
+      "capitulo": 1,
+      "versiculos": [
+        3,
+        4,
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "1:3-1:5",
+      "pagina_original": 1598,
+      "remissoes": [],
+      "texto": "como na maioria de suas cartas (as exceções são Gálatas, 1 Timóteo e Tito), Paul segue sua saudação com uma seção de dar graças a Deus pelos destinatários da carta. Aqui, ele se concentra em seu relacionamento com Timoteo e sua confiança na fé de Timóteo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1598,
+        "rotulo_impresso": "1:3-1:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0005",
+      "referencia": "1:4",
+      "capitulo": 1,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "1:4",
+      "pagina_original": 1598,
+      "remissoes": [],
+      "texto": "Lembro-me de suas lágrimas. Provavelmente as lágrimas Timóteo derramou a última vez que Paul deixou. Anseio vê-lo. Paulo antecipa seu pedido em 4:09 , 4:21 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1598,
+        "rotulo_impresso": "1:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0006",
+      "referencia": "1:5",
+      "capitulo": 1,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "1:5",
+      "pagina_original": 1598,
+      "remissoes": [],
+      "texto": "Lois ... Eunice. Essas mulheres são nomeados somente aqui no Novo Testamento. Veja Introdução à 1 Timóteo: Data e ocasião.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1598,
+        "rotulo_impresso": "1:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0007",
+      "referencia": "1:6-1:14",
+      "capitulo": 1,
+      "versiculos": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "1:6-1:14",
+      "pagina_original": 1598,
+      "remissoes": [],
+      "texto": "Paul se move para dentro do corpo de carta. Como ele exorta Timóteo a ousadia e fidelidade, Paulo discute o evangelho e seu próprio papel em proclamá-lo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1598,
+        "rotulo_impresso": "1:6-1:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0008",
+      "referencia": "1:6",
+      "capitulo": 1,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "1:6",
+      "pagina_original": 1598,
+      "remissoes": [],
+      "texto": "viva a chama do dom de Deus. Esta expressão forte sugere que Timóteo estava sendo menos forte do que ele deveria ter sido em usar o dom espiritual que Deus lhe dera.imposição das minhas mãos. Ver nota 1 Tm. 01:18.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1598,
+        "rotulo_impresso": "1:6"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0009",
+      "referencia": "1:7",
+      "capitulo": 1,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "1:7",
+      "pagina_original": 1598,
+      "remissoes": [],
+      "texto": "medo. Ou, \"covardia\". Esta expressão forte era necessário, dada a timidez natural de Timóteo e da gravidade de sua situação.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1598,
+        "rotulo_impresso": "1:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0010",
+      "referencia": "1:8",
+      "capitulo": 1,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "1:8",
+      "pagina_original": 1598,
+      "remissoes": [],
+      "texto": "mim, seu prisioneiro. Paulo está na prisão em Roma ( 02:09 ; Introdução: Data e ocasião).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1598,
+        "rotulo_impresso": "1:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0011",
+      "referencia": "1:9",
+      "capitulo": 1,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "1:9",
+      "pagina_original": 1598,
+      "remissoes": [],
+      "texto": "para uma santa vocação. O objetivo da eleição e chamado de Deus é a santificação do Seu povo ( Ef. 1:04 ). não ... graça. Esta é uma afirmação maravilhosa que a salvação é pela graça, não por mérito humano ( Ef. 02:08 , 9 ). por causa de sua própria finalidade. decreto da redenção de Deus é baseada unicamente em sua própria determinação e boa vontade. Em outros lugares, este propósito divino é identificado como misericórdia ( Tito 3:5) e amor ( Ef. 1:04 , 5 ). antes dos séculos começou. Uma afirmação que o decreto divino de redenção por meio de Cristo é desde a eternidade ( Ef 1:04. ; Tito 1:2 ; 1 Pedro 1:20. ; Ap 13:8 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1598,
+        "rotulo_impresso": "1:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef. 1:04",
+          "livro": "Ef",
+          "capitulo": 1,
+          "versiculo": 4
+        },
+        {
+          "texto": "Ef. 02:08",
+          "livro": "Ef",
+          "capitulo": 2,
+          "versiculo": 8
+        },
+        {
+          "texto": "Tito 3:5",
+          "livro": "Tt",
+          "capitulo": 3,
+          "versiculo": 5
+        },
+        {
+          "texto": "Ef. 1:04",
+          "livro": "Ef",
+          "capitulo": 1,
+          "versiculo": 4
+        },
+        {
+          "texto": "Ef 1:04",
+          "livro": "Ef",
+          "capitulo": 1,
+          "versiculo": 4
+        },
+        {
+          "texto": "Tito 1:2",
+          "livro": "Tt",
+          "capitulo": 1,
+          "versiculo": 2
+        },
+        {
+          "texto": "1 Pedro 1:20",
+          "livro": "1Pe",
+          "capitulo": 1,
+          "versiculo": 20
+        },
+        {
+          "texto": "Ap 13:8",
+          "livro": "Ap",
+          "capitulo": 13,
+          "versiculo": 8
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0012",
+      "referencia": "1:10",
+      "capitulo": 1,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "1:10",
+      "pagina_original": 1599,
+      "remissoes": [],
+      "texto": ". nosso Salvador Cristo Jesus Cristo é o Mediador do pacto da graça ( Tito 1:04 ; 02:13 ; 03:06 ). que aboliu a morte e trouxe vida e imortalidade à luz. Ou seja, por meio de Sua morte e ressurreição ( Hb 2:14. , 15 ; Ap 1:18 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1599,
+        "rotulo_impresso": "1:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Tito 1:04",
+          "livro": "Tt",
+          "capitulo": 1,
+          "versiculo": 4
+        },
+        {
+          "texto": "Hb 2:14",
+          "livro": "Hb",
+          "capitulo": 2,
+          "versiculo": 14
+        },
+        {
+          "texto": "Ap 1:18",
+          "livro": "Ap",
+          "capitulo": 1,
+          "versiculo": 18
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0013",
+      "referencia": "1:11",
+      "capitulo": 1,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "1:11",
+      "pagina_original": 1599,
+      "remissoes": [],
+      "texto": "pregador. Veja 1 Tm. 02:07 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1599,
+        "rotulo_impresso": "1:11"
+      },
+      "citacoes_validadas": [],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      }
+    },
+    {
+      "id": "gen-2tm-0014",
+      "referencia": "1:12",
+      "capitulo": 1,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "1:12",
+      "pagina_original": 1599,
+      "remissoes": [],
+      "texto": "eu sofro. Paulo está na prisão (v. 8 ; 02:09 ). . Porque não me envergonho Tendo exortou Timóteo não ter vergonha de falar de Cristo (v. 8 ), Paulo apresenta-se como um modelo de coragem em face do sofrimento ( 2:810 ; 3:10 , 11 ).naquele dia. Judgment Day (v. 18 ; 04:08 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1599,
+        "rotulo_impresso": "1:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0015",
+      "referencia": "1:13",
+      "capitulo": 1,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "1:13",
+      "pagina_original": 1599,
+      "remissoes": [],
+      "texto": "sãs palavras. Este tema é executado ao longo das Cartas Pastorais (1 Tm. 1:10 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1599,
+        "rotulo_impresso": "1:13"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0016",
+      "referencia": "1:14",
+      "capitulo": 1,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "1:14",
+      "pagina_original": 1599,
+      "remissoes": [],
+      "texto": "o bom depósito que lhe foi confiada. Veja a nota 1 Tm. 06:20.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1599,
+        "rotulo_impresso": "1:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0017",
+      "referencia": "1:15-1:18",
+      "capitulo": 1,
+      "versiculos": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "1:15-1:18",
+      "pagina_original": 1599,
+      "remissoes": [],
+      "texto": "A preocupação de Paulo que Timóteo ser fiel leva para expor exemplos específicos de infidelidade e fidelidade.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1599,
+        "rotulo_impresso": "1:15-1:18"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0018",
+      "referencia": "1:15",
+      "capitulo": 1,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "1:15",
+      "pagina_original": 1599,
+      "remissoes": [],
+      "texto": "todos. Paul provavelmente está escrevendo com exagero intencional para se certificar de que seus leitores ver a extensão da deslealdade. Ásia. uma província romana em todo o Mar Egeu da Grécia e hoje parte da Turquia ocidental. Éfeso, onde Timóteo estava servindo como representante de Paulo, foi a principal cidade desta província. Figelo e Hermógenes. Não mencionado em outras partes do Novo Testamento. Provavelmente Paulo menciona-los, porque ele tinha contado com o seu apoio.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1599,
+        "rotulo_impresso": "1:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0019",
+      "referencia": "1:16",
+      "capitulo": 1,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "1:16",
+      "pagina_original": 1599,
+      "remissoes": [],
+      "texto": "Onesíforo. Um membro da igreja de Éfeso que se distinguiu pela sua lealdade a Paulo (v. 18 ;. cf 04:19 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1599,
+        "rotulo_impresso": "1:16"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0020",
+      "referencia": "1:17",
+      "capitulo": 1,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "1:17",
+      "pagina_original": 1599,
+      "remissoes": [],
+      "texto": "quando chegou a Roma. Onesíforo pode ter vindo a Roma para ajudar Paulo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1599,
+        "rotulo_impresso": "1:17"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0021",
+      "referencia": "1:18",
+      "capitulo": 1,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "1:18",
+      "pagina_original": 1599,
+      "remissoes": [],
+      "texto": "desse dia. O Dia do Juízo (v. 12 ; 04:08 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1599,
+        "rotulo_impresso": "1:18"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0022",
+      "referencia": "2:1-2:13",
+      "capitulo": 2,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "2:1-2:13",
+      "pagina_original": 1599,
+      "remissoes": [],
+      "texto": "Paulo novamente exorta Timóteo a ser fiel, começando com três analogias da vida cotidiana que enfatizam devoção sincera a uma tarefa.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1599,
+        "rotulo_impresso": "2:1-2:13"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0023",
+      "referencia": "2:1",
+      "capitulo": 2,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "2:1",
+      "pagina_original": 1599,
+      "remissoes": [],
+      "texto": "o meu filho. Ver nota de 1:2.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1599,
+        "rotulo_impresso": "2:1"
+      },
+      "citacoes_validadas": [],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      }
+    },
+    {
+      "id": "gen-2tm-0024",
+      "referencia": "2:2",
+      "capitulo": 2,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "2:2",
+      "pagina_original": 1599,
+      "remissoes": [],
+      "texto": ". muitas testemunhas Isto pode referir-se a ordenação de Timóteo ( 1:06 ; . 1 Tm 1:18 ; 04:14 ). homens fiéis, que sejam capazes de ensinar outros. Presumivelmente bispos ou presbíteros ( 1 Tm 3:02. ; 05:17 ;. cf Tito 1:7 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1599,
+        "rotulo_impresso": "2:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Tito 1:7",
+          "livro": "Tt",
+          "capitulo": 1,
+          "versiculo": 7
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0025",
+      "referencia": "2:5-2:6",
+      "capitulo": 2,
+      "versiculos": [
+        5,
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "2:5-2:6",
+      "pagina_original": 1599,
+      "remissoes": [],
+      "texto": "coroado ... colheitas. Estas duas analogias adicionar uma promessa de recompensa futura (vv.10-12 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1599,
+        "rotulo_impresso": "2:5-2:6"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0026",
+      "referencia": "2:8",
+      "capitulo": 2,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "2:8",
+      "pagina_original": 1599,
+      "remissoes": [],
+      "texto": "ressuscitou dentre os mortos. A ressurreição de Cristo é o centro da teologia de Paulo ( Rom 6:4-10. ; . 1 Co 15:12-22 ). É a base para a esperança expressa em vv. 11 , 12 . . geração de Davi Jesus cumpre a promessa de Deus para conceder a um dos descendentes de Davi um reino eterno ( 2 Sam 7:12-16. ; Matt 01:01. ; Marcos 12:35 ; Lucas 1:32 , 33 ; João 7: 42 ; Atos 2:30-36 ; Ap. 05:05 ). Para a associação da ressurreição de Cristo e Sua descendência de David, ver Rom. 1:03 , 4 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1599,
+        "rotulo_impresso": "2:8"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom 6:4",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 4
+        },
+        {
+          "texto": "Matt 01:01",
+          "livro": "Mt",
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "texto": "Marcos 12:35",
+          "livro": "Mc",
+          "capitulo": 12,
+          "versiculo": 35
+        },
+        {
+          "texto": "Lucas 1:32",
+          "livro": "Lc",
+          "capitulo": 1,
+          "versiculo": 32
+        },
+        {
+          "texto": "João 7: 42",
+          "livro": "Jo",
+          "capitulo": 7,
+          "versiculo": 42
+        },
+        {
+          "texto": "Atos 2:30",
+          "livro": "At",
+          "capitulo": 2,
+          "versiculo": 30
+        },
+        {
+          "texto": "Ap. 05:05",
+          "livro": "Ap",
+          "capitulo": 5,
+          "versiculo": 5
+        },
+        {
+          "texto": "Rom. 1:03",
+          "livro": "Rm",
+          "capitulo": 1,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0027",
+      "referencia": "2:9",
+      "capitulo": 2,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "2:9",
+      "pagina_original": 1600,
+      "remissoes": [],
+      "texto": "Eu estou sofrendo. Ver nota 01:08.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1600,
+        "rotulo_impresso": "2:9"
+      },
+      "citacoes_validadas": [],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      },
+      "links_notas": [
+        {
+          "livro": "2Tm",
+          "capitulo": 1,
+          "versiculo": 8,
+          "origem_textual": "Ver nota 01:08"
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0028",
+      "referencia": "2:10",
+      "capitulo": 2,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "2:10",
+      "pagina_original": 1600,
+      "remissoes": [],
+      "texto": "eleitos. Aqueles a quem Deus escolheu para ser salvo ( Tito 1:01 ). a salvação que está em Cristo Jesus. A salvação que vem pela fé em Cristo ( 3:15 ). Consulte \"Salvação\" em 2 Coríntios. 06:05 . glória eterna. Esta glória é a salvação final, completa dos eleitos na nova ordem de Deus. Os santos terão corpos ressuscitados e naturezas humanos transformados ( 1 Coríntios. 15:42-49 ). Eles vão experimentar o triunfo de Cristo sobre o pecado ea morte, e sei plenitude de alegria em uma vida segura para eles pela morte de Cristo, ressurreição e ascensão (v. 11 ; . Matt 13:43 ;. 1 Tm 1:16 nota; cf. Salmos 16:11 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1600,
+        "rotulo_impresso": "2:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Tito 1:01",
+          "livro": "Tt",
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "texto": "2 Coríntios. 06:05",
+          "livro": "2Co",
+          "capitulo": 6,
+          "versiculo": 5
+        },
+        {
+          "texto": "1 Coríntios. 15:42",
+          "livro": "1Co",
+          "capitulo": 15,
+          "versiculo": 42
+        },
+        {
+          "texto": "Matt 13:43",
+          "livro": "Mt",
+          "capitulo": 13,
+          "versiculo": 43
+        },
+        {
+          "texto": "Salmos 16:11",
+          "livro": "Sl",
+          "capitulo": 16,
+          "versiculo": 11
+        }
+      ],
+      "texto_fonte_original": "eleitos. Aqueles a quem Deus escolheu para ser salvo ( Tito 1:01 ). a salvação que está em Cristo Jesus. A salvação que vem pela fé em Cristo ( 3:15 ). Consulte \"Salvação\" em 2 Coríntios. 06:05 . glória eterna. Esta glória é a salvação final, completa dos eleitos na nova ordem de Deus. Os santos terão corpos ressuscitados e naturezas humanos transformados ( 1 Coríntios. 15:42-49 ). Eles vão experimentar o triunfo de Cristo sobre o pecado ea morte, e sei plenitude de alegria em uma vida segura para eles pela morte de Cristo, ressurreição e ascensão (v. 11 ; . Matt 13:43 ;. 1 Tm 1:16 nota; cf. Ester. 16:11 ).",
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "nome_livro_incompativel",
+            "original": "Ester. 16:11",
+            "corrigido": "Salmos 16:11",
+            "metodo": "Ester não possui este capítulo; o versículo foi encontrado em Salmos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gen-2tm-0029",
+      "referencia": "2:11",
+      "capitulo": 2,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "2:11",
+      "pagina_original": 1600,
+      "remissoes": [],
+      "texto": "O ditado é confiável. Veja a nota 1 Tm. 1:15. O que se segue pode ser parte de um hino cristão primitivo. Se já morremos com ele. Uma referência a união do crente com Cristo em Sua morte na cruz ( Rom. 6:3-11 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1600,
+        "rotulo_impresso": "2:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 6:3",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0030",
+      "referencia": "2:12",
+      "capitulo": 2,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "2:12",
+      "pagina_original": 1600,
+      "remissoes": [],
+      "texto": "se perseveramos. Refere-se à perseverança em face do sofrimento (v. 10 ). também reinaremos com ele. imagem Um Novo Testamento para a glória eterna que os cristãos recebem por meio de Cristo ( Mateus 19:28. ; . Rom 5:17 ; Ap 3:21 ; 05:10 ; 20:04 , 6 ; 22 : 5 ). se o negarmos, ele também nos negará. Um aviso sóbrio contra a apostasia ( Matt. 10:33 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1600,
+        "rotulo_impresso": "2:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Mateus 19:28",
+          "livro": "Mt",
+          "capitulo": 19,
+          "versiculo": 28
+        },
+        {
+          "texto": "Rom 5:17",
+          "livro": "Rm",
+          "capitulo": 5,
+          "versiculo": 17
+        },
+        {
+          "texto": "Ap 3:21",
+          "livro": "Ap",
+          "capitulo": 3,
+          "versiculo": 21
+        },
+        {
+          "texto": "Matt. 10:33",
+          "livro": "Mt",
+          "capitulo": 10,
+          "versiculo": 33
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0031",
+      "referencia": "2:13",
+      "capitulo": 2,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "2:13",
+      "pagina_original": 1600,
+      "remissoes": [],
+      "texto": "se somos infiéis, ele permanece fiel. Esta é uma afirmação maravilhosa de garantia de que embora nós somos chamados a suportar e ser fiel, a salvação não repousa em última análise, de nossa fidelidade, mas sobre a de Cristo (v. 19 ). ele não pode negar a si mesmo. esperança cristã está enraizada firmemente no caráter imutável de Deus ( Nm 23:19. ; Tito 1:2 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1600,
+        "rotulo_impresso": "2:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Nm 23:19",
+          "livro": "Nm",
+          "capitulo": 23,
+          "versiculo": 19
+        },
+        {
+          "texto": "Tito 1:2",
+          "livro": "Tt",
+          "capitulo": 1,
+          "versiculo": 2
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0032",
+      "referencia": "2:14",
+      "capitulo": 2,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "2:14",
+      "pagina_original": 1600,
+      "remissoes": [],
+      "texto": "discussão sobre as palavras. Uma das características dos falsos mestres (v. 23 ; . 1 Tm 1:04 ; 06:04 ; Tito 3:09 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1600,
+        "rotulo_impresso": "2:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Tito 3:09",
+          "livro": "Tt",
+          "capitulo": 3,
+          "versiculo": 9
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0033",
+      "referencia": "2:15",
+      "capitulo": 2,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "2:15",
+      "pagina_original": 1600,
+      "remissoes": [],
+      "texto": ". pela palavra da verdade do evangelho ( 02:08 , 9 ; 04:02 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1600,
+        "rotulo_impresso": "2:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0034",
+      "referencia": "2:17",
+      "capitulo": 2,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "2:17",
+      "pagina_original": 1600,
+      "remissoes": [],
+      "texto": "Himeneu. Mencionado também em 1 Tm. 01:19 , 20 como alguém que fez \"naufrágio\" de sua fé. Fileto. Mencionado em nenhum outro lugar no Novo Testamento.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1600,
+        "rotulo_impresso": "2:17"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0035",
+      "referencia": "2:18",
+      "capitulo": 2,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "2:18",
+      "pagina_original": 1600,
+      "remissoes": [],
+      "texto": ". ressurreição já aconteceu Essa crença gnóstica negou a futura ressurreição corporal dos cristãos e afirmou, em vez de uma ressurreição espiritual na conversão; que resultou em uma ênfase exagerada na experiência atual ( 1 Coríntios. 15:12-14 ). Eles estão atrapalhando a fé de alguns. As doutrinas dos falsos mestres são incompatíveis com o evangelho. Timóteo deve advertir a igreja contra eles (v. 14 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1600,
+        "rotulo_impresso": "2:18"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Coríntios. 15:12",
+          "livro": "1Co",
+          "capitulo": 15,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0036",
+      "referencia": "2:19",
+      "capitulo": 2,
+      "versiculos": [
+        19
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 19
+        }
+      ],
+      "titulo": "2:19",
+      "pagina_original": 1601,
+      "remissoes": [],
+      "texto": "fundamento de Deus firme. Igreja (cf. 1 Tm. 3:15 ), que é eleito de Deus.stands. Em contraste com aqueles que se afaste (v.18 ).selar. Uma expressão de propriedade e segurança. O Senhor conhece os que são dele. Uma cotação do NUM. 16:05 (de acordo com a tradução Setenta). Inscrita sobre o povo de Deus é o Seu decreto eterno de eleição (v. 11 ), o que garante a segurança do corpo de Cristo ( João 10:29 ). Vamos todos ... partir. Também inscrito na associação da igreja de Deus é o Seu chamado à santidade (v. 21 ), incluindo o repúdio da falsa doutrina.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1601,
+        "rotulo_impresso": "2:19"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "NUM. 16:05",
+          "livro": "Nm",
+          "capitulo": 16,
+          "versiculo": 5
+        },
+        {
+          "texto": "João 10:29",
+          "livro": "Jo",
+          "capitulo": 10,
+          "versiculo": 29
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0037",
+      "referencia": "2:20-2:21",
+      "capitulo": 2,
+      "versiculos": [
+        20,
+        21
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 20
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 21
+        }
+      ],
+      "titulo": "2:20-2:21",
+      "pagina_original": 1601,
+      "remissoes": [],
+      "texto": "Estes versos são um exemplo da vida cotidiana da importância da santidadeestar separados para uma tarefa nobre (piedoso).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1601,
+        "rotulo_impresso": "2:20-2:21"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0038",
+      "referencia": "2:23",
+      "capitulo": 2,
+      "versiculos": [
+        23
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 23
+        }
+      ],
+      "titulo": "2:23",
+      "pagina_original": 1601,
+      "remissoes": [],
+      "texto": "controvérsias ... brigas. Ver nota 02:14.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1601,
+        "rotulo_impresso": "2:23"
+      },
+      "citacoes_validadas": [],
+      "links_notas": [
+        {
+          "livro": "2Tm",
+          "capitulo": 2,
+          "versiculo": 14,
+          "origem_textual": "Ver nota 02:14"
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0039",
+      "referencia": "2:25-2:26",
+      "capitulo": 2,
+      "versiculos": [
+        25,
+        26
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 25
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 26
+        }
+      ],
+      "titulo": "2:25-2:26",
+      "pagina_original": 1601,
+      "remissoes": [],
+      "texto": "O cristão nunca deve assumir que aqueles que estão enlaçados por falso ensino do diabo estão irremediavelmente perdidos. O evangelho deve ser proclamado a todos.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1601,
+        "rotulo_impresso": "2:25-2:26"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0040",
+      "referencia": "3:1-3:9",
+      "capitulo": 3,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "3:1-3:9",
+      "pagina_original": 1601,
+      "remissoes": [],
+      "texto": "Paulo continua no tema do falso ensino voltando-se para um ataque contra os falsos mestres-se, observando o seu impacto sobre a igreja em Éfeso, mas concluindo com a afirmação de que eles não terão sucesso no final.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1601,
+        "rotulo_impresso": "3:1-3:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0041",
+      "referencia": "3:1",
+      "capitulo": 3,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "3:1",
+      "pagina_original": 1601,
+      "remissoes": [],
+      "texto": "últimos dias. A era inaugurada pelo Primeiro Advento de Cristo e completado por Sua segunda (1 Tm. 4:01 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1601,
+        "rotulo_impresso": "3:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0042",
+      "referencia": "3:5",
+      "capitulo": 3,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "3:5",
+      "pagina_original": 1601,
+      "remissoes": [],
+      "texto": "tendo a aparência de piedade, mas negando o seu poder. O que faz com que os falsos mestres tão perigoso é que eles parecem ser cristãos ( Matt. 07:15 , 21-23 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1601,
+        "rotulo_impresso": "3:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt. 07:15",
+          "livro": "Mt",
+          "capitulo": 7,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0043",
+      "referencia": "3:6",
+      "capitulo": 3,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "3:6",
+      "pagina_original": 1601,
+      "remissoes": [],
+      "texto": "mulheres fracas. ponto de Paulo não é que todas as mulheres são assim, mas que alguns têm sido especialmente vulneráveis ao engano. Os falsos mestres em Éfeso haviam sido especialmente bem sucedida em mulheres enganadores ( 1 Tm 2:14. ; 5:13- 15 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1601,
+        "rotulo_impresso": "3:6"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0044",
+      "referencia": "3:8",
+      "capitulo": 3,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "3:8",
+      "pagina_original": 1601,
+      "remissoes": [],
+      "texto": ". Janes e Jambres Na tradição judaica, esses nomes foram dados a dois magos egípcios que se opuseram a Moisés diante de Faraó ( Ex 7. ; 8 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1601,
+        "rotulo_impresso": "3:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0045",
+      "referencia": "3:10-3:17",
+      "capitulo": 3,
+      "versiculos": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "3:10-3:17",
+      "pagina_original": 1601,
+      "remissoes": [],
+      "texto": "Com o problema dos falsos mestres em plena vista, Paulo mais uma vez voltas para exortar Timóteo a fidelidade, pela primeira vez em termos do exemplo que Paulo estabeleceu, em seguida, como a obediência às Escrituras.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1601,
+        "rotulo_impresso": "3:10-3:17"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0046",
+      "referencia": "3:10-3:11",
+      "capitulo": 3,
+      "versiculos": [
+        10,
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "3:10-3:11",
+      "pagina_original": 1601,
+      "remissoes": [],
+      "texto": "Mais uma vez, Paulo apela para a sua própria vida como um exemplo para Timóteo ( 1:11-13 ; 2:8-10 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1601,
+        "rotulo_impresso": "3:10-3:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0047",
+      "referencia": "3:11",
+      "capitulo": 3,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "3:11",
+      "pagina_original": 1601,
+      "remissoes": [],
+      "texto": "Antioquia ... Icônio ... Listra. Três cidades da província romana da Galácia, onde Paulo pregou o evangelho em sua primeira viagem missionária ( Atos 13:1414:20 ). Contra oposição significativa, Paul conseguiu estabelecer uma igreja em cada cidade ( Atos 14:21-23 ). Paulo menciona estas cidades, incluindo a casa de Timóteo de Listra, a fim de apelar para as raízes da fé de Timóteo (vv. 14 , 15 ; 01:05 ).o Senhor me salvou. Consulte 04:18 e nota.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1601,
+        "rotulo_impresso": "3:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 14:21",
+          "livro": "At",
+          "capitulo": 14,
+          "versiculo": 21
+        }
+      ],
+      "links_notas": [
+        {
+          "livro": "2Tm",
+          "capitulo": 4,
+          "versiculo": 18,
+          "origem_textual": "Consulte 04:18 e nota"
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0048",
+      "referencia": "3:12",
+      "capitulo": 3,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "3:12",
+      "pagina_original": 1602,
+      "remissoes": [],
+      "texto": ". todos os que desejam viver piedosamente serão perseguidos ... O Novo Testamento ensina que os cristãos devem esperar perseguição ( Matt 10:17. , 18 ; João 15:20 ; . 1 Pe 4:12 ; 05:09 ) .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1602,
+        "rotulo_impresso": "3:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt 10:17",
+          "livro": "Mt",
+          "capitulo": 10,
+          "versiculo": 17
+        },
+        {
+          "texto": "João 15:20",
+          "livro": "Jo",
+          "capitulo": 15,
+          "versiculo": 20
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0049",
+      "referencia": "3:14",
+      "capitulo": 3,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "3:14",
+      "pagina_original": 1602,
+      "remissoes": [],
+      "texto": "de quem você aprendeu. Uma referência a mãe ea avó de Timóteo ( 01:05 ), bem como para o próprio Paulo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1602,
+        "rotulo_impresso": "3:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0050",
+      "referencia": "3:15",
+      "capitulo": 3,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "3:15",
+      "pagina_original": 1602,
+      "remissoes": [],
+      "texto": "desde a infância. Segundo o costume, o pai judeu era começar instruindo uma criança na lei quando a criança atingir cinco anos de idade. você tem sido familiarizado com os escritos sagrados. Os falsos mestres foram interpretando mal o Antigo Testamento ( 1 Tm 1:07. ; Tito 3:09 ). Timoteo precisa lembrar a devida instrução que ele recebeu nas mãos de sua mãe e avó. Os \"escritos sagrados\" aqui são os livros do Antigo Testamento. O Novo Testamento ainda não existia como uma coleção. De fato, alguns dos livros do Novo Testamento tinha provavelmente ainda não foi escrito. salvação ... em Cristo Jesus. Antigo Testamento, interpretado corretamente, leva-nos a compreender o papel central de Jesus Cristo no plano global de Deus para a sua criação.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1602,
+        "rotulo_impresso": "3:15"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Tito 3:09",
+          "livro": "Tt",
+          "capitulo": 3,
+          "versiculo": 9
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0051",
+      "referencia": "3:16",
+      "capitulo": 3,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "3:16",
+      "pagina_original": 1602,
+      "remissoes": [
+        "genebra-artigo-2tm-001"
+      ],
+      "texto": "Toda a Escritura. O Antigo Testamento (v. 15 nota). soprada por Deus. Esta é uma das expressões mais importantes do Novo Testamento da doutrina da inspiração divina das Escrituras. A Bíblia foi soprada pelo Espírito de Deus ( 2 Ped. 1:21 ). Deus é a fonte eo derradeiro Autor das Escrituras. Embora escrita por autores humanos, a Escritura, no entanto, tem o peso de sua autoridade. Veja a nota teológica \"A Autoridade da Escritura\".",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1602,
+        "rotulo_impresso": "3:16"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Ped. 1:21",
+          "livro": "2Pe",
+          "capitulo": 1,
+          "versiculo": 21
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0052",
+      "referencia": "4:1-4:5",
+      "capitulo": 4,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "4:1-4:5",
+      "pagina_original": 1603,
+      "remissoes": [],
+      "texto": "Paulo leva a uma conclusão, o apelo a Timóteo iniciado em 1:06 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1603,
+        "rotulo_impresso": "4:1-4:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0053",
+      "referencia": "4:1",
+      "capitulo": 4,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "4:1",
+      "pagina_original": 1603,
+      "remissoes": [],
+      "texto": "na presença de Deus. Paulo menciona testemunhas para impressionar em Timóteo extrema gravidade da acusação. Cristo Jesus, que há de julgar. Porque Cristo como Juiz, consulte v 8 ; Matt. 25:3146 ; João 5:22 , 27 ; Atos 10:42 .a sua vinda. segunda vinda de Cristo (cf. v 8 ; . 1 Tm 6:14 ; Tito 2:13 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1603,
+        "rotulo_impresso": "4:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "João 5:22",
+          "livro": "Jo",
+          "capitulo": 5,
+          "versiculo": 22
+        },
+        {
+          "texto": "Atos 10:42",
+          "livro": "At",
+          "capitulo": 10,
+          "versiculo": 42
+        },
+        {
+          "texto": "Tito 2:13",
+          "livro": "Tt",
+          "capitulo": 2,
+          "versiculo": 13
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0054",
+      "referencia": "4:2",
+      "capitulo": 4,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "4:2",
+      "pagina_original": 1603,
+      "remissoes": [],
+      "texto": "a palavra. Evangelho (cf. 02:15 ). em tempo e fora de temporada. Em qualquer situação, seja bom ou ruim, a Palavra deve ser proclamada.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1603,
+        "rotulo_impresso": "4:2"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0055",
+      "referencia": "4:3",
+      "capitulo": 4,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "4:3",
+      "pagina_original": 1603,
+      "remissoes": [],
+      "texto": "sã doutrina. Ver nota 01:13. eles. Provavelmente uma referência a alguns que são associados com a igreja. comichão ouvidos. Algumas pessoas têm um fascínio interminável com tudo, mas a verdade.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1603,
+        "rotulo_impresso": "4:3"
+      },
+      "citacoes_validadas": [],
+      "links_notas": [
+        {
+          "livro": "2Tm",
+          "capitulo": 1,
+          "versiculo": 13,
+          "origem_textual": "Ver nota 01:13"
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0056",
+      "referencia": "4:4",
+      "capitulo": 4,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "4:4",
+      "pagina_original": 1603,
+      "remissoes": [],
+      "texto": "mitos. Ver nota 1 Tm. 01:04.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1603,
+        "rotulo_impresso": "4:4"
+      },
+      "citacoes_validadas": [],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      }
+    },
+    {
+      "id": "gen-2tm-0057",
+      "referencia": "4:5",
+      "capitulo": 4,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "4:5",
+      "pagina_original": 1603,
+      "remissoes": [],
+      "texto": "A exortação final para a fidelidade, mesmo que outros podem estar se afastando.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1603,
+        "rotulo_impresso": "4:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0058",
+      "referencia": "4:6-4:8",
+      "capitulo": 4,
+      "versiculos": [
+        6,
+        7,
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "4:6-4:8",
+      "pagina_original": 1603,
+      "remissoes": [],
+      "texto": "morte iminente de Paulo fornece o motivo de sua apelação estendida a Timóteo (Introdução: Data e ocasião).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1603,
+        "rotulo_impresso": "4:6-4:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0059",
+      "referencia": "4:6",
+      "capitulo": 4,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "4:6",
+      "pagina_original": 1603,
+      "remissoes": [],
+      "texto": "já. Paul aceita a inevitabilidade da sua morte, mesmo que ele ainda pode ser de vários meses de distância. derramado como uma oferta de bebida. Esta metáfora para a morte (cf. Fil. 2:17 ) é tomada a partir da linguagem do sistema sacrificial do Antigo Testamento. A libação de vinho foi derramado no santuário como uma oferenda a Deus ( 15:05 Num. , 7 , 10 ; 28:7 ). Paulo entende a sua morte iminente como uma oferenda a Cristo. minha partida. Outra metáfora para a morte ( Fp. 1:23 ). Paul segurou firmemente à esperança e certeza de um destino além-túmulo (v. 18 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1603,
+        "rotulo_impresso": "4:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Fp. 1:23",
+          "livro": "Fp",
+          "capitulo": 1,
+          "versiculo": 23
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0060",
+      "referencia": "4:7",
+      "capitulo": 4,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "4:7",
+      "pagina_original": 1604,
+      "remissoes": [],
+      "texto": "Com estas três metáforas Paul significa o fim do seu ministério. Sua preocupação não é que ele tem sido um sucesso, mas sim que ele tem sido fiel ao seu Senhor.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1604,
+        "rotulo_impresso": "4:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0061",
+      "referencia": "4:8",
+      "capitulo": 4,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "4:8",
+      "pagina_original": 1604,
+      "remissoes": [],
+      "texto": "a coroa da justiça. Talvez a coroa concedidos para a vida fiel de quem recebeu a justiça de Cristo através da fé ( Rom. 3:22 ). Mais provavelmente, esta é a coroa que consiste a vida eterna justiça-perfeito que é dado ao crente como o clímax do processo de santificação ( 2:10 ; Tiago 1:12 ; . 1 Pe 5:04 ; Ap 2:10 ) . justo juiz. Cristo em seu papel como o Juiz, que traz para a conclusão da obra que Ele começou em Seus eleitos.naquele dia. O Dia do Julgamento ( 01:12 , 18 ). a sua vinda. segunda vinda de Cristo (v. 1 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1604,
+        "rotulo_impresso": "4:8"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 3:22",
+          "livro": "Rm",
+          "capitulo": 3,
+          "versiculo": 22
+        },
+        {
+          "texto": "Tiago 1:12",
+          "livro": "Tg",
+          "capitulo": 1,
+          "versiculo": 12
+        },
+        {
+          "texto": "Ap 2:10",
+          "livro": "Ap",
+          "capitulo": 2,
+          "versiculo": 10
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0062",
+      "referencia": "4:9-4:18",
+      "capitulo": 4,
+      "versiculos": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "4:9-4:18",
+      "pagina_original": 1604,
+      "remissoes": [],
+      "texto": "Paulo agora volta-se para a sua principal razão para escrever a carta: ele quer ver Timoteo uma última vez. Paulo dá a Timóteo várias instruções a respeito de sua viagem a Roma, informa Timoteo de sua situação atual, e conclui com uma profunda expressão de confiança em seu Senhor.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1604,
+        "rotulo_impresso": "4:9-4:18"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0063",
+      "referencia": "4:9",
+      "capitulo": 4,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "4:9",
+      "pagina_original": 1604,
+      "remissoes": [],
+      "texto": "Faça o seu melhor para chegar a mim. Paulo havia sugerido seu desejo de ver Timóteo em 01:04 . em breve. Veja a nota sobre v 21.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1604,
+        "rotulo_impresso": "4:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0064",
+      "referencia": "4:10",
+      "capitulo": 4,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "4:10",
+      "pagina_original": 1604,
+      "remissoes": [],
+      "texto": "Demas. Uma colega de trabalho atual com Paulo durante sua primeira prisão romana ( Cl 4.14 ; 24 Philem. ). Tessalônica. Uma cidade na província romana da Macedónia, onde Paulo havia estabelecido uma igreja em sua segunda viagem missionária ( Atos 17:1-10 ). Crescente. Mencionado em nenhum outro lugar no Novo Testamento, ele era aparentemente um outro dos colegas de trabalho de Paulo. Galácia. uma província romana Paulo visitou em sua primeira viagem missionária (03:11 nota). Tito. Outro dos colegas de trabalho de Paulo. Veja Introdução a Tito: Data e ocasião. Dalmácia. Outro nome para a província romana de Ilíria, a província mais ocidental alcançado por Paulo em suas primeiras três viagens missionárias ( Rom. 15:19 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1604,
+        "rotulo_impresso": "4:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Cl 4.14",
+          "livro": "Cl",
+          "capitulo": 4,
+          "versiculo": 14
+        },
+        {
+          "texto": "Atos 17:1",
+          "livro": "At",
+          "capitulo": 17,
+          "versiculo": 1
+        },
+        {
+          "texto": "Rom. 15:19",
+          "livro": "Rm",
+          "capitulo": 15,
+          "versiculo": 19
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0065",
+      "referencia": "4:11",
+      "capitulo": 4,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "4:11",
+      "pagina_original": 1604,
+      "remissoes": [],
+      "texto": "Lucas. o \"médico amado\", mencionado em Colossenses 04:14 e Philem. 24 , que viajou com Paul em grande parte da sua segunda e terceira viagens missionárias (Introdução ao Lucas: Autor). Obter Marcos e traze-o contigo. Um belo exemplo de perdão cristão. Deserção de João Marcos de Paulo e Barnabé em sua primeira viagem missionária ( Atos 13:13 ) resultou na dissolução da parceria entre Paulo e Barnabé ( Atos 15:37-39 ). Mais tarde, Marcos recuperou favor de Paulo ( Col. 4:10 ; 24 Philem. ). Agora, no final de sua vida, Paul quer vê-lo \", pois ele é muito útil.\" Ministério de Timóteo ( 4:05 ) Timóteo deve ... Porque ... Compartilhe no sofrimento por causa do evangelho (1:8; 2:3) Através de tais compartilhamento de outros serão salvos (2:10) Continuar na sã doutrina (1:13; 2:15) A falsa doutrina se espalha e conduz a impiedade (2:16, 17) Foge das paixões da mocidade (2:22) Ele deve ser limpo e separado para o uso do Mestre (2:21) Evite contenda (2:23-25) Ele deve levar suavemente outros para a verdade (2:24- 26) Militantemente pregar o evangelho (4:02) Grande apostasia está chegando (4:3, 4)",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1604,
+        "rotulo_impresso": "4:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Colossenses 04:14",
+          "livro": "Cl",
+          "capitulo": 4,
+          "versiculo": 14
+        },
+        {
+          "texto": "Atos 13:13",
+          "livro": "At",
+          "capitulo": 13,
+          "versiculo": 13
+        },
+        {
+          "texto": "Atos 15:37",
+          "livro": "At",
+          "capitulo": 15,
+          "versiculo": 37
+        },
+        {
+          "texto": "Col. 4:10",
+          "livro": "Cl",
+          "capitulo": 4,
+          "versiculo": 10
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0066",
+      "referencia": "4:12",
+      "capitulo": 4,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "4:12",
+      "pagina_original": 1605,
+      "remissoes": [],
+      "texto": ". Tíquico Um colega de trabalho de Paulo mencionado em Atos 20:04 ; Ef. 06:21 ; coronel 04:07 ; Tito 3:12 .a Éfeso. Tíquico é levar esta carta a Timóteo e servir como seu substituto.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1605,
+        "rotulo_impresso": "4:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 20:04",
+          "livro": "At",
+          "capitulo": 20,
+          "versiculo": 4
+        },
+        {
+          "texto": "Ef. 06:21",
+          "livro": "Ef",
+          "capitulo": 6,
+          "versiculo": 21
+        },
+        {
+          "texto": "Tito 3:12",
+          "livro": "Tt",
+          "capitulo": 3,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0067",
+      "referencia": "4:13",
+      "capitulo": 4,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "4:13",
+      "pagina_original": 1605,
+      "remissoes": [],
+      "texto": "capa. Uma peça de vestuário de lã pesada usada para proteção contra umidade e frio. Paulo está antecipando a chegada do inverno (v. 21 ). Carpo. Mencionado em nenhum outro lugar no Novo Testamento. Trôade. Uma porta que liga a província romana da Ásia com a Macedónia através do Mar Egeu (Atos 16:07, 8 nota). Paul tinha viajado através de Trôade em sua segunda e terceira viagens missionárias ( Atos 16:08 , 11; 20:05 , 6 ). Quando Paulo estava em Trôade nesta quarta e última viagem não é clara. pergaminhos. pergaminho é um material de escrita feito de peles de animais, especialmente ovinos ou caprinos. Provavelmente Paulo estava pedindo partes do Velho Testamento.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1605,
+        "rotulo_impresso": "4:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 16:07",
+          "livro": "At",
+          "capitulo": 16,
+          "versiculo": 7
+        },
+        {
+          "texto": "Atos 16:08",
+          "livro": "At",
+          "capitulo": 16,
+          "versiculo": 8
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0068",
+      "referencia": "4:14",
+      "capitulo": 4,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "4:14",
+      "pagina_original": 1605,
+      "remissoes": [],
+      "texto": "Alexandre, o latoeiro. Ver nota 1 Tm. 1:20. me fez muito mal. Este incidente é mencionado em nenhum outro lugar no Novo Testamento. o Senhor lhe retribuirá segundo as suas obras. Ou seja, no dia do juízo final ( Mt 16:27. ; . Rom 2:06 ; Ap. 22:12 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1605,
+        "rotulo_impresso": "4:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Mt 16:27",
+          "livro": "Mt",
+          "capitulo": 16,
+          "versiculo": 27
+        },
+        {
+          "texto": "Rom 2:06",
+          "livro": "Rm",
+          "capitulo": 2,
+          "versiculo": 6
+        },
+        {
+          "texto": "Ap. 22:12",
+          "livro": "Ap",
+          "capitulo": 22,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0069",
+      "referencia": "4:16",
+      "capitulo": 4,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "4:16",
+      "pagina_original": 1605,
+      "remissoes": [],
+      "texto": "primeira defesa. Uma audiência preliminar antes do julgamento real de Paulo, que ele agora aguarda (Introdução: Data e ocasião). Que isto não seja imputado. Uma expressão de perdão em face da morte que lembra de Cristo ( Lucas 23:34 ) e Estevão ( Atos 7:60 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1605,
+        "rotulo_impresso": "4:16"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Lucas 23:34",
+          "livro": "Lc",
+          "capitulo": 23,
+          "versiculo": 34
+        },
+        {
+          "texto": "Atos 7:60",
+          "livro": "At",
+          "capitulo": 7,
+          "versiculo": 60
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0071",
+      "referencia": "4:18",
+      "capitulo": 4,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "4:18",
+      "pagina_original": 1606,
+      "remissoes": [],
+      "texto": "me livrará de todo mal. Paulo não acreditam que Cristo vai impedir que sua morte física (v. 6 ), mas está expressando sua confiança absoluta em Cristo ( 2:13 ). me trazer em segurança para o seu reino celestial. Esta é a última esperança de todos os que confiam em Cristo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1606,
+        "rotulo_impresso": "4:18"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0072",
+      "referencia": "4:19-4:21",
+      "capitulo": 4,
+      "versiculos": [
+        19,
+        20,
+        21
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 19
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 20
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 21
+        }
+      ],
+      "titulo": "4:19-4:21",
+      "pagina_original": 1606,
+      "remissoes": [],
+      "texto": "Como é seu costume, Paulo termina a carta com saudações pessoais e uma bênção.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1606,
+        "rotulo_impresso": "4:19-4:21"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0073",
+      "referencia": "4:19",
+      "capitulo": 4,
+      "versiculos": [
+        19
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 19
+        }
+      ],
+      "titulo": "4:19",
+      "pagina_original": 1606,
+      "remissoes": [],
+      "texto": "Prisca e Áquila. \"Prisca\" é uma forma abreviada de \"Priscilla\", como está escrito em outro lugar, em Atos e as cartas de Paulo. Ela e seu marido Aquila tinham sido amigos de Paulo a partir do momento que ele visitou pela primeira vez Corinto em sua segunda viagem missionária. Eles eram judeus, e como Paulo eram fabricantes de tendas ( Atos 18:02 , 3 ). Eles tinham vindo a Corinto de Roma. Mais tarde, eles acompanharam Paulo a Éfeso ( Atos 18:18 , 19 ) e organizou uma igreja casa lá por vários anos antes de retornar a Roma ( 16:03 Rom. , 4 ; 16:19 1 Coríntios. ). Tinham agora, aparentemente, voltou a Éfeso, onde Timóteo era ( 1 Tm. 1:03 ). à casa de Onesíforo. Ver nota 1:16. Esta saudação indica que Timóteo estava em Éfeso ( 01:18 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1606,
+        "rotulo_impresso": "4:19"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 18:02",
+          "livro": "At",
+          "capitulo": 18,
+          "versiculo": 2
+        },
+        {
+          "texto": "Atos 18:18",
+          "livro": "At",
+          "capitulo": 18,
+          "versiculo": 18
+        }
+      ],
+      "links_notas": [
+        {
+          "livro": "2Tm",
+          "capitulo": 1,
+          "versiculo": 16,
+          "origem_textual": "Ver nota 1:16"
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0074",
+      "referencia": "4:20",
+      "capitulo": 4,
+      "versiculos": [
+        20
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 20
+        }
+      ],
+      "titulo": "4:20",
+      "pagina_original": 1606,
+      "remissoes": [],
+      "texto": "Erasto. Presumivelmente, a mesma pessoa como tesoureiro do Corinto mencionado em Rom. 16:23 . Corinto. A capital provincial da província romana da Acaia, foi visitada por Paulo em suas segunda e terceira viagens missionárias. Corinto é 50 milhas a oeste de Atenas. . Trófimo Um membro da igreja de Éfeso que acompanhou Paulo a Jerusalém no final de sua terceira viagem missionária ( Atos 20:04 ; 21:29 ). Mileto. Um porto ao sul de Éfeso, que Paulo tinha visitado no final de sua terceira viagem missionária ( Atos 20:15 , 17 ). Quando Paulo visitou Mileto em sua quarta e última viagem não é clara.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1606,
+        "rotulo_impresso": "4:20"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 16:23",
+          "livro": "Rm",
+          "capitulo": 16,
+          "versiculo": 23
+        },
+        {
+          "texto": "Atos 20:04",
+          "livro": "At",
+          "capitulo": 20,
+          "versiculo": 4
+        },
+        {
+          "texto": "Atos 20:15",
+          "livro": "At",
+          "capitulo": 20,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-2tm-0075",
+      "referencia": "4:21",
+      "capitulo": 4,
+      "versiculos": [
+        21
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 21
+        }
+      ],
+      "titulo": "4:21",
+      "pagina_original": 1606,
+      "remissoes": [],
+      "texto": "antes do inverno. tempo do inverno impediria viagem de navio. Paul pode ter sentido que se Timóteo esperou muito tempo, ele não chegaria antes da execução de Paulo (v. 9 ). De qualquer forma, ele precisava de sua capa antes do inverno (v. 13 ). Eubulus ... Pudens e Linus e Claudia. Estes seriam os cristãos em Roma, embora nenhum é mencionado em outras partes do Novo Testamento. De acordo com a tradição católica romana Linus sucedeu Pedro como bispo de Roma.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1606,
+        "rotulo_impresso": "4:21"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2tm-0076",
+      "referencia": "4:22",
+      "capitulo": 4,
+      "versiculos": [
+        22
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 22
+        }
+      ],
+      "titulo": "4:22",
+      "pagina_original": 1607,
+      "remissoes": [],
+      "texto": "A graça seja com você. Aqui, a palavra grega para \"você\" é plural (nota de texto). Presumivelmente Paul destina a carta para ser lida para a igreja inteira (1 Tm 6:21 nota;. Tito 3:15 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1607,
+        "rotulo_impresso": "4:22"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Tito 3:15",
+          "livro": "Tt",
+          "capitulo": 3,
+          "versiculo": 15
+        }
+      ]
+    }
+  ],
+  "artigos": [
+    {
+      "id": "genebra-artigo-2tm-001",
+      "titulo": "A Autoridade da Escritura",
+      "pagina_original": 1602,
+      "paragrafos": [
+        "T princípio ele cristã da autoridade bíblica significa que Deus é o autor da Bíblia, e deulhe para dirigir a crença eo comportamento de seu povo. Nossas idéias sobre Deus e nossa conduta deve ser medido, testado e, se necessário, corrigida e ampliada, com referência à Bíblia. Autoridade é também o direito de comandar. Palavra escrita de Deus em sua verdade e sabedoria é o caminho que Deus escolheu para exercer o Seu domínio sobre nós, e as Escrituras são o instrumento do senhorio de Cristo sobre a igreja. O trabalho da Escritura na Igreja é ilustrada pelos sete cartas de Apocalipse ( Ap 2 , 3 ). A visão católica romana da Bíblia tem comprometido sua autoridade única, combinando-a com a tradição da Igreja. Católicos aceitam a Bíblia como dada por Deus a verdade, mas insistem que é incompleta sem a interpretação oficial da Igreja, uma vez que é conduzido pelo Espírito. No passado, dando a autoridade da Igreja sobre a Bíblia levou a desencorajar ou proíbam cristãos comuns de lê-lo. No presente momento, a Igreja Católica Romana incentiva todos os cristãos a ler a Bíblia. Muitos protestantes consideram a Bíblia como tendo a sua autoridade única no seu assunto, ou na experiência e no conhecimento dos autores humanos. A hipótese central é que a Bíblia continua a ser fundamentalmente um livro humano e não uma revelação divina. A Bíblia é um guia para a sua experiência religiosa, mas não é claramente distinguidos de outras fontes, tais como movimentos políticos e forças sociais. Com demasiada frequência, a Bíblia é deslocado por vozes que se opõem a ela. O protestantismo histórico aceita as Escrituras como a única revelação escrita de Deus. É inspirado, ou \"soprada por Deus\" ( 2 Tm. 3:16 ), distinguindo-a de todas as outras palavras. Como resultado, as Escrituras são infalíveis e verdadeira em tudo o que afirmam. Eles são suficientes, contendo tudo que é necessário conhecer para a salvação ea vida eterna. Elas são claras, de modo que uma pessoa sem preparação especial pode entender o que Deus requer, sem a intervenção de um intérprete oficial. O canônico Escritura é a voz de Deus no mundo. Ele tem uma autoridade, ou o direito de comando, o que corresponde ao seu divino Autor. Por esta razão, nós nos submetemos nossos pensamentos e padrões morais da Bíblia. Foi através do reconhecimento de que a Bíblia não pode estar sujeita a qualquer pessoa ou grupo, no entanto exaltado, que os Reformadores libertaram suas consciências das tradições e autoridades humanas."
+      ]
+    }
+  ],
+  "remissoes": []
+}

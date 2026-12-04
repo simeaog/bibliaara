@@ -1,0 +1,1573 @@
+{
+  "schema": "notas-genebra-v1",
+  "livro": "Jn",
+  "titulo": "Jonas",
+  "fonte": {
+    "titulo": "Bíblia de Estudo de Genebra",
+    "arquivo": "biblia-de-estudo-genebra.pdf",
+    "paginas_pdf": [
+      1081,
+      1086
+    ],
+    "observacao": "Texto transcrito do PDF fornecido; inconsistências linguísticas da fonte não foram corrigidas por suposição."
+  },
+  "estado_editorial": "revisao_estrutural_lote_2_com_pendencias",
+  "notas": [
+    {
+      "id": "gen-jn-0001",
+      "referencia": "1:1-2:10",
+      "capitulo": 1,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "1:1-2:10",
+      "pagina_original": 1081,
+      "remissoes": [],
+      "texto": "O livro do profeta Jonas cai em duas divisões principais, cada uma introduzida pela sentença: \"Agora, a palavra do SENHOR veio a Jonas. \"A primeira divisão compreende duas seções: a chamada, de vôo e julgamento de Jonas (cap. 1 ), eo salmo ação de graças (cap. 2 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1081,
+        "rotulo_impresso": "1:1-2:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-jn-0002",
+      "referencia": "1:1-1:17",
+      "capitulo": 1,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "1:1-1:17",
+      "pagina_original": 1081,
+      "remissoes": [],
+      "texto": "Esta passagem representa a resposta de Jonas desobediente à comissão como um profeta para ir a Nínive, mas não nos diz a razão de Jonas para fugir de Deus (o que não é revelado até 04:02 ). Aqui testemunhamos a interação de Jonas com os marinheiros gentios, que envolve um tema de destaque na segunda divisão, a misericórdia do Senhor do livro para os gentios. Apesar da desobediência e da hipocrisia de Jonas, os marinheiros não desprezam a Deus de Jonas, mas ver a mão clara do Deus de Israel e responder na adoração. Em contraste com Jonas, os marinheiros gentios têm o cuidado de evitar o pecado pessoal diante de Deus (v. 14 ). O profeta de Deus é julgado, mas os gentios são poupados, evento que antecipa a resposta e preservação dos ninivitas em segunda divisão do livro.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1081,
+        "rotulo_impresso": "1:1-1:17"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-jn-0003",
+      "referencia": "1:1",
+      "capitulo": 1,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "1:1",
+      "pagina_original": 1082,
+      "remissoes": [],
+      "texto": "Agora, a palavra do SENHOR veio a Jonas. Com algumas variações, frase como esta é usada algumas vezes 112 no Antigo Testamento para descrever a entrega de uma mensagem divina para um profeta. Jonas, filho de Amitai. O destinatário da revelação do Senhor é Jonas (\"pomba\"), o filho de Amitai (\"leal\" ou \"fiel\"). Esta designação identifica o profeta como o caráter histórico de 2 Kin. 14:25 , que proclamou que Jeroboão II (793-753 AC ) se recuperaria território dos sírios para o norte. Contraste mensagem de Jonas para o reino de Jeroboão com as palavras de Amós e Oséias, que profetizaram durante o período de declínio espiritual de Israel na última parte do mesmo século (Introdução: Data e ocasião).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1082,
+        "rotulo_impresso": "1:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Kin. 14:25",
+          "livro": "2Rs",
+          "capitulo": 14,
+          "versiculo": 25
+        }
+      ]
+    },
+    {
+      "id": "gen-jn-0004",
+      "referencia": "1:2",
+      "capitulo": 1,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "1:2",
+      "pagina_original": 1082,
+      "remissoes": [],
+      "texto": "ir a Nínive. soberania do Senhor sobre todas as nações está implícito no comando para Jonas. Ele é o Juiz de toda a terra ( Gn. 18:25 ). A última capital do império assírio, Nínive estava localizada no lado leste do rio Tigre em frente à moderna cidade de Mosul, no norte do Iraque. O site tem sido extensivamente escavadas e possui uma longa e rica história. clamar contra ela. Jonas entendeu que seu pronunciamento de julgamento do Senhor sobre o Império Assírio temido e odiado era reversível (04:02 nota). Ele sabia que a sua mensagem oferecida a oportunidade de arrependimento. sua maldade subiu até mim . Na profecia de Naum mais tarde (século VII AC ), a capital assíria de Nínive é o foco da ira divina e é descrito como a personificação do mal e da crueldade ( Nah. 3:1-7 ). A máquina de guerra assíria era culpado de atrocidades terríveis; em 612 AC, o império seria próprio vítima de um destruidor cruel.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1082,
+        "rotulo_impresso": "1:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gn. 18:25",
+          "livro": "Gn",
+          "capitulo": 18,
+          "versiculo": 25
+        }
+      ]
+    },
+    {
+      "id": "gen-jn-0005",
+      "referencia": "1:3",
+      "capitulo": 1,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "1:3",
+      "pagina_original": 1082,
+      "remissoes": [],
+      "texto": "Társis. Identificação precisa deste Társis é difícil, embora muitas vezes é identificado com o porto mineiro de Tartessos, no sul da Espanha. Por vezes, no entanto, o termo designa ilhas mediterrânicas distantes em geral. da presença do SENHOR . Porque Deus está presente até mesmo \"nos confins do mar\" ( Sl. 139:9 ), a fuga era impossível.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1082,
+        "rotulo_impresso": "1:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Sl. 139:9",
+          "livro": "Sl",
+          "capitulo": 139,
+          "versiculo": 9
+        }
+      ]
+    },
+    {
+      "id": "gen-jn-0006",
+      "referencia": "1:4",
+      "capitulo": 1,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "1:4",
+      "pagina_original": 1082,
+      "remissoes": [],
+      "texto": "o SENHOR lançou um grande vento sobre o mar. Deus de Jonas é o Criador e Senhor do mar ( Gênesis 01:10 , 21 ; . Ex 14:21 ; Marcos 4:41 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1082,
+        "rotulo_impresso": "1:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 01:10",
+          "livro": "Gn",
+          "capitulo": 1,
+          "versiculo": 10
+        },
+        {
+          "texto": "Ex 14:21",
+          "livro": "Ex",
+          "capitulo": 14,
+          "versiculo": 21
+        },
+        {
+          "texto": "Marcos 4:41",
+          "livro": "Mc",
+          "capitulo": 4,
+          "versiculo": 41
+        }
+      ]
+    },
+    {
+      "id": "gen-jn-0007",
+      "referencia": "1:7",
+      "capitulo": 1,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "1:7",
+      "pagina_original": 1082,
+      "remissoes": [],
+      "texto": "lancemos sortes. O lançamento de sortes era uma forma comum de adivinhação no mundo antigo, um dispositivo usado para descobrir a vontade dos deuses. Este método de discernir a vontade de Deus verdadeiro não era proibido no antigo Israel, pois o Senhor determinou ainda sobre lotes ( Num. 26:55. ; . Js 18:6-10 ; . Ne 10:34 ; . Prov 16:33 , Atos 1:24-26 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1082,
+        "rotulo_impresso": "1:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Num. 26:55",
+          "livro": "Nm",
+          "capitulo": 26,
+          "versiculo": 55
+        },
+        {
+          "texto": "Js 18:6",
+          "livro": "Js",
+          "capitulo": 18,
+          "versiculo": 6
+        },
+        {
+          "texto": "Ne 10:34",
+          "livro": "Ne",
+          "capitulo": 10,
+          "versiculo": 34
+        },
+        {
+          "texto": "Prov 16:33",
+          "livro": "Pv",
+          "capitulo": 16,
+          "versiculo": 33
+        },
+        {
+          "texto": "Atos 1:24",
+          "livro": "At",
+          "capitulo": 1,
+          "versiculo": 24
+        }
+      ]
+    },
+    {
+      "id": "gen-jn-0008",
+      "referencia": "1:9",
+      "capitulo": 1,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "1:9",
+      "pagina_original": 1082,
+      "remissoes": [],
+      "texto": "Eu sou hebreu. Vide nota Gênesis 14:13. Jonas se identifica em termos étnicos. O termo \"hebreu\" foi usado por israelitas a identificar-se a estrangeiros ( Gênesis 40:15 ; . Ex 01:19 ; 03:18 ; 10:03 ). Temo que o SENHOR . Jonas também se identifica em termos religiosos. O Senhor, seu Deus, não é apenas uma vida pessoal, familiar, ou divindade nacional. Ele é o Deus supremo e soberano, o Criador da terra e do mar. . ao Deus do céu Um título antigo ( Gênesis 24:3 , 7 ), também comumente usado no período persa depois do exílio ( 2 Cr 36:23. ; Esdras 1:02 ; 01:04 Neh. , 5 ; 2: 4 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1082,
+        "rotulo_impresso": "1:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 14:13",
+          "livro": "Gn",
+          "capitulo": 14,
+          "versiculo": 13
+        },
+        {
+          "texto": "Gênesis 40:15",
+          "livro": "Gn",
+          "capitulo": 40,
+          "versiculo": 15
+        },
+        {
+          "texto": "Ex 01:19",
+          "livro": "Ex",
+          "capitulo": 1,
+          "versiculo": 19
+        },
+        {
+          "texto": "Gênesis 24:3",
+          "livro": "Gn",
+          "capitulo": 24,
+          "versiculo": 3
+        },
+        {
+          "texto": "Esdras 1:02",
+          "livro": "Ed",
+          "capitulo": 1,
+          "versiculo": 2
+        }
+      ]
+    },
+    {
+      "id": "gen-jn-0009",
+      "referencia": "1:17",
+      "capitulo": 1,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "1:17",
+      "pagina_original": 1083,
+      "remissoes": [],
+      "texto": "o SENHOR . nomeado A mesma palavra hebraica também ocorre em 4:6-8 ; cada instância indica um exemplo surpreendente da soberania de Deus sobre o mundo natural. um grande peixe. As espécies de baleia ou peixe que engoliu Jonas não pode ser identificada com certeza. Sugestões incluíram o cachalote ou um grande tubarão. O peixe foi o instrumento de Deus para resgatar Jonas das profundezas do mar (\"barriga de Sheol\", 2:02 ). . três dias e três noites Jesus referiu-se ao Livro de Jonas, a fim de comunicar verdades a respeito de sua própria mensagem e missão ( Matt 12:38-41.; 16:04 ; Lucas 11:2932 ). Ele fala do \"sinal do profeta Jonas\" não só com referência aos três dias e três noites que Jonas estava no peixe ( Matt. 12:39 , 40 ), mas também no que diz respeito à eficácia da pregação de Jonas. Sem benefício de um sinal miraculoso, os ninivitas reconhecido mensagem de Jonas como um com autoridade divina, e eles responderam com arrependimento.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1083,
+        "rotulo_impresso": "1:17"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt 12:38",
+          "livro": "Mt",
+          "capitulo": 12,
+          "versiculo": 38
+        },
+        {
+          "texto": "Matt. 12:39",
+          "livro": "Mt",
+          "capitulo": 12,
+          "versiculo": 39
+        }
+      ]
+    },
+    {
+      "id": "gen-jn-0010",
+      "referencia": "2:1-2:10",
+      "capitulo": 2,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "2:1-2:10",
+      "pagina_original": 1083,
+      "remissoes": [],
+      "texto": "A resposta de Jonas para o julgamento de Deus é enquadrado na forma de um salmo ação de graças (v. 9 ). O grito do profeta centra-se na personagem desesperada de sua situação, usando termos típicos nas descrições poéticas de morte ou proximidade com a morte. Em seu sofrimento ele olha para templo santo do Senhor, o token físico da presença salvífica do Senhor com o Seu povo. O salmo é um testemunho comovente ao coração da fé de Israel e para o coração do profeta, mas ele ainda tinha muito a aprender. Sua visão da misericórdia de Deus ainda era estreito.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1083,
+        "rotulo_impresso": "2:1-2:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-jn-0011",
+      "referencia": "2:1",
+      "capitulo": 2,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "2:1",
+      "pagina_original": 1083,
+      "remissoes": [],
+      "texto": "Jonas orou. Consistente com estilo de narrativa do Antigo Testamento, a história de Jonas é interrompida com um poema (vv. 2-9 ), um salmo de ação de graças e de festa para a libertação e da misericórdia do Senhor. A estrutura literária é típico de um salmo ação de graças: (a) pedido de livramento ( 2:02 ); (B) revisão de crise ( 2:3-6 ); (C) revisão de libertação ( 02:06 , 7 ); e (d) o elogio para a libertação ( 02:08 , 9 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1083,
+        "rotulo_impresso": "2:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-jn-0012",
+      "referencia": "2:2",
+      "capitulo": 2,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "2:2",
+      "pagina_original": 1083,
+      "remissoes": [],
+      "texto": "eu chamei ... e ele me respondeu. Usando o dispositivo poético de paralelismo, salmo de Jonas é apresentado em dois dísticos que falam de oração do profeta e resposta do Senhor. Jonas reconhece que ele foi resgatado \"fora do ventre do inferno\" (a sepultura de água nas profundezas do mar).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1083,
+        "rotulo_impresso": "2:2"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-jn-0013",
+      "referencia": "2:3-2:6",
+      "capitulo": 2,
+      "versiculos": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "2:3-2:6",
+      "pagina_original": 1083,
+      "remissoes": [],
+      "texto": "Estes versículos contêm uma lembrança vívida da crise de quase-morte, as suas causas e resultados. Situação de Jonas foi o julgamento do Senhor na sua desobediência. A escova com uma sepultura de água é apresentado com imagens gráficas: emaranhamento em algas marinhas, o silêncio de águas profundas, e as ondas inchaço muito acima da vítima.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1083,
+        "rotulo_impresso": "2:3-2:6"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-jn-0014",
+      "referencia": "2:4",
+      "capitulo": 2,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "2:4",
+      "pagina_original": 1083,
+      "remissoes": [],
+      "texto": "Estou expulso de sua visão. Para o profeta, o derradeiro horror da morte foi a separação da presença do Senhor ( Sl. 88:4 , 5 , 10-12 ). ainda vou novamente olhar para o seu santo templo. Templo de Jerusalém foi o local terreno da presença divina. Jonah ansiava pela comunhão com Deus que o templo oferecidas. O profeta agora lamenta perder a mesma presença divina que ele antes tinha procurado para escapar ( 01:03 , 10 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1083,
+        "rotulo_impresso": "2:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Sl. 88:4",
+          "livro": "Sl",
+          "capitulo": 88,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-jn-0015",
+      "referencia": "2:6",
+      "capitulo": 2,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "2:6",
+      "pagina_original": 1084,
+      "remissoes": [],
+      "texto": "eu desci. Jonas esteve às portas da morte. Sua lenta, silenciosa descida através das profundezas, como uma viagem para o submundo, o trouxera para \"as portas da morte\" ( Sl. 09:13 ). você subir a minha vida da cova. aqui \"pit\" é usado para descrever o reino da morte ( Jó 33:22 , 24 ; . Salmos 49:9 ; Is 51:14. ). Apesar do desespero das circunstâncias, o profeta arrependido é resgatado do reino dos mortos e restaurado à comunhão com Deus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1084,
+        "rotulo_impresso": "2:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Sl. 09:13",
+          "livro": "Sl",
+          "capitulo": 9,
+          "versiculo": 13
+        },
+        {
+          "texto": "Is 51:14",
+          "livro": "Is",
+          "capitulo": 51,
+          "versiculo": 14
+        },
+        {
+          "texto": "Jó 33:22",
+          "livro": "Jó",
+          "capitulo": 33,
+          "versiculo": 22
+        },
+        {
+          "texto": "Salmos 49:9",
+          "livro": "Sl",
+          "capitulo": 49,
+          "versiculo": 9
+        }
+      ],
+      "texto_fonte_original": "eu desci. Jonas esteve às portas da morte. Sua lenta, silenciosa descida através das profundezas, como uma viagem para o submundo, o trouxera para \"as portas da morte\" ( Sl. 09:13 ). você subir a minha vida da cova. aqui \"pit\" é usado para descrever o reino da morte ( Jó 33:22 , 24 ; . Ester 49:9 ; Is 51:14. ). Apesar do desespero das circunstâncias, o profeta arrependido é resgatado do reino dos mortos e restaurado à comunhão com Deus.",
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "alias_jo_jo",
+            "original": "Jo",
+            "corrigido": "Jó",
+            "citacao": "Jó 33:22"
+          },
+          {
+            "tipo": "nome_livro_incompativel",
+            "original": "Ester 49:9",
+            "corrigido": "Salmos 49:9",
+            "metodo": "Ester não possui este capítulo; o versículo foi encontrado em Salmos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gen-jn-0016",
+      "referencia": "2:7",
+      "capitulo": 2,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "2:7",
+      "pagina_original": 1084,
+      "remissoes": [],
+      "texto": "eu me lembrei do SENHOR . O contexto indica que essa oração foi atendida; a importância ea eficácia da oração são novamente enfatizada, como no v 2 (cf. Heb 4:16. ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1084,
+        "rotulo_impresso": "2:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Heb 4:16",
+          "livro": "Hb",
+          "capitulo": 4,
+          "versiculo": 16
+        }
+      ]
+    },
+    {
+      "id": "gen-jn-0017",
+      "referencia": "2:8",
+      "capitulo": 2,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "2:8",
+      "pagina_original": 1084,
+      "remissoes": [],
+      "texto": "Aqueles que pagam relação a ídolos vãos. Recordando a ineficácia das orações dos marinheiros e dos seus deuses ( 01:05 ), Jonah condena aqueles que depositam sua fé em ídolos.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1084,
+        "rotulo_impresso": "2:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-jn-0018",
+      "referencia": "2:9",
+      "capitulo": 2,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "2:9",
+      "pagina_original": 1084,
+      "remissoes": [],
+      "texto": "A salvação pertence ao SENHOR . Assim como Josué antes dele ( Js. 24:14 , 15 ), Jonas declara sua lealdade para com o Senhor e exalta-Lo como a única fonte de salvação e libertação. Na transmissão de salvação para Jonas, o Senhor moveu o profeta de desobediência ao arrependimento; na transmissão de salvação para os ninivitas, Ele vai movê-los da idolatria à fé ( 3:5-10 ); na transmissão de salvação para os gentios agora Ele soberanamente move-los para a fé e arrependimento ( Atos 11:17 , 18 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1084,
+        "rotulo_impresso": "2:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Js. 24:14",
+          "livro": "Js",
+          "capitulo": 24,
+          "versiculo": 14
+        },
+        {
+          "texto": "Atos 11:17",
+          "livro": "At",
+          "capitulo": 11,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-jn-0019",
+      "referencia": "2:10",
+      "capitulo": 2,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "2:10",
+      "pagina_original": 1084,
+      "remissoes": [],
+      "texto": "o SENHOR falou ... ele vomitou Jonas. criação Novamente responde obedientemente aos comandos de soberania do Criador ( 01:04 , 15 , 17 ). O peixe, que pode ter sido a arma do deus da morte, pela graça tornou-se ferramenta de libertação de Deus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1084,
+        "rotulo_impresso": "2:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-jn-0020",
+      "referencia": "3:1-4:11",
+      "capitulo": 3,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "3:1-4:11",
+      "pagina_original": 1084,
+      "remissoes": [],
+      "texto": "Nesta segunda divisão do livro Jonas prega a mensagem que Deus ordenou, e os homens de Nínive responder com arrependimento genuíno (cap. 3 ). Quando o Senhor se afasta ameaçado juízo, aprendemos a verdadeira razão pela qual Jonas fugiu pela primeira vez: ele temia que Deus mostrar misericórdia para com os assírios odiados ( 04:02 ). Nas aulas de objetos que se seguem, a amplitude da misericórdia e da compaixão do Senhor é revelado ( 4:5-11 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1084,
+        "rotulo_impresso": "3:1-4:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-jn-0021",
+      "referencia": "3:3",
+      "capitulo": 3,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "3:3",
+      "pagina_original": 1084,
+      "remissoes": [],
+      "texto": "Jonas se levantou e foi. Tendo aprendido que o chamado de Deus é irrevogável (cf. Rom. 11:29 ), Jonas respondeu a renovada comissão do Senhor. Embora ele obedeceu a Deus, desta vez, Jonas foi \"desagradou\" com a perspectiva de ninivita arrependimento ( 04:01 , 2 ). Nínive era. Alguns têm sugerido que o uso do verbo no passado (\"era\") indica que a cidade já não existia no momento da escrita. Dada a destruição da cidade em 612 AC pelos medos e babilônios, esta interpretação sairia com a narrativa algum tempo depois do final do século VII AC O tempo passado não exclui uma data eighthcentury, no entanto, para ele pode simplesmente indicar o status da cidade, quando o profeta chegou. numa grande cidade, caminho de três dias. O hebraico é difícil de traduzir. Muitos comentaristas interpretar essas frases como uma referência para o tamanho físico de Nínive. Exploração arqueológica tem mostrado que a cidade estava entre sete e oito quilômetros de circunferência, com uma população estimada de 120.000 pessoas. Outros sugerem que a primeira fórmula deve ser traduzida como \"uma cidade muito importante\", ou mais aceso. como \"uma grande cidade para Deus\" (enfatizando a sua importância, em vez de tamanho). Esta última leitura se encaixa no contexto melhor. A segunda expressão (\"viagem de três dias\" Literatura) poderia indicar a duração da visita apropriado (em termos de protocolo diplomático antigo Oriente Próximo) para um emissário para uma cidade tão importante.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1084,
+        "rotulo_impresso": "3:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 11:29",
+          "livro": "Rm",
+          "capitulo": 11,
+          "versiculo": 29
+        }
+      ]
+    },
+    {
+      "id": "gen-jn-0022",
+      "referencia": "3:5",
+      "capitulo": 3,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "3:5",
+      "pagina_original": 1085,
+      "remissoes": [],
+      "texto": "o povo de Nínive acreditaram. piores temores de Jonas foram realizadas quando as pessoas acreditavam que, se arrependeu, proclamaram um jejum, e eles próprios adornada de saco (o traje de luto tradicional do antigo Oriente Médio). O arrependimento foi rápida e em toda a cidade.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1085,
+        "rotulo_impresso": "3:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-jn-0023",
+      "referencia": "3:6",
+      "capitulo": 3,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "3:6",
+      "pagina_original": 1085,
+      "remissoes": [],
+      "texto": "o rei de Nínive. Aparentemente uma referência ao poderoso rei da Assíria. Embora seja altamente improvável que os registros assírios notaria esta ocorrência incomum, alguns estudiosos têm associado este evento com as reformas religiosas de Adad-nirari III (810-783 AC ). O reinado de Assurdan III (772-755 AC ), também foi sugerido. Então ele se levantou ... e sentou-se em cinzas. resposta do rei foi tão imediata e espontânea como a de seus súditos. Autoridade real deu lugar à humildade penitente. Ele trocou suas vestes de pano de saco, o seu trono para um leito de cinzas (cf. Jó 42:6 ; . Is 58:5 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1085,
+        "rotulo_impresso": "3:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is 58:5",
+          "livro": "Is",
+          "capitulo": 58,
+          "versiculo": 5
+        },
+        {
+          "texto": "Jó 42:6",
+          "livro": "Jó",
+          "capitulo": 42,
+          "versiculo": 6
+        }
+      ],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "alias_jo_jo",
+            "original": "Jo",
+            "corrigido": "Jó",
+            "citacao": "Jó 42:6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gen-jn-0024",
+      "referencia": "3:7",
+      "capitulo": 3,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "3:7",
+      "pagina_original": 1085,
+      "remissoes": [],
+      "texto": "decreto do rei. Com o édito real obrigando oração, luto ritos, e um rápido para o homem e os animais, o arrependimento de Nínive foi completa. A inclusão de animais aponta para a natureza profunda e genuína de seu arrependimento. Mais tarde, era costume entre os persas para incluir os animais domésticos nos ritos de luto.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1085,
+        "rotulo_impresso": "3:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-jn-0025",
+      "referencia": "3:8",
+      "capitulo": 3,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "3:8",
+      "pagina_original": 1085,
+      "remissoes": [],
+      "texto": "Vamos todos virar a partir de ... violência. Esta advertência real dirigiu-se ao mais proeminente dos pecados de Nínive. A violência física ea injustiça social foram marcas do Império Assírio ( Nah. 03:01 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1085,
+        "rotulo_impresso": "3:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-jn-0026",
+      "referencia": "3:9",
+      "capitulo": 3,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "3:9",
+      "pagina_original": 1085,
+      "remissoes": [],
+      "texto": "O rei dá expressão pessoal e corporativa para a esperança de que o arrependimento genuíno vai evitar o julgamento divino. A estrutura do 3:5-9 está em conformidade com o padrão típico do Antigo Testamento de relatar arrependimento corporativo ( Jer 36:3. ; Joel 2 ): (a) ameaça de julgamento, (b) resposta penitente, e (c) a decisão divina de reter punição.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1085,
+        "rotulo_impresso": "3:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jer 36:3",
+          "livro": "Jr",
+          "capitulo": 36,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-jn-0027",
+      "referencia": "3:10",
+      "capitulo": 3,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "3:10",
+      "pagina_original": 1085,
+      "remissoes": [],
+      "texto": "Deus viu o que eles fizeram. A advertência profética (v. 4 ) tiveram uma condição implícita, ou seja, que o julgamento era iminente-se a cidade não se arrependeu. Na viragem \"do seu mau caminho\" os ninivitas se reuniu nessa condição. Mudança de mente do Senhor (isto é, a Sua escolha soberana de fazer sua própria ação dependem resposta humana) é compatível com a soberania e imutabilidade de Deus, pois Ele ordenou os meios, bem como as extremidades de sua vontade soberana ( Jer. 18:07 -10 ). Veja a nota Gen. 6:06.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1085,
+        "rotulo_impresso": "3:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jer. 18:07",
+          "livro": "Jr",
+          "capitulo": 18,
+          "versiculo": 7
+        },
+        {
+          "texto": "Gen. 6:06",
+          "livro": "Gn",
+          "capitulo": 6,
+          "versiculo": 6
+        }
+      ]
+    },
+    {
+      "id": "gen-jn-0028",
+      "referencia": "4:1-4:11",
+      "capitulo": 4,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "4:1-4:11",
+      "pagina_original": 1085,
+      "remissoes": [],
+      "texto": "O livro conclui com raiva Jonas recebe uma lição de misericórdia e compaixão divina do próprio Deus. Surpreendentemente, não nos é dito como Jonas respondeu a esta instrução. Em vez disso, ficamos com o contraste entre a atitude ressentida de Jonas e grande misericórdia de Deus para com os ninivitas.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1085,
+        "rotulo_impresso": "4:1-4:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-jn-0029",
+      "referencia": "4:1",
+      "capitulo": 4,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "4:1",
+      "pagina_original": 1086,
+      "remissoes": [],
+      "texto": "isso desagradou extremamente a Jonas. O hebraico é particularmente viva (literalmente \"era mal para Jonas como um grande mal\"). Emoção de Jonas se expressa na linguagem mais forte possível: o seu maior medo era que o Senhor conceda o perdão no inimigo mais odiado de Israel.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1086,
+        "rotulo_impresso": "4:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-jn-0030",
+      "referencia": "4:2",
+      "capitulo": 4,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "4:2",
+      "pagina_original": 1086,
+      "remissoes": [],
+      "texto": "você é um gracioso ... cedendo do desastre. A razão para o vôo inicial de Jonas para Társis é revelado. Apesar de sua desobediência flagrante e estreiteza, Jonas entendeu o caráter de Deus. Aqui ele repete uma fórmula litúrgica descrevendo a misericórdia de Deus a um Israel não merece (por exemplo,Ex 34:6. ; . Num 14:18 ; . Neemias 9:17 ; . Salmos 103:8 ; Joel 2:13 ). Só aqui e em Joel 2:13 que a referência ao arrependimento divino (\"ele cede sobre desastre\") concluir a fórmula (3:10 nota), uma inclusão adequada ao contexto de arrependimento e livramento de Nínive.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1086,
+        "rotulo_impresso": "4:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex 34:6",
+          "livro": "Ex",
+          "capitulo": 34,
+          "versiculo": 6
+        },
+        {
+          "texto": "Num 14:18",
+          "livro": "Nm",
+          "capitulo": 14,
+          "versiculo": 18
+        },
+        {
+          "texto": "Neemias 9:17",
+          "livro": "Ne",
+          "capitulo": 9,
+          "versiculo": 17
+        },
+        {
+          "texto": "Joel 2:13",
+          "livro": "Jl",
+          "capitulo": 2,
+          "versiculo": 13
+        },
+        {
+          "texto": "Joel 2:13",
+          "livro": "Jl",
+          "capitulo": 2,
+          "versiculo": 13
+        },
+        {
+          "texto": "Salmos 103:8",
+          "livro": "Sl",
+          "capitulo": 103,
+          "versiculo": 8
+        }
+      ],
+      "texto_fonte_original": "você é um gracioso ... cedendo do desastre. A razão para o vôo inicial de Jonas para Társis é revelado. Apesar de sua desobediência flagrante e estreiteza, Jonas entendeu o caráter de Deus. Aqui ele repete uma fórmula litúrgica descrevendo a misericórdia de Deus a um Israel não merece (por exemplo,Ex 34:6. ; . Num 14:18 ; . Neemias 9:17 ; . Ester 103:8 ; Joel 2:13 ). Só aqui e em Joel 2:13 que a referência ao arrependimento divino (\"ele cede sobre desastre\") concluir a fórmula (3:10 nota), uma inclusão adequada ao contexto de arrependimento e livramento de Nínive.",
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "nome_livro_incompativel",
+            "original": "Ester 103:8",
+            "corrigido": "Salmos 103:8",
+            "metodo": "Ester não possui este capítulo; o versículo foi encontrado em Salmos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gen-jn-0031",
+      "referencia": "4:5",
+      "capitulo": 4,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "4:5",
+      "pagina_original": 1086,
+      "remissoes": [],
+      "texto": "Jonas saiu ... fez uma cabine . Grato pela sua própria libertação, Jonas ainda se recusa a aceitar que os ninivitas. Na esperança de que o Senhor vai julgar, Jonas deixa a cidade para um ponto de vista de que para ver a destruição da cidade.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1086,
+        "rotulo_impresso": "4:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-jn-0032",
+      "referencia": "4:6",
+      "capitulo": 4,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "4:6",
+      "pagina_original": 1086,
+      "remissoes": [],
+      "texto": "o SENHOR Deus designou uma planta. Veja a nota 1.17. Provavelmente por causa da escassez de madeira na região seca, abrigo de Jonas não era adequado para fornecer proteção contra o sol quente do Oriente Próximo. O tipo de vegetação fornecido é incerto; alguns sugerem a mamona, que cresce rapidamente a uma altura de 15 pés.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1086,
+        "rotulo_impresso": "4:6"
+      },
+      "citacoes_validadas": [],
+      "links_notas": [
+        {
+          "livro": "Jn",
+          "capitulo": 1,
+          "versiculo": 17,
+          "origem_textual": "Veja a nota 1.17"
+        }
+      ]
+    },
+    {
+      "id": "gen-jn-0033",
+      "referencia": "4:7-4:8",
+      "capitulo": 4,
+      "versiculos": [
+        7,
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "4:7-4:8",
+      "pagina_original": 1086,
+      "remissoes": [],
+      "texto": "A mesma mão divina que em misericórdia havia fornecido o grande peixe e à sombra agora traz um verme para matar a planta e um vento leste quente (provavelmente o Scirocco temido do mundo Mediterrâneo) para atormentar o profeta amargo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1086,
+        "rotulo_impresso": "4:7-4:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-jn-0034",
+      "referencia": "4:9-4:11",
+      "capitulo": 4,
+      "versiculos": [
+        9,
+        10,
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "4:9-4:11",
+      "pagina_original": 1086,
+      "remissoes": [],
+      "texto": "A intenção divina das lições objeto é agora revelado. Magnífico compaixão de Deus para as pessoas e animais que Ele criou e sustentadas (v. 11 ) é contrastado com preocupação mesquinha de Jonas para a planta (v. 10 ). O leitor lembra a compaixão de Jesus, como Ele olhou para as multidões ( Matt 09:36. ; Marcos 6:34 ; 08:02 ), e Sua declaração em Matt. 10:29 que nem um pardal cai no chão sem a vontade do Pai. Em sua infância, a igreja em grande parte judaica do Novo Testamento voltaria a lutar com esta questão da amplitude da misericórdia de Deus, como o Senhor lhe abriu o coração dos gentios a obedecer ao evangelho ( Atos 11:18 ; 15:14 ; 28:28 ) . O LIVRO DE",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1086,
+        "rotulo_impresso": "4:9-4:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt 09:36",
+          "livro": "Mt",
+          "capitulo": 9,
+          "versiculo": 36
+        },
+        {
+          "texto": "Marcos 6:34",
+          "livro": "Mc",
+          "capitulo": 6,
+          "versiculo": 34
+        },
+        {
+          "texto": "Matt. 10:29",
+          "livro": "Mt",
+          "capitulo": 10,
+          "versiculo": 29
+        },
+        {
+          "texto": "Atos 11:18",
+          "livro": "At",
+          "capitulo": 11,
+          "versiculo": 18
+        }
+      ]
+    }
+  ],
+  "artigos": [],
+  "remissoes": []
+}

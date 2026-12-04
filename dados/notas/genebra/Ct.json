@@ -1,0 +1,2330 @@
+{
+  "schema": "notas-genebra-v1",
+  "livro": "Ct",
+  "titulo": "Cantares",
+  "fonte": {
+    "titulo": "Bíblia de Estudo de Genebra",
+    "arquivo": "biblia-de-estudo-genebra.pdf",
+    "paginas_pdf": [
+      795,
+      810
+    ],
+    "observacao": "Texto transcrito do PDF fornecido; inconsistências linguísticas da fonte não foram corrigidas por suposição."
+  },
+  "estado_editorial": "revisao_estrutural_lote_2_com_pendencias",
+  "notas": [
+    {
+      "id": "gen-ct-0001",
+      "referencia": "1:1",
+      "capitulo": 1,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "1:1",
+      "pagina_original": 795,
+      "remissoes": [],
+      "texto": "Veja Introdução: Autor; Título.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 795,
+        "rotulo_impresso": "1:1"
+      },
+      "citacoes_validadas": [],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      }
+    },
+    {
+      "id": "gen-ct-0002",
+      "referencia": "1:2-1:4",
+      "capitulo": 1,
+      "versiculos": [
+        2,
+        3,
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "1:2-1:4",
+      "pagina_original": 795,
+      "remissoes": [],
+      "texto": "terceira pessoa expressões em 1:02 e 1:04 (\"Beije-me ele ... O rei me trouxe\") abrir e fechar o parágrafo, que é o contrário na segunda pessoa (\"o seu amor ... seu nome \"). A garota oscila entre pensar sobre seu amante ausente e se dirigindo a ele como se ele estivesse presente.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 795,
+        "rotulo_impresso": "1:2-1:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0003",
+      "referencia": "1:4",
+      "capitulo": 1,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "1:4",
+      "pagina_original": 795,
+      "remissoes": [],
+      "texto": ". O rei trouxe-me Este é o primeiro de cinco ocorrências da palavra \"rei\" ( 01:04 , 12 ; 03:09 , 11 ; 07:05 ). Aqui no v 4 , há duas possibilidades: ou o rei é Salomão, que tentou, sem sucesso, ganhar afeições da menina, ou ele é seu amante, a quem ela romanticamente fantasia como seu rei. A última interpretação é preferível (ver Introdução: Características e temas). O parágrafo termina como começou, com a menina referindo-se a seu amante ausente na terceira pessoa (vv. 2-4 nota). Nós vamos exultar e alegrar-se em você. As \"filhas de Jerusalém\" (v. 5 ) concordam com a menina que o amor de seu amante é melhor do que o vinho (v. 2 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 795,
+        "rotulo_impresso": "1:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0004",
+      "referencia": "1:5-1:6",
+      "capitulo": 1,
+      "versiculos": [
+        5,
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "1:5-1:6",
+      "pagina_original": 795,
+      "remissoes": [],
+      "texto": "A menina responde às críticas de sua pele (v. 5 , \"Estou muito escuro\") pelas filhas de Jerusalém (5:10-16 nota). Ela está profundamente bronzeada, porque seus irmãos fizeram seu trabalho nas vinhas, e, conseqüentemente, ela não tem sido capaz de cuidar adequadamente de sua \"própria vinha\" (seu corpo, v 6 ). tendas de Quedar. As tribos de beduínos que vivem na beira dos desertos a leste de Israel fez suas tendas de pêlo de cabra escuro. Locais nomeados em Cantares de Salomão. Dos picos do Líbano para as ruas de Jerusalém (Ct 4:08; 6:4), a história de amor no Cântico dos Cânticos tem lugar em uma variedade de configurações. Os amantes de falar, e, o outro com várias figuras de linguagem, incluindo \"a rosa de Sharon\" (Ct 2:1), \"o lírio dos vales\" (Ct 2:1), e \"nas vinhas de En Gedi \"(Ct 1:14).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 795,
+        "rotulo_impresso": "1:5-1:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ct 4:08",
+          "livro": "Ct",
+          "capitulo": 4,
+          "versiculo": 8
+        },
+        {
+          "texto": "Ct 2:1",
+          "livro": "Ct",
+          "capitulo": 2,
+          "versiculo": 1
+        },
+        {
+          "texto": "Ct 2:1",
+          "livro": "Ct",
+          "capitulo": 2,
+          "versiculo": 1
+        },
+        {
+          "texto": "Ct 1:14",
+          "livro": "Ct",
+          "capitulo": 1,
+          "versiculo": 14
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0005",
+      "referencia": "1:7",
+      "capitulo": 1,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "1:7",
+      "pagina_original": 796,
+      "remissoes": [],
+      "texto": "como aquele que ela mesma vela. A palavra \"véus\" tem as mesmas conotações negativas aqui como faz em Gênesis 38:14 , 15 . A menina não quer ser confundida com uma prostituta.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 796,
+        "rotulo_impresso": "1:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 38:14",
+          "livro": "Gn",
+          "capitulo": 38,
+          "versiculo": 14
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0006",
+      "referencia": "1:8",
+      "capitulo": 1,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "1:8",
+      "pagina_original": 796,
+      "remissoes": [],
+      "texto": ". mais bela entre as mulheres Em outros lugares na Canção esta forma de endereço é usado apenas pelas filhas de Jerusalém ( 05:09 ; 06:01 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 796,
+        "rotulo_impresso": "1:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0007",
+      "referencia": "1:9",
+      "capitulo": 1,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "1:9",
+      "pagina_original": 796,
+      "remissoes": [],
+      "texto": "uma égua entre os carros de Faraó. Salomão começou seu reinado fazendo uma aliança matrimonial com Faraó ( 1 Kin. 03:01 ). Ele também negociadas em cavalos do Egito ( 1 Kin. 10:28 ), e carros de Faraó, com os seus garanhões gêmeas seria bem conhecido e muito admirado em Israel. O que se pretende aqui teria sido excepcional: uma égua bejeweled entre os garanhões, causando espanto e excitação.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 796,
+        "rotulo_impresso": "1:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Kin. 03:01",
+          "livro": "1Rs",
+          "capitulo": 3,
+          "versiculo": 1
+        },
+        {
+          "texto": "1 Kin. 10:28",
+          "livro": "1Rs",
+          "capitulo": 10,
+          "versiculo": 28
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0008",
+      "referencia": "1:11",
+      "capitulo": 1,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "1:11",
+      "pagina_original": 796,
+      "remissoes": [],
+      "texto": "We. No v 4 de \"filhas de Jerusalém\" echo louvor da garota de seu amante; aqui eles respondem de forma semelhante ao seu louvor dela. O sujeito no plural \"nós\" vai contra a tomar este versículo como um discurso de amante da garota usando uma A imagem não pode ser exibida. Talvez o computador não tenha memória suficiente para abrir a imagem ou talvez ela esteja corrompida. Reinicie o computador e abra o arquivo novamente. Se ainda assim aparecer o x vermelho, poderá ser necessário excluir a imagem e inseri-la novamente. linguagem cortês. O chamado \"nós real\" não é usada na antiga literatura do Oriente Próximo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 796,
+        "rotulo_impresso": "1:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0009",
+      "referencia": "1:12",
+      "capitulo": 1,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "1:12",
+      "pagina_original": 797,
+      "remissoes": [],
+      "texto": "o rei. amante da garota é novamente apresentado como um rei, como indicado pelo verso seguinte. em seu sofá. O hebraico aqui é uma expressão incomum, iluminado. \"Em seus arredores.\" O ambiente não é um sofá, mas grama e árvores (vv. 16 , 17 ). A menina está pensando nas vezes em que ela e seu amante gastar sozinho na floresta.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 797,
+        "rotulo_impresso": "1:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0010",
+      "referencia": "1:14",
+      "capitulo": 1,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "1:14",
+      "pagina_original": 797,
+      "remissoes": [],
+      "texto": "En-Gedi. Este oásis exuberante é no meio da costa ocidental do Mar Morto.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 797,
+        "rotulo_impresso": "1:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0011",
+      "referencia": "1:15",
+      "capitulo": 1,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "1:15",
+      "pagina_original": 797,
+      "remissoes": [],
+      "texto": "seus olhos são pombas. A ponto de a comparação não é indicado. Talvez seja a doçura do seu olhar. A menina devolve o elogio indiretamente em 05:12 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 797,
+        "rotulo_impresso": "1:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0012",
+      "referencia": "2:1",
+      "capitulo": 2,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "2:1",
+      "pagina_original": 797,
+      "remissoes": [],
+      "texto": "de rosas. The hebraico indica uma planta da família das lâmpadas, como um açafrão ou narciso (nota de texto). Sharon. Esta planície se estende ao sul do Monte Carmelo ao longo da costa do Mediterrâneo. Neste versículo, a menina modesta compara-se a algumas flores silvestres familiares.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 797,
+        "rotulo_impresso": "2:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0013",
+      "referencia": "2:4",
+      "capitulo": 2,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "2:4",
+      "pagina_original": 797,
+      "remissoes": [],
+      "texto": "sala do banquete. Lit. \"Casa do vinho\" (nota de texto). O cenário é ao ar livre (1:12 nota). \"Casa\" dos amantes a este ponto tem sido a floresta ( 01:16 , 17 ). Agora eles se movem a uma diferente \"casa\", ou seja, vinha do jovem, a sua \"casa\" de vinho. A expressão continua a imagem real de 01:04 , 12 (o pastor é um rei), ea comparação do amor e do vinho em 01:02 . sua bandeira. Banners geralmente adornados salões de banquetes reais, mas esta sala de banquetes, ou \"casa do vinho\", é diferente. Ele tem apenas uma bandeira, amor, e que é também o único \"vinho\" que será consumido no banquete.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 797,
+        "rotulo_impresso": "2:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0014",
+      "referencia": "2:5",
+      "capitulo": 2,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "2:5",
+      "pagina_original": 797,
+      "remissoes": [],
+      "texto": ". passas ... maçãs passas ou \"bolos de passas\" estão associados em outras partes do Velho Testamento com os ritos religiosos, às vezes até mesmo em um contexto pagão ( 2 Sam 06:19. ; . Hos 3:01 ). Isto levou alguns analistas a supor que o Cântico dos Cânticos originou-se como o roteiro de um rito pagão da fertilidade envolvendo sexo ritual (cf. Os. 4:11-14 ). Mas o ato de amor no Cântico não tem dimensão religiosa óbvio.As passas aqui, como as maçãs, são afrodisíacos simples. A menina pede passas e maçãs para renovar sua força.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 797,
+        "rotulo_impresso": "2:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Os. 4:11",
+          "livro": "Os",
+          "capitulo": 4,
+          "versiculo": 11
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0015",
+      "referencia": "2:7",
+      "capitulo": 2,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "2:7",
+      "pagina_original": 797,
+      "remissoes": [],
+      "texto": "Para comentários sobre esse refrão, o que ocorre também em 3:05 e 8:04 , consulte Introdução: Características e temas. Aqui, o refrão é um lembrete de que a vida amorosa até agora tem sido imaginado em vez de real, apesar da língua viva.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 797,
+        "rotulo_impresso": "2:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0016",
+      "referencia": "2:8-2:17",
+      "capitulo": 2,
+      "versiculos": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "2:8-2:17",
+      "pagina_original": 797,
+      "remissoes": [],
+      "texto": "A imagem do pastor-amante como uma gazela ou um veado novo nas colinas introduz e conclui esta seção, outro encontro imaginário entre os dois amantes. Depois de seu breve discurso para as filhas de Jerusalém em v 7 , a menina voltou a suas reflexões.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 797,
+        "rotulo_impresso": "2:8-2:17"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0017",
+      "referencia": "2:14",
+      "capitulo": 2,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "2:14",
+      "pagina_original": 797,
+      "remissoes": [],
+      "texto": "deixe-me ver seu rosto. pronome \"seu\" sugere que este versículo eo seguinte deve ser atribuído ao pastor, \" ELE \".",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 797,
+        "rotulo_impresso": "2:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0018",
+      "referencia": "2:15",
+      "capitulo": 2,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "2:15",
+      "pagina_original": 797,
+      "remissoes": [],
+      "texto": "as raposinhas que estragam as vinhas. As raposas são o único elemento negativo no cenário de outra forma ideal primavera de vv. 10-15 . O imperativo sem assunto específico é como um passivo (\"Que as raposas ser apanhado\"), e todo o verso é um desejo pelos amantes que nada deve ser permitido interferir com a sua vida amorosa.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 797,
+        "rotulo_impresso": "2:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0019",
+      "referencia": "2:16",
+      "capitulo": 2,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "2:16",
+      "pagina_original": 798,
+      "remissoes": [],
+      "texto": "ele escoriações entre os lírios. Tendo em vista o contexto, isso é mais provável uma metáfora para a vida amorosa. Veja a nota na v. 15 e 06:02.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 798,
+        "rotulo_impresso": "2:16"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0020",
+      "referencia": "2:17",
+      "capitulo": 2,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "2:17",
+      "pagina_original": 798,
+      "remissoes": [],
+      "texto": "Até o dia respira e as sombras fugir. Tradicionalmente, essas linhas foram tomadas com o que se segue, mas eles podem fazer mais sentido se lido com v 16 . Os amantes estão juntos durante a noite, e quando quebra dia eles devem separar. O retorno do jovem para as colinas marca o fim da unidade que abriu em v 8 (ver nota 2:8-17).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 798,
+        "rotulo_impresso": "2:17"
+      },
+      "citacoes_validadas": [],
+      "links_notas": [
+        {
+          "livro": "Ct",
+          "capitulo": 2,
+          "versiculo": 8,
+          "origem_textual": "ver nota 2:8"
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0021",
+      "referencia": "3:1",
+      "capitulo": 3,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "3:1",
+      "pagina_original": 798,
+      "remissoes": [],
+      "texto": "Na minha cama durante a noite. A menina ainda não está com o amante, mas sozinho em sua cama, imaginando vários encontros com ele. A indicação mais explícita de que ela está sonhando é dada em 5:02 .Não está claro onde o sonho começa ou termina, mas é certamente uma das principais características do livro (Introdução: Características e temas).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 798,
+        "rotulo_impresso": "3:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0022",
+      "referencia": "3:2-3:4",
+      "capitulo": 3,
+      "versiculos": [
+        2,
+        3,
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "3:2-3:4",
+      "pagina_original": 798,
+      "remissoes": [],
+      "texto": "Esta busca de seu amante ou segue a noite da menina do sonho, ou é em si um dos seus sonhos. A presença de guardas patrulhando as ruas da cidade indica que é noite, e que este é provavelmente um sonho. O paralelo em 5:2-8 é um sonho ( 5:02 ). Ambos os sonhos têm uma qualidade de pesadelo, um no cap. 5 mais evidente do que este (ver especialmente 5:07 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 798,
+        "rotulo_impresso": "3:2-3:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0023",
+      "referencia": "3:4",
+      "capitulo": 3,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "3:4",
+      "pagina_original": 798,
+      "remissoes": [],
+      "texto": "casa da minha mãe. Este é provavelmente onde a moça solteira fica dormindo (v. 1 ). Em seu sonho, ela traz seu amado lar.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 798,
+        "rotulo_impresso": "3:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0024",
+      "referencia": "3:5",
+      "capitulo": 3,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "3:5",
+      "pagina_original": 798,
+      "remissoes": [],
+      "texto": "Esta segunda ocorrência do refrão confirma que o ato sexual nesta fase é imaginada do que real. A consumação permanece futuro (02:07 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 798,
+        "rotulo_impresso": "3:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0025",
+      "referencia": "3:6-3:11",
+      "capitulo": 3,
+      "versiculos": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "3:6-3:11",
+      "pagina_original": 798,
+      "remissoes": [],
+      "texto": "Colocado, pois é entre as duas indicações de que a menina está em casa na cama ( 03:01 ; 05:02 ), essa cena do casamento é melhor tomar como parte de seu sonho. Pesadelo dá lugar à fantasia. Ela sonha com o dia do casamento, transformado em uma ocasião real, com seu amante como um rei, o magnífico Salomão. Não é a primeira vez que ela imaginou seu amante como um rei ( 1:04 , 12 ; 02:04 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 798,
+        "rotulo_impresso": "3:6-3:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0026",
+      "referencia": "3:8",
+      "capitulo": 3,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "3:8",
+      "pagina_original": 798,
+      "remissoes": [],
+      "texto": "contra o terror de noite. homens de Salomão formariam um guarda-costas para proteção contra saqueadores, especialmente casamentos foram celebrados ao anoitecer. Mas o verso tem uma dupla referência. Há também a \"noite\" introduzido em 3:01 , que foi estragado por própria da menina \"terror de noite.\" Esses temores são banidos, pelo menos por um tempo, a visão esplêndida de Salomão com seus homens de combate (vv. 2-4 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 798,
+        "rotulo_impresso": "3:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0027",
+      "referencia": "3:11",
+      "capitulo": 3,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "3:11",
+      "pagina_original": 798,
+      "remissoes": [],
+      "texto": "Zion. Um nome alternativo para Jerusalém (por exemplo, é. 40:9 ). a coroa. Isto não é a coroa do rei, mas o tipo de coroa usada por noivas e noivos em casamentos judaicos. O costume foi abandonado pelos judeus em sua tristeza causada pela guerra trágica com Roma ea perda de Jerusalém ( AD 70). Um provérbio rabínica afirma que \"um noivo se assemelha a um rei.\" . sua mãe A estrutura familiar reflete na música parece ser matriarcal ( 01:06 ; 03:04 ; 06:09 ; 08:01 , 2 , 5 ). Não há referência a um pai, e na relação entre os amantes parece haver reciprocidade. Mas há, no entanto, elementos da dominação masculina na música, nomeadamente os papéis desempenhados pelos irmãos da menina ( 01:06 ; 08:08 , 9 ) e os vigias ( 05:07 ). no dia de seu casamento. O verdadeiro Salomão tinha muitos casamentos ( 1 Kin. 11:03 ). A um dia de vista aqui é um ideal romântico (vv. 6-11 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 798,
+        "rotulo_impresso": "3:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Kin. 11:03",
+          "livro": "1Rs",
+          "capitulo": 11,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0028",
+      "referencia": "4:1-5:1",
+      "capitulo": 4,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "4:1-5:1",
+      "pagina_original": 799,
+      "remissoes": [],
+      "texto": "Neste única unidade o homem elogia a sulamita ( 4:1-15 ); ela responde com um convite ( 4:16 ); e ele aceita ( 05:01 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 799,
+        "rotulo_impresso": "4:1-5:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0029",
+      "referencia": "4:1",
+      "capitulo": 4,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "4:1",
+      "pagina_original": 799,
+      "remissoes": [],
+      "texto": "Gileade. Uma planalto leste do rio Jordão.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 799,
+        "rotulo_impresso": "4:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0030",
+      "referencia": "4:4",
+      "capitulo": 4,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "4:4",
+      "pagina_original": 799,
+      "remissoes": [],
+      "texto": "a torre de Davi. A localização desta torre é desconhecida. Não é a torre atual de David apenas dentro do portão de Jaffa de Jerusalém, uma vez que a torre não é mais velho do que o tempo de Herodes, o Grande.Pescoço da menina é adornada com jóias, como a famosa torre foi adornada com escudos.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 799,
+        "rotulo_impresso": "4:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0031",
+      "referencia": "4:6",
+      "capitulo": 4,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "4:6",
+      "pagina_original": 799,
+      "remissoes": [],
+      "texto": "Até o dia respira. momento em que os amantes devem se separar está se aproximando (2:17 nota). a montanha de mirra ... outeiro do incenso. Incenso, como mirra, era um tempero aromático importado (cf. Matt. 02:11 ). Apesar da língua exótica, a referência é provavelmente a região montanhosa local, perfumado com flores de primavera (cf. 1:1317 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 799,
+        "rotulo_impresso": "4:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt. 02:11",
+          "livro": "Mt",
+          "capitulo": 2,
+          "versiculo": 11
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0032",
+      "referencia": "4:8",
+      "capitulo": 4,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "4:8",
+      "pagina_original": 799,
+      "remissoes": [],
+      "texto": "Líbano ... Amana ... Senir ... Hermon. Todos estes locais estão no norte remoto da Palestina. Não fomos feitos para pensar na garota que vive no cume do monte Hermon. Em vez disso, os nomes de lugares são símbolos da inacessibilidade que o cortejo se destina a superar. minha noiva. A palavra não é usada literalmente, mas como um termo de afeto, na expectativa de casamento.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 799,
+        "rotulo_impresso": "4:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0033",
+      "referencia": "4:9",
+      "capitulo": 4,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "4:9",
+      "pagina_original": 799,
+      "remissoes": [],
+      "texto": "minha irmã. Na antiga do Oriente Próximo línguas \"irmã\" é comumente usado pelos amantes como um termo carinhoso. Ela expressa uma proximidade entre as pessoas que não são membros da mesma família.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 799,
+        "rotulo_impresso": "4:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0034",
+      "referencia": "4:10",
+      "capitulo": 4,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "4:10",
+      "pagina_original": 799,
+      "remissoes": [],
+      "texto": "melhor ... do que o vinho. O elogio de 1:02 é retornado.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 799,
+        "rotulo_impresso": "4:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0035",
+      "referencia": "4:12",
+      "capitulo": 4,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "4:12",
+      "pagina_original": 799,
+      "remissoes": [],
+      "texto": "Um jardim fechado ... uma mola de bloqueio. Estas são imagens de virgindade. Primavera ... fonte. seu amado anseia por ela como um viajante sedento anseia por água (refrescante Prov. 5:15-20 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 799,
+        "rotulo_impresso": "4:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Prov. 5:15",
+          "livro": "Pv",
+          "capitulo": 5,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0036",
+      "referencia": "4:13-4:14",
+      "capitulo": 4,
+      "versiculos": [
+        13,
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "4:13-4:14",
+      "pagina_original": 799,
+      "remissoes": [],
+      "texto": "Seus brotos. A imagem do jardim fechado é mais desenvolvida (v. 12 nota). \"Shoots\" alude às delícias antecipadas de fazer amor.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 799,
+        "rotulo_impresso": "4:13-4:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0037",
+      "referencia": "4:15",
+      "capitulo": 4,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "4:15",
+      "pagina_original": 799,
+      "remissoes": [],
+      "texto": ". uma fonte de água viva Esta imagem expressa a forma como o jovem gostaria que seu amante seja: não mais uma fonte selada (v. 12 e nota). Há um convite implícito à rendição sexual.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 799,
+        "rotulo_impresso": "4:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0038",
+      "referencia": "4:16",
+      "capitulo": 4,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "4:16",
+      "pagina_original": 799,
+      "remissoes": [],
+      "texto": "Venha o meu amado para o seu jardim. A menina destrava o \"jardim\" de sua virgindade para seu amado (v. 12 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 799,
+        "rotulo_impresso": "4:16"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0039",
+      "referencia": "5:1",
+      "capitulo": 5,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "5:1",
+      "pagina_original": 799,
+      "remissoes": [],
+      "texto": "veio ao meu jardim. O amante aceita o convite de sua amada. minha irmã, minha noiva. inacessibilidade da garota finalmente foi superado (04:08 nota). Coma ... bêbado com amor. Os alto-falantes não são especificados, mas eles ecoam o idioma utilizado pelo pastor em duas linhas anteriores (\"Eu comi ... bebi\"). Comer e beber são muitas vezes figurativa para fazer amor. Os sonhos da menina da época em que seu relacionamento com seu amado não só será consumada, mas ter a aprovação da família e dos amigos.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 799,
+        "rotulo_impresso": "5:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0040",
+      "referencia": "5:2",
+      "capitulo": 5,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "5:2",
+      "pagina_original": 800,
+      "remissoes": [],
+      "texto": "dormiu ... acordado. Veja as notas 3:01 e 3:2-4.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 800,
+        "rotulo_impresso": "5:2"
+      },
+      "citacoes_validadas": [],
+      "links_notas": [
+        {
+          "livro": "Ct",
+          "capitulo": 3,
+          "versiculo": 1,
+          "origem_textual": "Veja as notas 3:01"
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0041",
+      "referencia": "5:5",
+      "capitulo": 5,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "5:5",
+      "pagina_original": 800,
+      "remissoes": [],
+      "texto": "líquido mirra. mirra em seu virgem, estado líquido, exatamente como ele flui a partir da árvore, era uma substância rara e preciosa (cf. Ex. 30:23 ). Não está claro a partir do hebraico se a menina aplicou-lo livremente para si mesma antes de ir para a porta, ou se seu amante desapontado deixou-a na trava da porta como um símbolo de seu amor. A repetição da expressão exata no v 13 marginalmente favorece o último.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 800,
+        "rotulo_impresso": "5:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex. 30:23",
+          "livro": "Ex",
+          "capitulo": 30,
+          "versiculo": 23
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0042",
+      "referencia": "5:6",
+      "capitulo": 5,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "5:6",
+      "pagina_original": 800,
+      "remissoes": [],
+      "texto": "o meu amado tinha virado e ido embora. Neste ponto, o sonho se torna um pesadelo, com os receios da menina subir para confrontá-la. O primeiro é o medo de perder o seu amante.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 800,
+        "rotulo_impresso": "5:6"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0043",
+      "referencia": "5:7",
+      "capitulo": 5,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "5:7",
+      "pagina_original": 800,
+      "remissoes": [],
+      "texto": "me bater ... me machucado ... tirou meu véu. O pesadelo continua, como a menina agora sonha em ser atacado (v. 6 nota). Os dois noiva-a-ser anseia por amor e medos, eo sonho combina esses anseios e medos.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 800,
+        "rotulo_impresso": "5:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0044",
+      "referencia": "5:10-5:16",
+      "capitulo": 5,
+      "versiculos": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "5:10-5:16",
+      "pagina_original": 800,
+      "remissoes": [],
+      "texto": "Em resposta a uma desvalorização implícita de seu amado pelas filhas de Jerusalém (v. 9 ), a garota elogia em termos elaborados. A situação assemelha 01:05 , 6 , onde a menina responde a uma crítica implícita de sua própria pele pelo mesmo grupo de mulheres.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 800,
+        "rotulo_impresso": "5:10-5:16"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0045",
+      "referencia": "5:12",
+      "capitulo": 5,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "5:12",
+      "pagina_original": 800,
+      "remissoes": [],
+      "texto": "Seus olhos são como pombas. O elogio de 01:15 e 04:01 é devolvido (1:15 nota). O contraste com a \"trava ... pretos como o corvo\" na linha anterior é impressionante. Sua descrição sugere que seus amados exibe força e mansidão. banhada em leite. Esta imagem provavelmente refere-se a parte branca dos olhos. A descrição dos olhos neste versículo é um exemplo de metáfora mista.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 800,
+        "rotulo_impresso": "5:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0046",
+      "referencia": "5:13",
+      "capitulo": 5,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "5:13",
+      "pagina_original": 800,
+      "remissoes": [],
+      "texto": "gotejamento mirra. Lit. \"Pingando fluir mirra.\" Veja nota sobre v. 5.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 800,
+        "rotulo_impresso": "5:13"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0047",
+      "referencia": "5:14",
+      "capitulo": 5,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "5:14",
+      "pagina_original": 800,
+      "remissoes": [],
+      "texto": "jóias. A pedra exata referido não pode ser determinado. Em Ex. 28:20 o mesmo tipo de pedra é fixado em ouro no peitoral usado pelo sumo sacerdote.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 800,
+        "rotulo_impresso": "5:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex. 28:20",
+          "livro": "Ex",
+          "capitulo": 28,
+          "versiculo": 20
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0048",
+      "referencia": "5:16",
+      "capitulo": 5,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "5:16",
+      "pagina_original": 800,
+      "remissoes": [],
+      "texto": "meu amado ... meu amigo. A relação entre o homem ea mulher no Cântico é mais amplo do que o ato sexual, apesar de que é fundamental para isso. Trata-se de companhia, bem.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 800,
+        "rotulo_impresso": "5:16"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0049",
+      "referencia": "6:1",
+      "capitulo": 6,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "6:1",
+      "pagina_original": 800,
+      "remissoes": [],
+      "texto": "buscam. louvor espírito da garota de seu amante parece ter convencido as filhas de Jerusalém, que ele vale a pena olhar para (cf. 05:09 ). Mas se querem encontrá-lo por causa da sua amiga ou para a sua própria não é clara.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 800,
+        "rotulo_impresso": "6:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0050",
+      "referencia": "6:2-6:3",
+      "capitulo": 6,
+      "versiculos": [
+        2,
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "6:2-6:3",
+      "pagina_original": 800,
+      "remissoes": [],
+      "texto": "A linguagem desses dois versículos é tirado de duas passagens anteriores que tratam de encontros imaginários entre a menina e sua amada, 05:01 e 02:16 . O mais provável, porque ela suspeita seus motivos (v. 1 nota), a menina, com efeito, rejeitou a oferta das filhas de Jerusalém, para ajudá-la a busca de sua amada, e voltou a meditando sobre seus momentos de intimidade com ele.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 800,
+        "rotulo_impresso": "6:2-6:3"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0051",
+      "referencia": "6:4",
+      "capitulo": 6,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "6:4",
+      "pagina_original": 800,
+      "remissoes": [],
+      "texto": "Tirza. Esta cidade seis milhas a nordeste de Siquém, na Palestina central está em um cenário de grande beleza natural. Foi a capital do reino do norte separatista durante cerca de 50 anos após a morte de Salomão.Ele continuou a ser um lugar de intrigas políticas, até que foi destruída no século VII AC ( 1 Rs 14:17. ; 15:21 ; 16:8-18 ; . 2 Kin 15:14-16 ). A referência positiva para Tirza aqui, especialmente em paralelo com Jerusalém, apóia a visão tradicional de que a canção teve origem no tempo de Salomão, antes de hostilidade entre as tribos do norte e do sul levou à divisão em dois reinos separados.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 800,
+        "rotulo_impresso": "6:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Kin 15:14",
+          "livro": "2Rs",
+          "capitulo": 15,
+          "versiculo": 14
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0052",
+      "referencia": "6:5",
+      "capitulo": 6,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "6:5",
+      "pagina_original": 801,
+      "remissoes": [],
+      "texto": "Gileade. Ver nota de 4:1.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 801,
+        "rotulo_impresso": "6:5"
+      },
+      "citacoes_validadas": [],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      }
+    },
+    {
+      "id": "gen-ct-0053",
+      "referencia": "6:8-6:9",
+      "capitulo": 6,
+      "versiculos": [
+        8,
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "6:8-6:9",
+      "pagina_original": 801,
+      "remissoes": [],
+      "texto": "As duas referências para rainhas e concubinas indicam que vv. 8 e 9 pertencem um ao outro. Em seus olhos da amada a menina é mais bonita do que todas as mulheres do harém de Salomão ( 08:11 , 12 e notas).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 801,
+        "rotulo_impresso": "6:8-6:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0054",
+      "referencia": "6:8",
+      "capitulo": 6,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "6:8",
+      "pagina_original": 801,
+      "remissoes": [],
+      "texto": "sessenta ... oitenta. No seu auge harém de Salomão continha muito mais mulheres e concubinas do que isso ( 1 Kin. 11:13 ), e já existe uma sugestão de seu crescimento futuro na expressão \"virgens sem número.\" . concubinas A concubina não era um parceiro ilícito ou casual, mas uma mulher de status secundário ( Gn. 25:6 ; 36:12 ; . Jz 20:04 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 801,
+        "rotulo_impresso": "6:8"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Kin. 11:13",
+          "livro": "1Rs",
+          "capitulo": 11,
+          "versiculo": 13
+        },
+        {
+          "texto": "Gn. 25:6",
+          "livro": "Gn",
+          "capitulo": 25,
+          "versiculo": 6
+        },
+        {
+          "texto": "Jz 20:04",
+          "livro": "Jz",
+          "capitulo": 20,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0055",
+      "referencia": "6:9",
+      "capitulo": 6,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "6:9",
+      "pagina_original": 801,
+      "remissoes": [],
+      "texto": "A minha pomba, minha perfeita. Em seus sonhos mente da garota retorna novamente para termos de seu amado de carinho ( 05:02 ). o único de sua mãe. A estreita relação entre a filha e sua mãe é evidente ao longo do livro (3:11 nota), mas não há nenhum sinal de possessividade por parte da mãe.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 801,
+        "rotulo_impresso": "6:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0056",
+      "referencia": "6:10",
+      "capitulo": 6,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "6:10",
+      "pagina_original": 801,
+      "remissoes": [],
+      "texto": "Quem é este. É a garota que é elogiado aqui.amanhecer ... lua ... dom A menina é descrita quase como uma deusa. imponente como um exército com bandeiras. A frase é uma repetição exata da última linha do verso 4 . O louvor dado aqui é o da garota do amado, e arredonda para fora da unidade (vv. 4-10 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 801,
+        "rotulo_impresso": "6:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0057",
+      "referencia": "6:12",
+      "capitulo": 6,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "6:12",
+      "pagina_original": 801,
+      "remissoes": [],
+      "texto": "O hebraico deste versículo é difícil. Pelo menos o versículo indica que a menina ainda está sonhando ou sonhando que ela é uma princesa e seu amado é um príncipe ou rei. Veja a nota 3:6-11.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 801,
+        "rotulo_impresso": "6:12"
+      },
+      "citacoes_validadas": [],
+      "links_notas": [
+        {
+          "livro": "Ct",
+          "capitulo": 3,
+          "versiculo": 6,
+          "origem_textual": "Veja a nota 3:6"
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0058",
+      "referencia": "6:13",
+      "capitulo": 6,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "6:13",
+      "pagina_original": 801,
+      "remissoes": [],
+      "texto": ". Voltar Os alto-falantes são mais propensos masculino, como indica a resposta da moça aqui: \"por que você (masculino plural) deve olhar ...?\" Eles são, possivelmente, os vigias de 5:07 de quem ela supostamente fugiram. Esta identificação explicaria as sugestões de luxúria em sua chamada. Se assim for, ela ainda está sonhando. A qualidade de pesadelo retorna brevemente neste verso, apenas para ser dissipado pela aparência oportuna da menina amada. . Sulamita A designação refere-se, provavelmente, para a cidade natal da garota, como uma grafia variante de \"sunamita\" ( 1 Rs 01:03. , 15 ; 2:17-22 ). dois exércitos. Veja nota de texto. Maanaim é o nome de uma cidade a leste do rio Jordão ( Gênesis 32:2 ). A natureza da \"dança antes de dois exércitos\" é desconhecida, mas a palavra \"olhar\" sugere que a honra da menina teria sido comprometida por realizá- lo, fazendo com que seu amado a intervir como ele faz.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 801,
+        "rotulo_impresso": "6:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 32:2",
+          "livro": "Gn",
+          "capitulo": 32,
+          "versiculo": 2
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0059",
+      "referencia": "7:1",
+      "capitulo": 7,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "7:1",
+      "pagina_original": 802,
+      "remissoes": [],
+      "texto": "nobre filha. \"nobre\" aqui é a mesma palavra encontrada em 6:12 . Lá a menina se imaginou ser uma princesa; aqui ela imagina seu amado se dirigir a ela como tal. Na vida cotidiana, ela é uma donzela país ( 01:05 ,6 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 802,
+        "rotulo_impresso": "7:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0060",
+      "referencia": "7:4",
+      "capitulo": 7,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "7:4",
+      "pagina_original": 802,
+      "remissoes": [],
+      "texto": "Hesbom. Esta cidade a leste do rio Jordão, defronte de Jerusalém foi capturada pelos israelitas no tempo de Moisés ( Num.. 21:25 , 26 ). As escavações revelaram grandes reservatórios nas proximidades da cidade, talvez as piscinas mencionados aqui. portão de Bate-Rabim. Bate-Rabim (\"filha de muitos\") é provavelmente o nome da porta, possivelmente, uma das portas de Hesbom. torre de Líbano. A identidade desta torre não é conhecido. A grande altura sugerida pelo \"olha para\" ou sobre Damasco levou alguns a tomá-lo como uma referência às montanhas do Líbano (cf. v 5 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 802,
+        "rotulo_impresso": "7:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0061",
+      "referencia": "7:5",
+      "capitulo": 7,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "7:5",
+      "pagina_original": 802,
+      "remissoes": [],
+      "texto": "como o monte Carmelo. Há dois lugares com este nome no Antigo Testamento. Um deles é no sul relativamente árido, nas colinas a oeste do Mar Morto ( 1 Sam. 15:12 ). A outra é a famosa montanha onde Elias confrontou os profetas de Baal ( 1 Kin. 18 ), no norte exuberante. Este é provavelmente o utilizado aqui como uma comparação favorável. Monte Carmelo fica na costa do Mediterrâneo, a oeste do Mar de Quinerete (Galiléia). . um rei O homem se julga um rei, encantado com a beleza de sua princesa (v. 1 , cf. 01:04 , 12 ; 06:12 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 802,
+        "rotulo_impresso": "7:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0062",
+      "referencia": "7:8",
+      "capitulo": 7,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "7:8",
+      "pagina_original": 802,
+      "remissoes": [],
+      "texto": ". Vou subir ... apoderar Estas são imagens de relações sexuais (v. 7 ;. cf 05:01 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 802,
+        "rotulo_impresso": "7:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0063",
+      "referencia": "7:9-7:13",
+      "capitulo": 7,
+      "versiculos": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "7:9-7:13",
+      "pagina_original": 802,
+      "remissoes": [],
+      "texto": "Aqui, como em 4:16 a mulher responde ao seu amado de cortejar com happy rendição.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 802,
+        "rotulo_impresso": "7:9-7:13"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0064",
+      "referencia": "7:13",
+      "capitulo": 7,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "7:13",
+      "pagina_original": 802,
+      "remissoes": [],
+      "texto": "mandrágoras. Esta planta tem flores roxas e uma laranja, tomate-como frutas, e acreditava- se ser um afrodisíaco ( Gênesis 30:14-16 ). nossas portas. O ponto de encontro dos amantes imaginado é ao ar livre (v. 12 ); \"Ao lado de nossas portas\" significa simplesmente \"pronto na mão.\" Observe o uso figurado de \"casa\" em 01:17 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 802,
+        "rotulo_impresso": "7:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 30:14",
+          "livro": "Gn",
+          "capitulo": 30,
+          "versiculo": 14
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0065",
+      "referencia": "8:1",
+      "capitulo": 8,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "8:1",
+      "pagina_original": 802,
+      "remissoes": [],
+      "texto": "como um irmão. A palavra chave aqui é \"como.\" Ela não, é claro, desejo que seu amante fosse realmente seu irmão, mas apenas que ela tinha a liberdade para beijá-lo em público e ir com ele em qualquer lugar sem atrair comentários.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 802,
+        "rotulo_impresso": "8:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0066",
+      "referencia": "8:2",
+      "capitulo": 8,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "8:2",
+      "pagina_original": 802,
+      "remissoes": [],
+      "texto": "casa de minha mãe. Ver nota 03:04. ela que usou para me ensinar. O hebraico também pode significar \"você (o homem) iria me ensinar\", eo contexto parece favorecer esta tradução. O homem levaria a mulher na arte de fazer amor.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 802,
+        "rotulo_impresso": "8:2"
+      },
+      "citacoes_validadas": [],
+      "links_notas": [
+        {
+          "livro": "Ct",
+          "capitulo": 3,
+          "versiculo": 4,
+          "origem_textual": "Ver nota 03:04"
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0067",
+      "referencia": "8:3",
+      "capitulo": 8,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "8:3",
+      "pagina_original": 802,
+      "remissoes": [],
+      "texto": "Este versículo é idêntica à 02:06 . Em ambos os casos, a menina está sonhando em ser nos braços de seu amado.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 802,
+        "rotulo_impresso": "8:3"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0068",
+      "referencia": "8:4",
+      "capitulo": 8,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "8:4",
+      "pagina_original": 802,
+      "remissoes": [],
+      "texto": "Ocorrendo pela terceira e última vez, os pontos de refrão para a consumação que ainda está para ser ( 02:07 ; 03:05 ; Introdução: Características e temas).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 802,
+        "rotulo_impresso": "8:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0069",
+      "referencia": "8:5",
+      "capitulo": 8,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "8:5",
+      "pagina_original": 802,
+      "remissoes": [],
+      "texto": "Quem é que vem subindo do deserto. Esta cláusula é uma repetição exata de 03:06 , onde apresenta o segmento de casamento de sonho da menina (3:6-11 nota). Agora, o sonho deu lugar à realidade. O par feliz, casado, finalmente, já não tem que esconder sua relação, mas pode andar em braço público no braço (contraste v 1 e nota). encostada ao seu amado. Esta declaração simples captura uma pose íntima e típico do homem e da mulher. Acordei você. Ou seja, \"começou a enchê-lo.\" O texto hebraico em si não deixa claro se é a menina ou sua amada, que fala aqui e nos próximos três linhas. Tradição, como indicado pelas marcas de vogal adicionados mais tarde, torna a garota do alto-falante. O conteúdo das linhas sugere que é o homem que está a falar, pelo menos para o fim da v 5 . De qualquer maneira, a passagem indica que a consumação foi alcançado, e os amantes de relembrar como tudo começou. Há. Presumivelmente, isso não se refere a \"macieira\", mas a casa de seus pais que eles já estão se aproximando. A menina sonhava em trazer seu amado lar ( 03:04 ; 08:02 ); agora ela faz isso.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 802,
+        "rotulo_impresso": "8:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0070",
+      "referencia": "8:6",
+      "capitulo": 8,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "8:6",
+      "pagina_original": 803,
+      "remissoes": [],
+      "texto": "selo. Este \"selo\" é um selo de metal ou pedra e usado em um colar sobre o coração ou em uma faixa de braço ( Gênesis 38:18 ). forte como a morte. amor é tão forte quanto o mais poderoso, a experiência humana negativa. Esta frase marca o início de um curto espaço de \"hino ao amor\" falado pela noiva. . ciúme Em paralelo com o \"amor\" aqui \"ciúme\" é zelo positivo, como o ciúme de Deus ( Ex 20:05. ; João 2:17 ). Como o amor de Deus, o amor que está sendo comemorado não tolera rivais.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 803,
+        "rotulo_impresso": "8:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 38:18",
+          "livro": "Gn",
+          "capitulo": 38,
+          "versiculo": 18
+        },
+        {
+          "texto": "Ex 20:05",
+          "livro": "Ex",
+          "capitulo": 20,
+          "versiculo": 5
+        },
+        {
+          "texto": "João 2:17",
+          "livro": "Jo",
+          "capitulo": 2,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-ct-0071",
+      "referencia": "8:8-8:10",
+      "capitulo": 8,
+      "versiculos": [
+        8,
+        9,
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "8:8-8:10",
+      "pagina_original": 803,
+      "remissoes": [],
+      "texto": "O clímax da canção foi atingido e passou (ver Introdução: Características e temas), mas ainda há espaço para algumas memórias. Nesta unidade, as filhas de Jerusalém se lembra como os irmãos da noiva possessivos e protetores foram quando ela era muito jovem para casar ( 01:06 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 803,
+        "rotulo_impresso": "8:8-8:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0072",
+      "referencia": "8:8",
+      "capitulo": 8,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "8:8",
+      "pagina_original": 803,
+      "remissoes": [],
+      "texto": "comprometido. Ou seja, pediu como uma noiva em potencial.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 803,
+        "rotulo_impresso": "8:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0073",
+      "referencia": "8:9",
+      "capitulo": 8,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "8:9",
+      "pagina_original": 803,
+      "remissoes": [],
+      "texto": "Se ela for um muro. Ou seja, se ela é firme em sua recusa da proposta de casamento. A resposta dos irmãos para esta resposta será \"construir sobre ela um parapeito de prata\"; ou seja, eles vão confirmar a sua recusa e honrá-la por isso. se ela é uma porta. Ou seja, se ela aceita a proposta. Em seguida, os irmãos vão \"cercála com tábuas de cedro\"; ou seja, eles vão recusar-lhe permissão para casar.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 803,
+        "rotulo_impresso": "8:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0074",
+      "referencia": "8:10",
+      "capitulo": 8,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "8:10",
+      "pagina_original": 803,
+      "remissoes": [],
+      "texto": "Eu era um muro, e os meus seios eram como as suas torres. A menina afirma a força de sua integridade moral, mas também a sua maturidade sexual (contraste v 8 ). paz. completo bem-estar, o hebraico shalom . Por implicação, a canção aponta para a relação matrimonial como o lugar onde tal cumprimento é para ser encontrado.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 803,
+        "rotulo_impresso": "8:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0075",
+      "referencia": "8:11",
+      "capitulo": 8,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "8:11",
+      "pagina_original": 803,
+      "remissoes": [],
+      "texto": "uma vinha em Baal-Hamon. Alguns intérpretes têm considerado esta \"vinha\" como uma metáfora para o harém de Salomão, mas a designação de um lugar específico sugere o contrário. A localização de Baal-Hamon é desconhecida.pelo seu fruto. Os guardiões traria o que veio a vender a fruta.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 803,
+        "rotulo_impresso": "8:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0076",
+      "referencia": "8:12",
+      "capitulo": 8,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "8:12",
+      "pagina_original": 803,
+      "remissoes": [],
+      "texto": "A expressão \"minha vinha\", sugere que este versículo é falada pela mulher. Aqui, como em 1:08 o uso literal de \"vinha\" é seguido por um uso metafórico. \"Vinha\" da menina é o seu corpo, com a sua beleza natural, rústico. Ela está contente com este tesouro para compartilhar com aquele que ela ama. Salomão pode manter sua riqueza.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 803,
+        "rotulo_impresso": "8:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0077",
+      "referencia": "8:13",
+      "capitulo": 8,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "8:13",
+      "pagina_original": 804,
+      "remissoes": [],
+      "texto": "companheiros. Provavelmente estes são os convidados do casamento.deixe-me ouvi-lo. O noivo está ansioso para ficar sozinho com sua noiva.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 804,
+        "rotulo_impresso": "8:13"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-ct-0079",
+      "referencia": "1:1",
+      "capitulo": 1,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "1:1",
+      "pagina_original": 810,
+      "remissoes": [],
+      "texto": "visão ... Isaías. A inscrição refere-se a todo o Livro de Isaías. \"Visão\" significa que o livro é uma revelação de Deus. Isaías. \"O Senhor salva\". . reis de Judá Ver Introdução: Data e ocasião.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 810,
+        "rotulo_impresso": "1:1"
+      },
+      "citacoes_validadas": []
+    }
+  ],
+  "artigos": [],
+  "remissoes": []
+}

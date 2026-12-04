@@ -1,0 +1,3560 @@
+{
+  "schema": "notas-genebra-v1",
+  "livro": "Gl",
+  "titulo": "Gálatas",
+  "fonte": {
+    "titulo": "Bíblia de Estudo de Genebra",
+    "arquivo": "biblia-de-estudo-genebra.pdf",
+    "paginas_pdf": [
+      1504,
+      1519
+    ],
+    "observacao": "Texto transcrito do PDF fornecido; inconsistências linguísticas da fonte não foram corrigidas por suposição."
+  },
+  "estado_editorial": "revisao_estrutural_lote_2_com_pendencias",
+  "notas": [
+    {
+      "id": "gen-gl-0001",
+      "referencia": "1:1",
+      "capitulo": 1,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "1:1",
+      "pagina_original": 1504,
+      "remissoes": [],
+      "texto": "Paulo. Sabemos de quinze referências em Atos 7-13 que Paulo também foi chamado de \"Saul\". Nas suas cartas, no entanto, ele sempre chama-se \"Paul\", um nome romano comum. . apóstolo A palavra significa \"mensageiro\". Paulo poderia usá-lo de vez em quando para se referir a um enviado, como Epafrodito ( Fl 2:25. ), mas ele usa-lo aqui para designar os apóstolos originais de Jerusalém ( 1:19 ;1 Cor . 15:09 ). Paulo afirma a autoridade de um apóstolo para estabelecer as bases da igreja ( 1 Co 3:10. ; 09:01 ; 14:37 , 38 ; . Ef 2:20 ; 3:3-5 ). Seu apostolado e vocação veio do próprio Deus ( 01:11 - 02:10 ). Veja 2 Coríntios. 01:01 nota.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1504,
+        "rotulo_impresso": "1:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef 2:20",
+          "livro": "Ef",
+          "capitulo": 2,
+          "versiculo": 20
+        },
+        {
+          "texto": "2 Coríntios. 01:01",
+          "livro": "2Co",
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0002",
+      "referencia": "1:3",
+      "capitulo": 1,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "1:3",
+      "pagina_original": 1504,
+      "remissoes": [],
+      "texto": "Graça e paz. Cada uma das cartas de Paulo começa com uma referência a estas duas bênçãos de Deus. \"Graça\" traduz o grego charis , que significa \"um ato de bondade imerecida.\" Paulo usa esta palavra com mais freqüência do que qualquer outro escritor do Novo Testamento e dá-lhe imenso significado teológico. Refere-se a tudo o que Deus nos deu em Cristo, nada de que nós ganhamos ou pode pagar. \"Paz\" se refere à relação que a morte e ressurreição (de Cristo 01:04 ) estabeleceram com Deus para aqueles que crêem no evangelho. Para próprios comentários de Paulo sobre o significado destes dois termos, ver Rom. 05:01 , 2 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1504,
+        "rotulo_impresso": "1:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 05:01",
+          "livro": "Rm",
+          "capitulo": 5,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0004",
+      "referencia": "1:7",
+      "capitulo": 1,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "1:7",
+      "pagina_original": 1504,
+      "remissoes": [],
+      "texto": "alguns que vos perturbam. cristãos Provavelmente judeus de Jerusalém que insistiam que os gentios não só deve acreditar em Jesus Cristo, mas deve também aceitar a circuncisão e, assim, tornar-se judeus ( 2:3-5 , 12 ; 06:12 , 13 ). Vários tons dessa idéia foram generalizadas entre os primeiros cristãos judeus ( Atos 15:01 ; 21:20 , 21 ; . Fp 03:02 , 3 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1504,
+        "rotulo_impresso": "1:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 15:01",
+          "livro": "At",
+          "capitulo": 15,
+          "versiculo": 1
+        },
+        {
+          "texto": "Fp 03:02",
+          "livro": "Fp",
+          "capitulo": 3,
+          "versiculo": 2
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0005",
+      "referencia": "1:8-1:9",
+      "capitulo": 1,
+      "versiculos": [
+        8,
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "1:8-1:9",
+      "pagina_original": 1504,
+      "remissoes": [],
+      "texto": "Aqueles que adicionar quaisquer requisitos adicionais para a salvação a fé em Jesus Cristo, não importa o quão excelente suas credenciais, torcer o evangelho em outra forma. Os pregadores do falso evangelho estão sob a condenação de Deus. As Igrejas da Galácia Duas regiões são possíveis sugerido para localizar as \"igrejas da Galácia\". A teoria do \"Norte Galácia\" sugere um território no coração da Ásia Menor, cujos limites incluído Bitínia e Pontus no norte, Frígia no sudoeste, e Capadócia, a leste. A teoria do \"sul da Galácia\" entende Galácia para se referir à província romana de dias de Paulo, que incluiu Pisídia, Licaônia, e partes da Frígia e da Capadócia.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1504,
+        "rotulo_impresso": "1:8-1:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0006",
+      "referencia": "1:9",
+      "capitulo": 1,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "1:9",
+      "pagina_original": 1505,
+      "remissoes": [],
+      "texto": "amaldiçoado. agradecimento habitual de Paulo para os seus leitores é aqui substituída pela ameaça de uma maldição, repetido para dar ênfase. A palavra grega é anátema usado também em Rom. 09:03 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1505,
+        "rotulo_impresso": "1:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 09:03",
+          "livro": "Rm",
+          "capitulo": 9,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0007",
+      "referencia": "1:10",
+      "capitulo": 1,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "1:10",
+      "pagina_original": 1505,
+      "remissoes": [],
+      "texto": "buscando a aprovação do homem. oponentes de Paulo na Galácia atacou não só o evangelho, mas também o seu mensageiro, Paul. Uma de suas acusações era que Paulo pregou uma forma fácil de o evangelho, exigindo nem a circuncisão nem a obediência às leis de sábado e as restrições alimentares ( 04:10 ; 05:11 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1505,
+        "rotulo_impresso": "1:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0008",
+      "referencia": "1:11",
+      "capitulo": 1,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "1:11",
+      "pagina_original": 1505,
+      "remissoes": [],
+      "texto": ". não do homem Paulo se defende contra acusação dos adversários de que ele está em rebelião contra os apóstolos de Jerusalém que lhe deu a sua autoridade, em primeiro lugar. Paul afirma que sua autoridade vem de Deus somente, os apóstolos de Jerusalém apenas confirmar.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1505,
+        "rotulo_impresso": "1:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0009",
+      "referencia": "1:12",
+      "capitulo": 1,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "1:12",
+      "pagina_original": 1505,
+      "remissoes": [],
+      "texto": ". através de uma revelação Veja Atos 9:3-5 ; 22:6-10 ; 26:13-18 ; 1 Coríntios. 15:08 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1505,
+        "rotulo_impresso": "1:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 9:3",
+          "livro": "At",
+          "capitulo": 9,
+          "versiculo": 3
+        },
+        {
+          "texto": "1 Coríntios. 15:08",
+          "livro": "1Co",
+          "capitulo": 15,
+          "versiculo": 8
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0010",
+      "referencia": "1:13",
+      "capitulo": 1,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "1:13",
+      "pagina_original": 1505,
+      "remissoes": [],
+      "texto": "persegui a Igreja de Deus. perseguição de Paulo sobre a igreja antes de sua chamada foi bem conhecida pelos primeiros cristãos ( Atos 07:58 ; 08:03 ; 09:01 , 2 ). O próprio Paulo estava profundamente envergonhado desta parte do seu passado ( 1 Co A imagem não pode ser exibida. Talvez o computador não tenha memória suficiente para abrir a imagem ou talvez ela esteja corrompida. Reinicie o computador e abra o arquivo novamente. Se ainda assim aparecer o x vermelho, poderá ser necessário excluir a imagem e inseri-la novamente. 15:09. ), embora ele olhou para ele como prova de que a graça de Deus pode superar até mesmo os pecadores mais rebeldes ( Atos 22:04 , 5 ; 26:9-11 ; 1 Co 15:10. ; . Fp 3:06 ; 1 Tm 1:13. , 14 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1505,
+        "rotulo_impresso": "1:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 07:58",
+          "livro": "At",
+          "capitulo": 7,
+          "versiculo": 58
+        },
+        {
+          "texto": "Atos 22:04",
+          "livro": "At",
+          "capitulo": 22,
+          "versiculo": 4
+        },
+        {
+          "texto": "Fp 3:06",
+          "livro": "Fp",
+          "capitulo": 3,
+          "versiculo": 6
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0011",
+      "referencia": "1:14",
+      "capitulo": 1,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "1:14",
+      "pagina_original": 1506,
+      "remissoes": [],
+      "texto": "extremamente zeloso. Paul gostava de apontar os adversários como os da Galácia que ser um judeu, mesmo um judeu zeloso, não é suficiente para a salvação. Paulo considerava a sua própria prova de experiência que o zelo pela lei não iria salvar ( Rm 9:30-10:04. ; 2 Coríntios 11:22. ; . Fp 3:4-6 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1506,
+        "rotulo_impresso": "1:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rm 9:30",
+          "livro": "Rm",
+          "capitulo": 9,
+          "versiculo": 30
+        },
+        {
+          "texto": "2 Coríntios 11:22",
+          "livro": "2Co",
+          "capitulo": 11,
+          "versiculo": 22
+        },
+        {
+          "texto": "Fp 3:4",
+          "livro": "Fp",
+          "capitulo": 3,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0012",
+      "referencia": "1:15",
+      "capitulo": 1,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "1:15",
+      "pagina_original": 1506,
+      "remissoes": [],
+      "texto": "antes de eu nascer. Paulo ecoa conscientemente o chamado de Jeremias ( Jer. 01:05 ) e, talvez, o Servo de que fala Isaías ( Is. 49:1 , 5 ), que tanto como Paulo foram chamados para serem mensageiros de Deus para os gentios. Paulo estava consciente de que o seu apostolado (v. 1 nota) foi em continuidade com a tradição profética do Antigo Testamento. me chamou pela sua graça. Veja nota sobre v. 3; \"Chamada eficaz e Conversão\" em 2 Tessalonicenses. 02:14 . Chamada de Paulo para ser apóstolo, como a fé de todos os crentes, era o produto de graça, antes de Deus. Antes de nosso nascimento, e, portanto, antes que pudesse fazer qualquer coisa boa ou ruim, Deus escolheu para criar fé em nós ( Rm 9:10-13. ; . Ef 1:4-6 ). Ninguém pode ganhar o chamado de Deus; é um dom gratuito.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1506,
+        "rotulo_impresso": "1:15"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jer. 01:05",
+          "livro": "Jr",
+          "capitulo": 1,
+          "versiculo": 5
+        },
+        {
+          "texto": "Is. 49:1",
+          "livro": "Is",
+          "capitulo": 49,
+          "versiculo": 1
+        },
+        {
+          "texto": "2 Tessalonicenses. 02:14",
+          "livro": "2Ts",
+          "capitulo": 2,
+          "versiculo": 14
+        },
+        {
+          "texto": "Rm 9:10",
+          "livro": "Rm",
+          "capitulo": 9,
+          "versiculo": 10
+        },
+        {
+          "texto": "Ef 1:4",
+          "livro": "Ef",
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0013",
+      "referencia": "1:16",
+      "capitulo": 1,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "1:16",
+      "pagina_original": 1506,
+      "remissoes": [],
+      "texto": "gentios. Ambas as \"nações\" e \"gentios\" são traduções corretas da palavra grega usada aqui. Escritores judeus usaram o termo para se referir a todos que não era judeu. Paulo foi chamado para pregar aos gentios (02:09 ; Atos 9:15 ; 22:21 ; 26:17 ; . Rom 1:05 ; 15:16 ), mas ele não considerava isso como uma chamada para pregar exclusivamente para gentios. Em Atos 13-28 ele freqüentemente prega aos judeus, e passagens comoRom. 1:14-16 ; 9:1-5 ; 1 Coríntios. 09:20 mostram que ele estava pronto para evangelizar judeus. . consultar ninguém Paul tinha, é claro, encontrar-se com Ananias, três dias após sua conversão ( Atos 9:10-19 ; 22:12-16 ). A palavra traduzida como \"consultar\", no entanto, sugere que coloca algo antes que alguém ou enviá-lo para comentários e aprovação. Paulo certamente não consultou Ananias neste sentido. O papel de Ananias foi confirmar o chamado de Paulo para pregar aos gentios, e para batizá-lo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1506,
+        "rotulo_impresso": "1:16"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 9:15",
+          "livro": "At",
+          "capitulo": 9,
+          "versiculo": 15
+        },
+        {
+          "texto": "Rom 1:05",
+          "livro": "Rm",
+          "capitulo": 1,
+          "versiculo": 5
+        },
+        {
+          "texto": "1 Coríntios. 09:20",
+          "livro": "1Co",
+          "capitulo": 9,
+          "versiculo": 20
+        },
+        {
+          "texto": "Atos 9:10",
+          "livro": "At",
+          "capitulo": 9,
+          "versiculo": 10
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0014",
+      "referencia": "1:17",
+      "capitulo": 1,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "1:17",
+      "pagina_original": 1506,
+      "remissoes": [],
+      "texto": ". Jerusalém ... Saudita ... Damasco conversão e chamada de Paulo ocorreu perto de Damasco ( Atos 09:03 ; 22:06 ; 26:12 ). Ele passou vários dias na cidade depois de sua conversão ( Atos 9:19 ). Esta antiga cidade está em uma planície fértil entre dois rios, eo viajante de lá deve literalmente \"subir\" a Jerusalém no planalto palestinos. Jerusalém era o centro cultural e religioso da Palestina, e lar de Tiago, Pedro e João, que são proeminentes em Atos e Gálatas como líderes da comunidade cristã primitiva em Jerusalém ( 02:09 ). Paulo enfatiza que o seu chamado para pregar aos gentios veio de Deus e não dos líderes da igreja de Jerusalém.Saudita era governada por um rei Nabatean, Aretas IV, que lutou com Roma para o controle de Damasco. Quando Paulo se converteu, o governador de Aretas estava no controle da cidade e aparentemente ajudou judeus irritados em um esforço para matar Paulo ( Atos 9:23-25 ; . 2 Coríntios 11:32 , 33 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1506,
+        "rotulo_impresso": "1:17"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 09:03",
+          "livro": "At",
+          "capitulo": 9,
+          "versiculo": 3
+        },
+        {
+          "texto": "Atos 9:19",
+          "livro": "At",
+          "capitulo": 9,
+          "versiculo": 19
+        },
+        {
+          "texto": "Atos 9:23",
+          "livro": "At",
+          "capitulo": 9,
+          "versiculo": 23
+        },
+        {
+          "texto": "2 Coríntios 11:32",
+          "livro": "2Co",
+          "capitulo": 11,
+          "versiculo": 32
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0015",
+      "referencia": "1:18",
+      "capitulo": 1,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "1:18",
+      "pagina_original": 1506,
+      "remissoes": [],
+      "texto": "de três anos. Os \"muitos dias\" de Atos 09:23 . para Jerusalém. primeira viagem de Paulo a Jerusalém depois de sua conversão ( Atos 9:26-30 ). visitar. Isto traduz uma palavra grega que significa que alguém visita com o objetivo de obter informações. Paulo pode ter entrevistado Pedro sobre a vida e ensinamentos de Jesus. Cefas. nome aramaico de Pedro era \"Cefas\". Tanto \"Cefas\" e \"Pedro\" significa \"rocha\".",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1506,
+        "rotulo_impresso": "1:18"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 09:23",
+          "livro": "At",
+          "capitulo": 9,
+          "versiculo": 23
+        },
+        {
+          "texto": "Atos 9:26",
+          "livro": "At",
+          "capitulo": 9,
+          "versiculo": 26
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0016",
+      "referencia": "1:19",
+      "capitulo": 1,
+      "versiculos": [
+        19
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 19
+        }
+      ],
+      "titulo": "1:19",
+      "pagina_original": 1507,
+      "remissoes": [],
+      "texto": "Tiago, irmão do Senhor. Veja Matt. 13:55 e Marcos 6:3 . Este Tiago não é o discípulo Tiago, que é freqüentemente associada com Pedro e João nos Evangelhos. Herodes assassinou que Tiago em primórdios da Igreja ( Atos 12:2 ). Tiago, irmão do Senhor, no início não acreditava em Jesus ( João 7:5 ), mas mais tarde foi convertido, talvez como resultado de ver o Senhor ressuscitado ( 1 Coríntios. 15:07 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1507,
+        "rotulo_impresso": "1:19"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt. 13:55",
+          "livro": "Mt",
+          "capitulo": 13,
+          "versiculo": 55
+        },
+        {
+          "texto": "Marcos 6:3",
+          "livro": "Mc",
+          "capitulo": 6,
+          "versiculo": 3
+        },
+        {
+          "texto": "Atos 12:2",
+          "livro": "At",
+          "capitulo": 12,
+          "versiculo": 2
+        },
+        {
+          "texto": "João 7:5",
+          "livro": "Jo",
+          "capitulo": 7,
+          "versiculo": 5
+        },
+        {
+          "texto": "1 Coríntios. 15:07",
+          "livro": "1Co",
+          "capitulo": 15,
+          "versiculo": 7
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0017",
+      "referencia": "1:21",
+      "capitulo": 1,
+      "versiculos": [
+        21
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 21
+        }
+      ],
+      "titulo": "1:21",
+      "pagina_original": 1507,
+      "remissoes": [],
+      "texto": "Síria e Cilícia. Veja Atos 9:30 . Paul voltou para casa para Tarso ( Atos 09:11 ; 21:39 ; 22:03 ), a mais importante cidade da Cilícia. Esta parte da Cilícia estava sob a administração da província romana da Síria no início do século primeiro. O uso de Paulo dos dois nomes é preciso.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1507,
+        "rotulo_impresso": "1:21"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 9:30",
+          "livro": "At",
+          "capitulo": 9,
+          "versiculo": 30
+        },
+        {
+          "texto": "Atos 09:11",
+          "livro": "At",
+          "capitulo": 9,
+          "versiculo": 11
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0018",
+      "referencia": "1:22",
+      "capitulo": 1,
+      "versiculos": [
+        22
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 22
+        }
+      ],
+      "titulo": "1:22",
+      "pagina_original": 1507,
+      "remissoes": [],
+      "texto": "Judéia. Paulo poderia estar se referindo à região específica de Judá Antigo Testamento, ou para a província romana da Judéia, que incluiu Judá antiga, Samaria e Galiléia.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1507,
+        "rotulo_impresso": "1:22"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0019",
+      "referencia": "2:1",
+      "capitulo": 2,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "2:1",
+      "pagina_original": 1507,
+      "remissoes": [],
+      "texto": "14 anos. Ou depois de sua conversão ou depois de sua primeira visita a Jerusalém. novamente para Jerusalém. Isto pode referir-se a uma segunda visita após sua conversão, ou para uma terceira visita, registrado em Atos 15:02 . O objetivo da visita aqui mencionado corresponde bem com o propósito da visita, em Atos 15 , mas é difícil, nesta teoria, para explicar por que Paul deixa a segunda visita ( Atos 11:27-30 ) para fora de sua narrativa. Se, como alguns estudiosos acreditam que, Gálatas foi escrito após a primeira viagem de Paulo missionária ( Atos 13 ; 14 ), mas antes do Concílio de Jerusalém ( Atos 15 ), depois da viagem que se fala aqui é a Atos 11 jornada, ea Atos 15 jornada não tem ainda não ocorreu. Barnabé. Um nativo de Chipre e um dos primeiros cristãos ( Atos 04:36 ). O nome de Barnabé em aramaico significa \"Filho da Consolação\", e suas aparições em Atos demonstrar que ele viveu até o seu nome ( Atos 4:36 , 37 ; 11:22-24 , 30 ). Tito. Apesar de não ser mencionado em Atos, Tito foi um dos companheiros e mensageiros de confiança de Paulo. Veja 2 Coríntios. 02:12 , 13 ; 07:06 ; 08:06 ; Tito 1:04 , 5 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1507,
+        "rotulo_impresso": "2:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 15:02",
+          "livro": "At",
+          "capitulo": 15,
+          "versiculo": 2
+        },
+        {
+          "texto": "Atos 11:27",
+          "livro": "At",
+          "capitulo": 11,
+          "versiculo": 27
+        },
+        {
+          "texto": "Atos 04:36",
+          "livro": "At",
+          "capitulo": 4,
+          "versiculo": 36
+        },
+        {
+          "texto": "Atos 4:36",
+          "livro": "At",
+          "capitulo": 4,
+          "versiculo": 36
+        },
+        {
+          "texto": "2 Coríntios. 02:12",
+          "livro": "2Co",
+          "capitulo": 2,
+          "versiculo": 12
+        },
+        {
+          "texto": "Tito 1:04",
+          "livro": "Tt",
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0020",
+      "referencia": "2:2",
+      "capitulo": 2,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "2:2",
+      "pagina_original": 1507,
+      "remissoes": [],
+      "texto": "uma revelação. Se esta é a Atos 11 visita, a revelação pode ter sido a profecia de Ágabo ( 11:28 ). Se não, provavelmente era semelhante a outras revelações especiais que Paulo recebeu de Deus ( Atos 9:4-6 ;16:9 ; 18:9 , 10 ; . 2 Coríntios 12:1-6 ). em vão. Enquanto os líderes de Jerusalém não eram a fonte da autoridade de Paulo, seus esforços para pregar o evangelho teria sido impedida se esses homens influentes ele se opôs.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1507,
+        "rotulo_impresso": "2:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 9:4",
+          "livro": "At",
+          "capitulo": 9,
+          "versiculo": 4
+        },
+        {
+          "texto": "2 Coríntios 12:1",
+          "livro": "2Co",
+          "capitulo": 12,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0021",
+      "referencia": "2:3",
+      "capitulo": 2,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "2:3",
+      "pagina_original": 1507,
+      "remissoes": [],
+      "texto": "forçado a ser circuncidado. Consulte 05:12 e Atos 15:01 . A circuncisão era a marca distintiva do judeu, eo passo final na conversão de um homem gentio à religião judaica. Alguns cristãos judeus acreditavam que os gentios também teve de aceitar a circuncisão e, assim, tornar-se judeus antes que pudessem ser cristãos e pertencer ao povo escolhido de Deus. Paul foi veementemente contrário a este ensino e mantém todo Gálatas que somos justificados pela fé em Cristo somente.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1507,
+        "rotulo_impresso": "2:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 15:01",
+          "livro": "At",
+          "capitulo": 15,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0022",
+      "referencia": "2:4",
+      "capitulo": 2,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "2:4",
+      "pagina_original": 1508,
+      "remissoes": [],
+      "texto": ". falsos irmãos Paulo considerou a doutrina da salvação pela graça através da fé ser tão importante que ele excluído da igreja todos os que não detinham a ele ( 01:08 , 9 ; 5:2-4 ). . liberdade A liberdade do crente não é liberdade para o pecado, mas a liberdade da maldição da lei pronuncia sobre o pecado ( 3:10-14 ; 05:01 , 13 ). . escravidão Provavelmente escravidão do pecado ( Rm 6:15-23. ; 07:25 ) e à maldição que a lei pronuncia-se sobre aqueles que pecam ( 03:10 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1508,
+        "rotulo_impresso": "2:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rm 6:15",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0023",
+      "referencia": "2:5",
+      "capitulo": 2,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "2:5",
+      "pagina_original": 1508,
+      "remissoes": [],
+      "texto": ". verdade do evangelho Veja v 14 ; 01:08 , 9 e notas. A entrada para a comunidade do povo da aliança de Deus (a igreja) vem somente pela fé que é dado graciosamente para o crente por Deus ( 01:06 , 15 ; . Ef 2:08 ). Qualquer tentativa de adicionar requisitos de entrada, como a circuncisão, é uma negação da suficiência da fé em méritos de Cristo para satisfazer a justiça de Deus e, portanto, é uma perversão do evangelho.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1508,
+        "rotulo_impresso": "2:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef 2:08",
+          "livro": "Ef",
+          "capitulo": 2,
+          "versiculo": 8
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0024",
+      "referencia": "2:6",
+      "capitulo": 2,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "2:6",
+      "pagina_original": 1508,
+      "remissoes": [],
+      "texto": ". parcialidade Assim como a marca externa da circuncisão não define a fronteira do povo de Deus, o prestígio tão mundana não é importante para Deus ( 1 Sm 16:07. ; . Rom 2:25-29 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1508,
+        "rotulo_impresso": "2:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom 2:25",
+          "livro": "Rm",
+          "capitulo": 2,
+          "versiculo": 25
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0025",
+      "referencia": "2:7",
+      "capitulo": 2,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "2:7",
+      "pagina_original": 1508,
+      "remissoes": [],
+      "texto": "o incircunciso. Ver nota 1:16. Pedro ... circuncidado. Pedro foi, aparentemente, o principal porta-voz da igreja primitiva de Jerusalém ( Atos 1-12 ). Só com grande relutância que ele responder ao comando de Deus para associar com o gentio Cornélio ( Atos 10 ). Embora Pedro reconheceu a necessidade de incluir os gentios no povo de Deus ( Atos 10:34 , 35 ; 11:17 ; 15:7-11 ), ele evidentemente sentiu o chamado de Deus para pregar o evangelho especificamente aos judeus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1508,
+        "rotulo_impresso": "2:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 10:34",
+          "livro": "At",
+          "capitulo": 10,
+          "versiculo": 34
+        }
+      ],
+      "links_notas": [
+        {
+          "livro": "Gl",
+          "capitulo": 1,
+          "versiculo": 16,
+          "origem_textual": "Ver nota 1:16"
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0026",
+      "referencia": "2:9",
+      "capitulo": 2,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "2:9",
+      "pagina_original": 1508,
+      "remissoes": [],
+      "texto": ". Tiago, Cefas e João Ver notas sobre v. 7; 1:18, 19. Esses três homens tinham autoridade especial na igreja primitiva de Jerusalém. Pedro e João são freqüentemente vistos juntos ( At 3 , 4 ), e Tiago foi o destaque da igreja de Jerusalém ( Atos 12:17 ; 15:13 ; 21:18 ). \"pilares\" foi usado como uma metáfora em grego como em Inglês para as pessoas em posições de liderança importantes. graça ... que me foi dada. Quanto conversão e chamada de Paulo, ver 01:15 e nota. Paulo freqüentemente se refere ao seu chamado como a graça de Deus, dado a ele ( Rm 1:05. ; 12:03 ; 15:15 , 16 ; . 1 Co 3:10 ). devemos ir para os gentios. Barnabé, como Paulo, foi principalmente um missionário aos gentios ( Atos 13 ; 14 ; 15:36-41 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1508,
+        "rotulo_impresso": "2:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 12:17",
+          "livro": "At",
+          "capitulo": 12,
+          "versiculo": 17
+        },
+        {
+          "texto": "Rm 1:05",
+          "livro": "Rm",
+          "capitulo": 1,
+          "versiculo": 5
+        }
+      ],
+      "links_notas": [
+        {
+          "livro": "Gl",
+          "capitulo": 1,
+          "versiculo": 15,
+          "origem_textual": "ver 01:15 e nota"
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0027",
+      "referencia": "2:10",
+      "capitulo": 2,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "2:10",
+      "pagina_original": 1508,
+      "remissoes": [],
+      "texto": "lembrássemos dos pobres. Alguns se referem estas palavras com o propósito de a segunda visita de Paulo a Jerusalém ( Atos 11:27-30 ). Nessa visita, Paulo e Barnabé foram encarregados de levar uma oferta de Antioquia para os cristãos na Judéia que estavam sofrendo por causa da fome. Neste caso, a pobreza da qual Paulo fala seria pobreza literal. Outros acreditam que estas palavras se referem à cobrança de Paulo para os santos de Jerusalém ( Atos 24:17 ; . Rom 15:26 ; 1 Co 16:1-3. ; . 2 Cor 8 , 9 ), para a qual contribuiu a Gálatas ( 1 Cor . 16:01 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1508,
+        "rotulo_impresso": "2:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 11:27",
+          "livro": "At",
+          "capitulo": 11,
+          "versiculo": 27
+        },
+        {
+          "texto": "Atos 24:17",
+          "livro": "At",
+          "capitulo": 24,
+          "versiculo": 17
+        },
+        {
+          "texto": "Rom 15:26",
+          "livro": "Rm",
+          "capitulo": 15,
+          "versiculo": 26
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0028",
+      "referencia": "2:11",
+      "capitulo": 2,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "2:11",
+      "pagina_original": 1509,
+      "remissoes": [],
+      "texto": "Antioquia. A capital da província romana da Síria e da maior cidade da província. Antioquia era o lar de uma grande comunidade judaica e, não surpreendentemente, foi o primeiro lugar mencionado em Atos onde judeus cristãos pregavam o evangelho aos gentios ( Atos 11:19 , 20 ). Não só foi a igreja de Antioquia a primeira igreja em nossos registros para levar os cristãos judeus e gentios juntos em adoração e comunhão, mas, tanto quanto sabemos, foi a primeira igreja a enviar missionários para pregar o evangelho especificamente para os gentios ( Atos 13:1-3 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1509,
+        "rotulo_impresso": "2:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 11:19",
+          "livro": "At",
+          "capitulo": 11,
+          "versiculo": 19
+        },
+        {
+          "texto": "Atos 13:1",
+          "livro": "At",
+          "capitulo": 13,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0029",
+      "referencia": "2:12",
+      "capitulo": 2,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "2:12",
+      "pagina_original": 1509,
+      "remissoes": [],
+      "texto": "recuou. Muitos cristãos judeus resistiram mandamento de Deus que os gentios que acreditavam em Cristo deve ser recebido sem ter que seguir a lei cerimonial ( Atos 10:28 ; 11:02 , 3 , 19 ; 15:01 ). Tanto Pedro e Barnabé (v. 13 ) sucumbiu à pressão de um grupo que acreditava que a circuncidar-se, isto é, para se tornar um prosélito judeu completo, era necessário para se tornar um cristão.02:14 verdade do evangelho. Veja nota sobre v. 5. viver como um gentio. Antes da chegada do grupo \"circuncisão\" Pedro tivesse comido livremente com os gentios (v. 12 ). Agora, de forma inconsistente, ele estava agindo como se gentios deve tornar-se judeus para se tornarem membros de pleno direito do povo de Deus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1509,
+        "rotulo_impresso": "2:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 10:28",
+          "livro": "At",
+          "capitulo": 10,
+          "versiculo": 28
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0030",
+      "referencia": "2:15-2:16",
+      "capitulo": 2,
+      "versiculos": [
+        15,
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "2:15-2:16",
+      "pagina_original": 1509,
+      "remissoes": [],
+      "texto": "Estes versos são centrais em Gálatas. O ponto de Paulo é que todo mundo (circuncidados judeu, bem como incircunciso Gentile) é colocado em um relacionamento correto com Deus através da fé em Jesus Cristo. As palavras \"justiça\", \"justos\", \"justificar\" e \"justificação\" no Novo Testamento são todos da mesma raiz grega e relacionaram significados.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1509,
+        "rotulo_impresso": "2:15-2:16"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0031",
+      "referencia": "2:16",
+      "capitulo": 2,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "2:16",
+      "pagina_original": 1509,
+      "remissoes": [],
+      "texto": "Veja \"Fé e Obras\" em Tiago 2:24 . No Antigo Testamento, Deus governa e julga com justiça perfeita ( 1 Sam. 26:23 ), e pronuncia seu veredicto de inocência ou culpa. Para \"justificar\" é declarar ao reto ( Deut. 25:1 ). Mas se ninguém viva é justo diante de Deus ( Sl. 143:2 ), como pode haver esperança de que o veredicto ( Jó 09:02 )? Como Deus é o Juiz, cujo veredicto é final e só, por isso Ele é o Salvador que pode proporcionar a libertação do seu próprio julgamento ( Jon. 02:09 ). A justiça de Deus é revelada, não só como Sua exigência, mas como o seu dom ( Is 45:24. , 25 ; 54:14- 17 ). Esse dom vem finalmente através do Messias ( Is 53:8. ; 23:05 Jer. , 6 ; 33:1416 ). Paulo proclama o cumprimento da promessa do Antigo Testamento ( Rom. 3:2126 ). Fé recebe o dom da justiça de Cristo, assim como o perdão por meio de Sua expiação. obras da lei. Paul foi referindo-se às \"obras\" que distinguem os judeus de gentios (v. 15 ), como a circuncisão, restrições alimentares e observância do sábado. Sua frase, no entanto, inclui todos os esforços da humanidade caída para manter a lei de Deus, de modo a merecer Seu veredicto justificador. ninguém será justificado. Uma perto cotação de Salmos 143:2 . Ninguém pode manter a lei na íntegra, assim observâncias legais, como a circuncisão não é possível estabelecer um relacionamento correto com Deus. Algo que não seja a lei é necessária para isso, e Deus providenciou-lo no dom da justiça de Cristo eo sangue de Sua expiação. A fé não merecer a aceitação de Deus; ela aceita o mérito de Cristo diante de Deus ( Fp. 3:09 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1509,
+        "rotulo_impresso": "2:16"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Tiago 2:24",
+          "livro": "Tg",
+          "capitulo": 2,
+          "versiculo": 24
+        },
+        {
+          "texto": "Deut. 25:1",
+          "livro": "Dt",
+          "capitulo": 25,
+          "versiculo": 1
+        },
+        {
+          "texto": "Sl. 143:2",
+          "livro": "Sl",
+          "capitulo": 143,
+          "versiculo": 2
+        },
+        {
+          "texto": "Jó 09:02",
+          "livro": "Jó",
+          "capitulo": 9,
+          "versiculo": 2
+        },
+        {
+          "texto": "Is 45:24",
+          "livro": "Is",
+          "capitulo": 45,
+          "versiculo": 24
+        },
+        {
+          "texto": "Is 53:8",
+          "livro": "Is",
+          "capitulo": 53,
+          "versiculo": 8
+        },
+        {
+          "texto": "Fp. 3:09",
+          "livro": "Fp",
+          "capitulo": 3,
+          "versiculo": 9
+        },
+        {
+          "texto": "Salmos 143:2",
+          "livro": "Sl",
+          "capitulo": 143,
+          "versiculo": 2
+        }
+      ],
+      "texto_fonte_original": "Veja \"Fé e Obras\" em Tiago 2:24 . No Antigo Testamento, Deus governa e julga com justiça perfeita ( 1 Sam. 26:23 ), e pronuncia seu veredicto de inocência ou culpa. Para \"justificar\" é declarar ao reto ( Deut. 25:1 ). Mas se ninguém viva é justo diante de Deus ( Sl. 143:2 ), como pode haver esperança de que o veredicto ( Jó 09:02 )? Como Deus é o Juiz, cujo veredicto é final e só, por isso Ele é o Salvador que pode proporcionar a libertação do seu próprio julgamento ( Jon. 02:09 ). A justiça de Deus é revelada, não só como Sua exigência, mas como o seu dom ( Is 45:24. , 25 ; 54:14- 17 ). Esse dom vem finalmente através do Messias ( Is 53:8. ; 23:05 Jer. , 6 ; 33:1416 ). Paulo proclama o cumprimento da promessa do Antigo Testamento ( Rom. 3:2126 ). Fé recebe o dom da justiça de Cristo, assim como o perdão por meio de Sua expiação. obras da lei. Paul foi referindo-se às \"obras\" que distinguem os judeus de gentios (v. 15 ), como a circuncisão, restrições alimentares e observância do sábado. Sua frase, no entanto, inclui todos os esforços da humanidade caída para manter a lei de Deus, de modo a merecer Seu veredicto justificador. ninguém será justificado. Uma perto cotação de Ester. 143:2 . Ninguém pode manter a lei na íntegra, assim observâncias legais, como a circuncisão não é possível estabelecer um relacionamento correto com Deus. Algo que não seja a lei é necessária para isso, e Deus providenciou-lo no dom da justiça de Cristo eo sangue de Sua expiação. A fé não merecer a aceitação de Deus; ela aceita o mérito de Cristo diante de Deus ( Fp. 3:09 ).",
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "nome_livro_incompativel",
+            "original": "Ester. 143:2",
+            "corrigido": "Salmos 143:2",
+            "metodo": "Ester não possui este capítulo; o versículo foi encontrado em Salmos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gen-gl-0032",
+      "referencia": "2:17",
+      "capitulo": 2,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "2:17",
+      "pagina_original": 1509,
+      "remissoes": [],
+      "texto": "nós ... considerados pecadores. Os agitadores gálatas e os \"homens de Tiago ...\" (v. 12 ) consideraram Paulo um \"pecador\" (como os gentios de v 15 ) para quebrar as leis alimentares dietéticas judaicas. Eles provavelmente também acusou o evangelho de Paulo de promover o pecado ( Rom. 3:08 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1509,
+        "rotulo_impresso": "2:17"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 3:08",
+          "livro": "Rm",
+          "capitulo": 3,
+          "versiculo": 8
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0033",
+      "referencia": "2:18",
+      "capitulo": 2,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "2:18",
+      "pagina_original": 1510,
+      "remissoes": [],
+      "texto": "derrubou. A palavra grega traduzida como \"derrubou\" é usada no Novo Testamento para significar a demolição de um edifício ( Matt 24:2. ; Marcos 13:02 ; Lucas 21:06 ; . Rom 14:20 ). Paul pode estar pensando em tentativa equivocada de Pedro para reconstruir o muro entre judeus e gentios, que foi demolido pelo evangelho (v. 14 ; . Ef 2,14 ). Para reconstruir o muro da lei é trazer novamente a condenação da lei. O infrator não é o único que se transforma a partir da lei de Cristo para a justificação; é aquele que se volta novamente a partir de Cristo à lei.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1510,
+        "rotulo_impresso": "2:18"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt 24:2",
+          "livro": "Mt",
+          "capitulo": 24,
+          "versiculo": 2
+        },
+        {
+          "texto": "Marcos 13:02",
+          "livro": "Mc",
+          "capitulo": 13,
+          "versiculo": 2
+        },
+        {
+          "texto": "Lucas 21:06",
+          "livro": "Lc",
+          "capitulo": 21,
+          "versiculo": 6
+        },
+        {
+          "texto": "Rom 14:20",
+          "livro": "Rm",
+          "capitulo": 14,
+          "versiculo": 20
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0034",
+      "referencia": "2:19",
+      "capitulo": 2,
+      "versiculos": [
+        19
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 19
+        }
+      ],
+      "titulo": "2:19",
+      "pagina_original": 1510,
+      "remissoes": [],
+      "texto": "Paul morreu para a lei na morte de Cristo; ele foi crucificado com Cristo (v. 20 ), pois ele estava unido a Cristo que morreu em seu lugar ( 03:13 ; . Rom 4:25 ; 05:06 ). Assim também, ele foi criado com Cristo e viveu em relação a Deus ( Colossenses 2:12 ; 03:01 ). Morte a lei não viola a lei, pois Cristo se reuniu exigências da lei. É, portanto, \"através da lei\" que os crentes são libertados da escravidão e condenação da lei.Consulte \"as três finalidades da lei\" em Deut. 13:10 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1510,
+        "rotulo_impresso": "2:19"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom 4:25",
+          "livro": "Rm",
+          "capitulo": 4,
+          "versiculo": 25
+        },
+        {
+          "texto": "Colossenses 2:12",
+          "livro": "Cl",
+          "capitulo": 2,
+          "versiculo": 12
+        },
+        {
+          "texto": "Deut. 13:10",
+          "livro": "Dt",
+          "capitulo": 13,
+          "versiculo": 10
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0035",
+      "referencia": "2:20",
+      "capitulo": 2,
+      "versiculos": [
+        20
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 20
+        }
+      ],
+      "titulo": "2:20",
+      "pagina_original": 1510,
+      "remissoes": [],
+      "texto": "A união com Cristo significa que Ele nos representou na Sua morte e ressurreição. Mas significa muito mais, pois é uma união viva. Jesus está presente com o crente; pelo Espírito do Senhor vive em comunhão com o seu próprio interior. Paulo não quer dizer que a individualidade de uma pessoa é suprimida ou absorvido; ele vive \"na carne\", de \"fé\". A união é uma relação espiritual da maior intimidade.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1510,
+        "rotulo_impresso": "2:20"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0036",
+      "referencia": "3:1",
+      "capitulo": 3,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "3:1",
+      "pagina_original": 1510,
+      "remissoes": [],
+      "texto": "retratou publicamente. Talvez na pregação de Paulo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1510,
+        "rotulo_impresso": "3:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0037",
+      "referencia": "3:2",
+      "capitulo": 3,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "3:2",
+      "pagina_original": 1510,
+      "remissoes": [],
+      "texto": ". Espírito Paulo apela a própria experiência dos gálatas do Espírito Santo para provar que se tornar judeu não é necessário para se tornar um cristão ( Atos 10:47 ; 11:17 ; 15:08 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1510,
+        "rotulo_impresso": "3:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 10:47",
+          "livro": "At",
+          "capitulo": 10,
+          "versiculo": 47
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0038",
+      "referencia": "3:3",
+      "capitulo": 3,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "3:3",
+      "pagina_original": 1510,
+      "remissoes": [],
+      "texto": "pela carne. Talvez Paulo tenha em mente não apenas a tentativa de manter a lei sem o Espírito ( Rom. 7:07 - 8:17 ), mas também a tentar ganhar o favor de Deus, cortando a carne em circuncisão ( Fp . 03:02 , 3). Em qualquer caso, Paulo adverte seus leitores contra a tentativa de ganhar a salvação através da realização de algum trabalho. A salvação vem somente pela graça de Deus pela fé em Jesus Cristo ( 2:16 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1510,
+        "rotulo_impresso": "3:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 7:07",
+          "livro": "Rm",
+          "capitulo": 7,
+          "versiculo": 7
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0039",
+      "referencia": "3:6",
+      "capitulo": 3,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "3:6",
+      "pagina_original": 1510,
+      "remissoes": [],
+      "texto": "Abraão foi o pai dos judeus e da pessoa com quem Deus em primeiro lugar estabelecido a circuncisão como um sinal da aliança ( Gênesis 17:10 ). Mesmo este patriarca reverenciado foi colocado em um relacionamento correto com Deus pela fé ( Rom. 4:11 ). Paul inverte a acusação de que ele está subcotação aliança de Deus com Abraão. Os verdadeiros filhos de Abraão compartilhar sua fé, se eles estão fisicamente descendentes de ele ou não. A promessa feita a Abraão é também uma promessa de bênção para os gentios, uma bênção que deve ser recebida com fé como Abraão.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1510,
+        "rotulo_impresso": "3:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 17:10",
+          "livro": "Gn",
+          "capitulo": 17,
+          "versiculo": 10
+        },
+        {
+          "texto": "Rom. 4:11",
+          "livro": "Rm",
+          "capitulo": 4,
+          "versiculo": 11
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0040",
+      "referencia": "3:10",
+      "capitulo": 3,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "3:10",
+      "pagina_original": 1510,
+      "remissoes": [],
+      "texto": "O ponto de Paulo é que ninguém pode manter a lei em sua totalidade, e ele suporta o seu ponto citando Deut. 27:26 . Após a passagem de que Paulo cita, Deuteronômio lista as maldições que cairão sobre Israel por desobediência. A maioria dos judeus dos dias de Paulo percebeu que Israel havia quebrado a lei e tinha recebido as maldições que estavam previstos ( Deut. 28:15-30:20 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1510,
+        "rotulo_impresso": "3:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 27:26",
+          "livro": "Dt",
+          "capitulo": 27,
+          "versiculo": 26
+        },
+        {
+          "texto": "Deut. 28:15",
+          "livro": "Dt",
+          "capitulo": 28,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0041",
+      "referencia": "3:11",
+      "capitulo": 3,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "3:11",
+      "pagina_original": 1510,
+      "remissoes": [
+        "genebra-artigo-gl-001"
+      ],
+      "texto": "Veja nota teológica \"Justificação e Mérito\" na página anterior.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1510,
+        "rotulo_impresso": "3:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0042",
+      "referencia": "3:12",
+      "capitulo": 3,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "3:12",
+      "pagina_original": 1510,
+      "remissoes": [],
+      "texto": "a lei não é da fé. Aqui Paulo fala da lei como a exigência de Deus, além da promessa da aliança de Deus. Levítico ( 18:05 ) afirma a exigência e prediz a falha e maldição que se seguiu ( 26:14-38 ). A promessa também é repetido ( 26:40-45 ), pois não é anulada ( 3:15-22 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1510,
+        "rotulo_impresso": "3:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0043",
+      "referencia": "3:13",
+      "capitulo": 3,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "3:13",
+      "pagina_original": 1511,
+      "remissoes": [],
+      "texto": "maldição por nós. Desde que quebrou o pacto de Deus, violando a lei, que merecem receber a maldição da lei e da condenação de Deus. Mas Cristo suportou a maldição da lei em nosso lugar, dando-nos paz com Deus ( Rm 3:21-26. ; 4:25 ; 5:1-8 ; . 2 Cor 5:21 ; Colossenses 2:13-15 ; cf . Marcos 10:45 ; João 1:29 ; . 1 Pedro 2:24 ). Ver \"A Expiação\" em Rom. 03:25 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1511,
+        "rotulo_impresso": "3:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rm 3:21",
+          "livro": "Rm",
+          "capitulo": 3,
+          "versiculo": 21
+        },
+        {
+          "texto": "2 Cor 5:21",
+          "livro": "2Co",
+          "capitulo": 5,
+          "versiculo": 21
+        },
+        {
+          "texto": "Colossenses 2:13",
+          "livro": "Cl",
+          "capitulo": 2,
+          "versiculo": 13
+        },
+        {
+          "texto": "Marcos 10:45",
+          "livro": "Mc",
+          "capitulo": 10,
+          "versiculo": 45
+        },
+        {
+          "texto": "João 1:29",
+          "livro": "Jo",
+          "capitulo": 1,
+          "versiculo": 29
+        },
+        {
+          "texto": "1 Pedro 2:24",
+          "livro": "1Pe",
+          "capitulo": 2,
+          "versiculo": 24
+        },
+        {
+          "texto": "Rom. 03:25",
+          "livro": "Rm",
+          "capitulo": 3,
+          "versiculo": 25
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0044",
+      "referencia": "3:14",
+      "capitulo": 3,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "3:14",
+      "pagina_original": 1511,
+      "remissoes": [],
+      "texto": ". a bênção de Abraão Ver v 8 ; Gen 12:03 ; \"Cristo, o Mediador\" em 1 Tm. 02:05 . Crentes gentios, cujas vidas são marcadas pela habitação do Espírito, cumprir a promessa de que através de Abraão todas as nações serão abençoadas. O Espírito é a bênção prometida a Abraão.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1511,
+        "rotulo_impresso": "3:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gen 12:03",
+          "livro": "Gn",
+          "capitulo": 12,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0045",
+      "referencia": "3:15-3:18",
+      "capitulo": 3,
+      "versiculos": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "3:15-3:18",
+      "pagina_original": 1511,
+      "remissoes": [],
+      "texto": "Deus prometeu salvar bênção para as nações através de Abraão \"e sua descendência\"-Cristo, descendente de Abraão, em Sua natureza humana. Essa promessa aliança não foi cancelado pela doação depois da lei por meio de Moisés. A lei não se opõe as promessas (v. 21 ), mas assume-los. Seus requisitos mostram o desespero de ganhar a salvação e ponto o povo de Deus à fé em Cristo (v. 24 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1511,
+        "rotulo_impresso": "3:15-3:18"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0046",
+      "referencia": "3:16",
+      "capitulo": 3,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "3:16",
+      "pagina_original": 1511,
+      "remissoes": [],
+      "texto": ". prole Paulo está consciente de que o substantivo \"prole\", no singular, pode ser coletivo, bem como indivíduo (v. 29 ; . Rom 04:18 ). Ele está afirmando que Cristo é a Semente (descendente) a quem a promessa finalmente se refere. Consulte \"Pacto da Graça de Deus\" em Gênesis 12:01 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1511,
+        "rotulo_impresso": "3:16"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom 04:18",
+          "livro": "Rm",
+          "capitulo": 4,
+          "versiculo": 18
+        },
+        {
+          "texto": "Gênesis 12:01",
+          "livro": "Gn",
+          "capitulo": 12,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0047",
+      "referencia": "3:17",
+      "capitulo": 3,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "3:17",
+      "pagina_original": 1511,
+      "remissoes": [],
+      "texto": "430 anos. Em Ex. 12:40 esta figura é dado para o tempo de permanência de Israel no Egito. Na versão grega do Antigo Testamento (Septuaginta) do Êxodo, o tempo de permanência dos patriarcas em Canaã está incluído nos 430 anos. Mas Paulo não é necessariamente seguir a Septuaginta, em alusão à passagem. É o suficiente para o seu propósito de mostrar que séculos se passaram antes que a lei foi dada no Sinai (cf. Gênesis 15:13 ; Atos 7:06 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1511,
+        "rotulo_impresso": "3:17"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex. 12:40",
+          "livro": "Ex",
+          "capitulo": 12,
+          "versiculo": 40
+        },
+        {
+          "texto": "Gênesis 15:13",
+          "livro": "Gn",
+          "capitulo": 15,
+          "versiculo": 13
+        },
+        {
+          "texto": "Atos 7:06",
+          "livro": "At",
+          "capitulo": 7,
+          "versiculo": 6
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0048",
+      "referencia": "3:19",
+      "capitulo": 3,
+      "versiculos": [
+        19
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 19
+        }
+      ],
+      "titulo": "3:19",
+      "pagina_original": 1511,
+      "remissoes": [],
+      "texto": "por causa das transgressões. Provavelmente, a fim de definir o pecado especificamente como pecado contra Deus explicitamente vai, e de modo a tornar o pecado que muito pior ( Rom. 5:13 , 20 ). descendentes. No general 17:19 Deus promete a Abraão um filho, Isaac, e diz que Ele vai estabelecer uma aliança com Isaac e sua \"prole\". Paul considera este uso de um substantivo no singular como um ponteiro para Jesus que curou o pacto quebrado entre Deus e os Seus escolhidos pessoas. por meio de anjos. Veja Deut. 33:2 ; Atos 07:53 ; Heb. 02:02 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1511,
+        "rotulo_impresso": "3:19"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 5:13",
+          "livro": "Rm",
+          "capitulo": 5,
+          "versiculo": 13
+        },
+        {
+          "texto": "Deut. 33:2",
+          "livro": "Dt",
+          "capitulo": 33,
+          "versiculo": 2
+        },
+        {
+          "texto": "Atos 07:53",
+          "livro": "At",
+          "capitulo": 7,
+          "versiculo": 53
+        },
+        {
+          "texto": "Heb. 02:02",
+          "livro": "Hb",
+          "capitulo": 2,
+          "versiculo": 2
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0049",
+      "referencia": "3:20",
+      "capitulo": 3,
+      "versiculos": [
+        20
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 20
+        }
+      ],
+      "titulo": "3:20",
+      "pagina_original": 1511,
+      "remissoes": [],
+      "texto": "intermediário. Moisés mediada entre Deus e Israel, quando Deus fez sua aliança com Israel no Monte Sinai ( Ex. 19-34 ). A promessa feita a Abraão, no entanto, não necessitaram de mediador e, portanto, tem precedência sobre a aliança no Sinai. Deus é um. Veja Deut. 06:04 . A aliança de Deus com Abraão, porque não envolve um mediador, demonstrou a unidade ea soberania de Deus mais perfeitamente do que a aliança no Sinai. O cumprimento da aliança de Deus com Abraão pela inclusão dos gentios no povo de Deus também demonstra a unidade de Deus, mais claramente do que a aliança do Sinai, porque mostra sua soberania sobre toda a criação ( Rom. 3:29 , 30 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1511,
+        "rotulo_impresso": "3:20"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 06:04",
+          "livro": "Dt",
+          "capitulo": 6,
+          "versiculo": 4
+        },
+        {
+          "texto": "Rom. 3:29",
+          "livro": "Rm",
+          "capitulo": 3,
+          "versiculo": 29
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0050",
+      "referencia": "3:21",
+      "capitulo": 3,
+      "versiculos": [
+        21
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 21
+        }
+      ],
+      "titulo": "3:21",
+      "pagina_original": 1511,
+      "remissoes": [],
+      "texto": "incapacidade da humanidade para manter a lei, não a lei em si, é a fonte de relacionamento quebrado da humanidade com Deus. contrária às promessas de Deus. Paulo nega veementemente essa conclusão equivocada de seu argumento. A lei pode estar em competição com o evangelho só se pudesse conceder vida, entregando os pecadores de sua própria condenação. Embora a lei é boa e mostra o que é agradável a Deus ( Lev 18:05. ; . Rom 7:10 ), ele não foi capaz de dar vida a infratores ( 2 Coríntios 3:06. ). Os judeus, possuindo a lei, foram condenados por ele. Escritura tem plenamente em conta este, mostrando que todos são pecadores condenados e apontando para a necessidade de o Salvador prometido.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1511,
+        "rotulo_impresso": "3:21"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom 7:10",
+          "livro": "Rm",
+          "capitulo": 7,
+          "versiculo": 10
+        },
+        {
+          "texto": "2 Coríntios 3:06",
+          "livro": "2Co",
+          "capitulo": 3,
+          "versiculo": 6
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0051",
+      "referencia": "3:24",
+      "capitulo": 3,
+      "versiculos": [
+        24
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 24
+        }
+      ],
+      "titulo": "3:24",
+      "pagina_original": 1512,
+      "remissoes": [],
+      "texto": "guardião. Uma \"guardião\" era um escravo responsável pela formação de uma criança, especialmente por apontar e punir o mau comportamento. Como um guardião, a lei apontou o pecado e punidos ele. Outra função importante dos guardiões era separar e proteger a criança contra a influência de forasteiros. A lei funcionou de forma semelhante para separar Israel dos gentios. Essa função da lei cerimonial também foi encerrada.Consulte \"A Lei de Deus\" no Ex. 20:01 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1512,
+        "rotulo_impresso": "3:24"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex. 20:01",
+          "livro": "Ex",
+          "capitulo": 20,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0052",
+      "referencia": "3:26",
+      "capitulo": 3,
+      "versiculos": [
+        26
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 26
+        }
+      ],
+      "titulo": "3:26",
+      "pagina_original": 1512,
+      "remissoes": [],
+      "texto": "todos vós sois filhos de Deus. Somos adotados \"filhos\" porque estamos unidos para o verdadeiro Filho, Jesus Cristo. Batismo sela a união com Cristo. É uma união vital; Cristo vive em nós ( 2:20 ). É também uma união representativa; Cristo morreu e vive por nós ( Rom. 6:5-11 ). Para ser revestidos com Cristo implica ambos, em que Sua justiça é a nossa cobertura, e nós somos uma nova criação em Cristo ( Rm 13:14. ; . Ef 4:24 ; Colossenses 3:10 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1512,
+        "rotulo_impresso": "3:26"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 6:5",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 5
+        },
+        {
+          "texto": "Rm 13:14",
+          "livro": "Rm",
+          "capitulo": 13,
+          "versiculo": 14
+        },
+        {
+          "texto": "Ef 4:24",
+          "livro": "Ef",
+          "capitulo": 4,
+          "versiculo": 24
+        },
+        {
+          "texto": "Colossenses 3:10",
+          "livro": "Cl",
+          "capitulo": 3,
+          "versiculo": 10
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0053",
+      "referencia": "3:28",
+      "capitulo": 3,
+      "versiculos": [
+        28
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 28
+        }
+      ],
+      "titulo": "3:28",
+      "pagina_original": 1512,
+      "remissoes": [],
+      "texto": "todos vós sois um em Cristo Jesus. o muro de separação entre judeus e gentios é removido para aqueles unidos a Cristo: tudo em Cristo são a semente de Abraão ( Ef 2:1416. ; Cl 3.11 ). De fato, há distinções humanas como aproveitar as vantagens em matéria de salvação. Paulo não destruir essas distinções, tais como aqueles entre os sexos, mas indica que eles não dão estatuto preferencial em termos de nossa união com Cristo. Até a volta de Cristo, a ordem criada permanece e ordem na igreja toma conta dele ( 1 Co 11:03. ; 14:34 ; . 1 Tim 2:11-14 ). Ver \"A Igreja\" em Ef. 02:19 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1512,
+        "rotulo_impresso": "3:28"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Cl 3.11",
+          "livro": "Cl",
+          "capitulo": 3,
+          "versiculo": 11
+        },
+        {
+          "texto": "1 Tim 2:11",
+          "livro": "1Tm",
+          "capitulo": 2,
+          "versiculo": 11
+        },
+        {
+          "texto": "Ef. 02:19",
+          "livro": "Ef",
+          "capitulo": 2,
+          "versiculo": 19
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0054",
+      "referencia": "4:1-4:7",
+      "capitulo": 4,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "4:1-4:7",
+      "pagina_original": 1513,
+      "remissoes": [],
+      "texto": "Paulo comparou a lei a um carcereiro ( 03:23 ) e um tutor (03:24 nota). Agora, ele compara seu papel preparatório ao de tutores ou curadores de um menor. O pleno direito reservado para aquele que tem crescido é a adoção de um filho e receber a herança.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1513,
+        "rotulo_impresso": "4:1-4:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0055",
+      "referencia": "4:3",
+      "capitulo": 4,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "4:3",
+      "pagina_original": 1513,
+      "remissoes": [],
+      "texto": "escravizados aos princípios elementares. A frase grega refere-se aos elementos básicos que compõem o mundo; no pensamento antigo, eram terra, vento, água e fogo. Às vezes, esses elementos eram reverenciados como divindades que governam o universo. Aqui, Paulo pode estar pensando especialmente do calendário sagrado da lei, suas estações determinadas pelos corpos celestes (cf. Col. 2:08 , 20-22 ). Legalism submetido vida para o controlo das estruturas do mundo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1513,
+        "rotulo_impresso": "4:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Col. 2:08",
+          "livro": "Cl",
+          "capitulo": 2,
+          "versiculo": 8
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0056",
+      "referencia": "4:4",
+      "capitulo": 4,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "4:4",
+      "pagina_original": 1513,
+      "remissoes": [],
+      "texto": "a plenitude dos tempos. período de tempo fixado pelo Pai (v. 2 ), \"a consumação dos séculos\" ( 1 Coríntios. 10:11 ), quando as promessas de Deus são realizados. Deus enviou seu Filho. Seu Filho eterno, enviado para ser nascido de mulher. sob a lei. Embora Cristo era sem pecado ( 2 Coríntios. 05:21 ), Ele nasceu sob a lei, não apenas como um obrigado a cumpri-la, mas também como um identificado com os pecadores que estão sob a maldição da lei. Sua morte nos libertou dessa maldição ( 3:1014 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1513,
+        "rotulo_impresso": "4:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Coríntios. 10:11",
+          "livro": "1Co",
+          "capitulo": 10,
+          "versiculo": 11
+        },
+        {
+          "texto": "2 Coríntios. 05:21",
+          "livro": "2Co",
+          "capitulo": 5,
+          "versiculo": 21
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0057",
+      "referencia": "4:5",
+      "capitulo": 4,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "4:5",
+      "pagina_original": 1514,
+      "remissoes": [],
+      "texto": "redimir. O conceito de redenção vem da instituição da escravidão. Em ambos os mundos judaicos e greco-romano, um escravo poderia comprar sua liberdade (ou outra pessoa pode comprá-lo por ele), pagando um preço de resgate para seus proprietários. O preço da nossa redenção foi pago pelo Pai no sangue de Seu Filho ( 1 Ped. 1:17 , 18 ), e pelo Filho para dar a sua vida em resgate por muitos ( Matt. 20:28 ). aqueles ... sob a lei. Não só judeus, circuncidados sob a lei de Moisés, mas também os gentios, para ambos estão debaixo da maldição da lei ( 3:13 , 14 ). . adoção de filhos, Paul tem falado do povo de Deus sob a lei como as crianças ( Ex 04:23. ; . Is 01:02 ). Ele agora descreve a única maneira em que as crianças tornam-se membros de pleno direito da família, não mais menores. Deus sela a nossa adoção, dandonos o Espírito de Seu Filho ( Rom. 8:9-17 ). Veja nota teológica \"Adoção\".",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1514,
+        "rotulo_impresso": "4:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Ped. 1:17",
+          "livro": "1Pe",
+          "capitulo": 1,
+          "versiculo": 17
+        },
+        {
+          "texto": "Matt. 20:28",
+          "livro": "Mt",
+          "capitulo": 20,
+          "versiculo": 28
+        },
+        {
+          "texto": "Ex 04:23",
+          "livro": "Ex",
+          "capitulo": 4,
+          "versiculo": 23
+        },
+        {
+          "texto": "Is 01:02",
+          "livro": "Is",
+          "capitulo": 1,
+          "versiculo": 2
+        },
+        {
+          "texto": "Rom. 8:9",
+          "livro": "Rm",
+          "capitulo": 8,
+          "versiculo": 9
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0058",
+      "referencia": "4:6",
+      "capitulo": 4,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "4:6",
+      "pagina_original": 1514,
+      "remissoes": [],
+      "texto": "Abba. A palavra aramaica para \"Pai\", usada por Jesus ( Marcos 14:36 ). Era natural que Jesus, o Filho de Deus num sentido único, para usar este termo. Ora, o Espírito coloca a mesma palavra nos lábios de homens e mulheres que são adotados em Cristo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1514,
+        "rotulo_impresso": "4:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Marcos 14:36",
+          "livro": "Mc",
+          "capitulo": 14,
+          "versiculo": 36
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0059",
+      "referencia": "4:9",
+      "capitulo": 4,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "4:9",
+      "pagina_original": 1514,
+      "remissoes": [],
+      "texto": "conhecido por Deus. Seu conhecimento de Deus não foi o resultado de sua própria investigação, mas a obra soberana de quem abriu o seu entendimento. Consulte \"verdadeiro conhecimento de Deus\" em Jer.09:24 . voltar novamente. Surpreendentemente, Paulo compara a escravidão do legalismo cerimonial à escravidão da superstição pagã. Para aceitar a circuncisão como necessária para a salvação é para voltar a partir da liberdade de graça para a escravidão do mundo, com seus tempos e estações (v. 10 ; Cl 2.8 , 20-22 ), se estes tempos ser judeu ou gentio . . fracos ... princípios Antes de sua conversão, os Gálatas estavam sujeitas aos \"princípios\" de um mundo pagão: os seus falsos deuses, a astrologia, os seus rituais sazonais (v. 3 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1514,
+        "rotulo_impresso": "4:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Cl 2.8",
+          "livro": "Cl",
+          "capitulo": 2,
+          "versiculo": 8
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0060",
+      "referencia": "4:10",
+      "capitulo": 4,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "4:10",
+      "pagina_original": 1514,
+      "remissoes": [],
+      "texto": "Paul pode estar se referindo à observância de festas judaicas. Os agitadores judeus entre os Gálatas, provavelmente, necessária não só a circuncisão para a salvação, mas também a adopção de toda a lei, inclusive as leis alimentares e festas religiosas.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1514,
+        "rotulo_impresso": "4:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0061",
+      "referencia": "4:12",
+      "capitulo": 4,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "4:12",
+      "pagina_original": 1514,
+      "remissoes": [],
+      "texto": "torneis como eu, porque também eu me tornei como vós. Com o objetivo de levar o evangelho aos gentios Gálatas, Paulo teve de deixar para trás as restrições legais da lei cerimonial mosaica que proibia interação judaica com os gentios ( 1 Cor . 9:1923 ). Paul tornou-se como os gálatas em liberdade da lei, e agora ele incentiva-los a ser como ele em liberdade da escravidão legalista. Você me fez nada de errado. caracterização de Paulo positiva de seu relacionamento anterior com os cristãos da Galácia (mais desenvolvido em vv. 13-16 ) contém um apelo implícito para boas relações para continuar.Profundidade de Paulo de preocupação para os gálatas é evidente em toda esta seção.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1514,
+        "rotulo_impresso": "4:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0062",
+      "referencia": "4:13",
+      "capitulo": 4,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "4:13",
+      "pagina_original": 1514,
+      "remissoes": [],
+      "texto": "por causa de uma doença física. Não se sabe o que Paulo sofria. Dificuldades oculares (v. 15 ; 06:11 ), bem como a malária e epilepsia, têm sido sugeridos. Pode ou não pode haver uma conexão com Paul \"espinho na carne ...\" ( 2 Coríntios. 12:07 ). Doença de Paulo aparentemente o fez ficar mais tempo na Galácia, onde havia oportunidades para continuar ministro.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1514,
+        "rotulo_impresso": "4:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Coríntios. 12:07",
+          "livro": "2Co",
+          "capitulo": 12,
+          "versiculo": 7
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0063",
+      "referencia": "4:17",
+      "capitulo": 4,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "4:17",
+      "pagina_original": 1515,
+      "remissoes": [],
+      "texto": "fazer muito de vocês. Ver 06:12 . A fonte de seu zelo pode ter sido um desejo de evitar a perseguição, talvez por nacionalistas judeus que não eram cristãos e que viu a inclusão do movimento cristão como uma ameaça à sua causa.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1515,
+        "rotulo_impresso": "4:17"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0064",
+      "referencia": "4:19-4:20",
+      "capitulo": 4,
+      "versiculos": [
+        19,
+        20
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 19
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 20
+        }
+      ],
+      "titulo": "4:19-4:20",
+      "pagina_original": 1515,
+      "remissoes": [],
+      "texto": "A testemunha tocar para a profundidade do sentimento de Paulo por aqueles que ele trouxe para a fé em Cristo. Raiva de Paulo nesta epístola ( 1:06 , 9 ; 03:01 ; 05:12 ) reflete não só a seriedade com que ele encara a tarefa de preservar a verdade do evangelho, mas também o amor que ele tinha por seus \"filhos \"em Cristo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1515,
+        "rotulo_impresso": "4:19-4:20"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0065",
+      "referencia": "4:22",
+      "capitulo": 4,
+      "versiculos": [
+        22
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 22
+        }
+      ],
+      "titulo": "4:22",
+      "pagina_original": 1515,
+      "remissoes": [],
+      "texto": ". dois filhos O filho mais velho Ismael nasceu de Hagar ( Gn 16 ); o mais jovem filho Isaac para Sarah ( Gênesis 21:1-6 ). Hagar era escrava de Sarah.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1515,
+        "rotulo_impresso": "4:22"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 21:1",
+          "livro": "Gn",
+          "capitulo": 21,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0066",
+      "referencia": "4:23",
+      "capitulo": 4,
+      "versiculos": [
+        23
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 23
+        }
+      ],
+      "titulo": "4:23",
+      "pagina_original": 1515,
+      "remissoes": [],
+      "texto": "Ismael, filho de Abraão e Agar, nasceu depois de Abraão e Sara se desesperou de ter o filho que Deus havia prometido. Isaac nasceu de Sarah por um milagre muito depois de seus anos férteis tinha terminado.Deus mostrou que nenhuma das Suas promessas são vazias ( Gênesis 18:14 ; Lucas 1:37 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1515,
+        "rotulo_impresso": "4:23"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 18:14",
+          "livro": "Gn",
+          "capitulo": 18,
+          "versiculo": 14
+        },
+        {
+          "texto": "Lucas 1:37",
+          "livro": "Lc",
+          "capitulo": 1,
+          "versiculo": 37
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0067",
+      "referencia": "4:24",
+      "capitulo": 4,
+      "versiculos": [
+        24
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 24
+        }
+      ],
+      "titulo": "4:24",
+      "pagina_original": 1515,
+      "remissoes": [],
+      "texto": "alegoricamente. Sua ocorrência histórica tem um significado mais profundo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1515,
+        "rotulo_impresso": "4:24"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0068",
+      "referencia": "4:25",
+      "capitulo": 4,
+      "versiculos": [
+        25
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 25
+        }
+      ],
+      "titulo": "4:25",
+      "pagina_original": 1515,
+      "remissoes": [],
+      "texto": "Monte Sinai. O lugar onde Deus estabeleceu a Sua aliança com Israel ( Ex. 19- 34 ). corresponde à Jerusalém atual. Nos dois dias de Paulo e nossa, a maioria dos judeus permanecem, como todos os incrédulos, em escravidão ao pecado e sob a maldição que a aliança do Sinai pronuncia sobre todos os que desobedecem as suas condições.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1515,
+        "rotulo_impresso": "4:25"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0069",
+      "referencia": "4:26",
+      "capitulo": 4,
+      "versiculos": [
+        26
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 26
+        }
+      ],
+      "titulo": "4:26",
+      "pagina_original": 1515,
+      "remissoes": [],
+      "texto": "Jerusalém acima. Jerusalém era a cidade onde Deus tinha preparado o seu nome, o lugar de sua morada no meio de Seu povo ( Sl. 78:68 , 69 ). A realidade da habitação de Deus conosco foi realizado em Cristo, o verdadeiro templo ( João 2:19 ). A verdadeira Jerusalém está no céu onde Ele está ( Hb 12:22. ; Ap. 21:02 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1515,
+        "rotulo_impresso": "4:26"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Sl. 78:68",
+          "livro": "Sl",
+          "capitulo": 78,
+          "versiculo": 68
+        },
+        {
+          "texto": "João 2:19",
+          "livro": "Jo",
+          "capitulo": 2,
+          "versiculo": 19
+        },
+        {
+          "texto": "Hb 12:22",
+          "livro": "Hb",
+          "capitulo": 12,
+          "versiculo": 22
+        },
+        {
+          "texto": "Ap. 21:02",
+          "livro": "Ap",
+          "capitulo": 21,
+          "versiculo": 2
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0070",
+      "referencia": "4:30",
+      "capitulo": 4,
+      "versiculos": [
+        30
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 30
+        }
+      ],
+      "titulo": "4:30",
+      "pagina_original": 1515,
+      "remissoes": [],
+      "texto": "a mulher livre. Nós não somos escravos do pecado ou sob a maldição da lei ( Rom. 6:01-7:06 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1515,
+        "rotulo_impresso": "4:30"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 6:01",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0071",
+      "referencia": "5:1",
+      "capitulo": 5,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "5:1",
+      "pagina_original": 1516,
+      "remissoes": [
+        "genebra-artigo-gl-003"
+      ],
+      "texto": "jugo. literatura judaica da época compara a lei a um jugo a que os obedientes enviar. Paulo não quer que seus leitores gentios para deixar a lei tomar o lugar de Cristo em suas vidas ( Matt 11:29. ; Atos 15:10 ).Veja a nota teológica \"liberdade cristã\".",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1516,
+        "rotulo_impresso": "5:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt 11:29",
+          "livro": "Mt",
+          "capitulo": 11,
+          "versiculo": 29
+        },
+        {
+          "texto": "Atos 15:10",
+          "livro": "At",
+          "capitulo": 15,
+          "versiculo": 10
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0072",
+      "referencia": "5:2",
+      "capitulo": 5,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "5:2",
+      "pagina_original": 1516,
+      "remissoes": [],
+      "texto": "Em relação a Cristo e circuncisão como necessária para a salvação é o mesmo que negar a suficiência da morte de Cristo para a salvação. Para aqueles libertados em Cristo, para ser circuncidado para a salvação consiste em proceder para fazer o que nunca pode fazer ( 2:21 ), e rejeitar o que Cristo fez por eles. É para voltar novamente para o domínio do pecado e da maldição da lei.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1516,
+        "rotulo_impresso": "5:2"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0073",
+      "referencia": "5:4",
+      "capitulo": 5,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "5:4",
+      "pagina_original": 1516,
+      "remissoes": [],
+      "texto": "caído em desgraça. Ou seja, eles estariam renunciando a graça de Deus por não confiar nele. Aqueles que são escolhidos em Cristo serão mantidos a partir de uma tal renúncia do evangelho, e Paulo continua a ter a confiança de que o seu aviso será atendido (v. 10 ). Pode haver aqueles, porém, que nos parecem ser verdadeiros membros de Cristo, que vai abandonar o evangelho ( Rom 11:22. ; 1 João 2:19 ). A Escritura nos adverte, por isso, de ser \"diligente para fazer a sua vocação e eleição\" ( 2 Pedro 1:10. ), vivendo de uma forma que demonstra a realidade da presença do Espírito em nós ( 05:16 - 06:10 ; Hb 10:26. , 27 ; 2 Pedro 1:5-11. ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1516,
+        "rotulo_impresso": "5:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom 11:22",
+          "livro": "Rm",
+          "capitulo": 11,
+          "versiculo": 22
+        },
+        {
+          "texto": "1 João 2:19",
+          "livro": "1Jo",
+          "capitulo": 2,
+          "versiculo": 19
+        },
+        {
+          "texto": "2 Pedro 1:10",
+          "livro": "2Pe",
+          "capitulo": 1,
+          "versiculo": 10
+        },
+        {
+          "texto": "Hb 10:26",
+          "livro": "Hb",
+          "capitulo": 10,
+          "versiculo": 26
+        },
+        {
+          "texto": "2 Pedro 1:5",
+          "livro": "2Pe",
+          "capitulo": 1,
+          "versiculo": 5
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0074",
+      "referencia": "5:5",
+      "capitulo": 5,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "5:5",
+      "pagina_original": 1516,
+      "remissoes": [],
+      "texto": "pela fé ... a esperança da justiça. The segura esperança da justificação pela fé está em contraste com a vã esperança de justiça pelas obras jurídicas. O Espírito Santo dá antecipação da justificação no último dia, porque já fomos justificados em Cristo ( Rom. 5:1-5 , 9 , 10 ). O mesmo Espírito, dando-nos os benefícios de economia de nosso Salvador ressuscitado, é a nossa antecipação da herança cumprida em glória ( 2 Coríntios 5:05. ; . Ef 1:13 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1516,
+        "rotulo_impresso": "5:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 5:1",
+          "livro": "Rm",
+          "capitulo": 5,
+          "versiculo": 1
+        },
+        {
+          "texto": "2 Coríntios 5:05",
+          "livro": "2Co",
+          "capitulo": 5,
+          "versiculo": 5
+        },
+        {
+          "texto": "Ef 1:13",
+          "livro": "Ef",
+          "capitulo": 1,
+          "versiculo": 13
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0075",
+      "referencia": "5:6",
+      "capitulo": 5,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "5:6",
+      "pagina_original": 1516,
+      "remissoes": [],
+      "texto": "Paulo não está argumentando contra a própria circuncisão ( 6:15 ; 1Co 07:19. ;. cf At 16:03 ), mas contra a tentativa de fazer o rito um requisito para a salvação. Aquele que crê em Jesus Cristo, e demonstra a realidade de sua fé através de uma vida santificada, é salvo. Consulte \"Fé e Obras\" em Tiago 2:24 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1516,
+        "rotulo_impresso": "5:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1Co 07:19",
+          "livro": "1Co",
+          "capitulo": 7,
+          "versiculo": 19
+        },
+        {
+          "texto": "At 16:03",
+          "livro": "At",
+          "capitulo": 16,
+          "versiculo": 3
+        },
+        {
+          "texto": "Tiago 2:24",
+          "livro": "Tg",
+          "capitulo": 2,
+          "versiculo": 24
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0076",
+      "referencia": "5:11",
+      "capitulo": 5,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "5:11",
+      "pagina_original": 1516,
+      "remissoes": [],
+      "texto": "ainda prego a circuncisão. Paulo pode estar se referindo a sua vida antes de sua conversão, ou ele pode estar refutando a falsa acusação de seus adversários que ele prega a necessidade da circuncisão para a salvação, quando os apóstolos de Jerusalém estão presentes, mas deixa de fora essa exigência quando na companhia dos gentios ( 01:10 ).escândalo da cruz. Veja 1 Coríntios. 1:18-2:05 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1516,
+        "rotulo_impresso": "5:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Coríntios. 1:18",
+          "livro": "1Co",
+          "capitulo": 1,
+          "versiculo": 18
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0077",
+      "referencia": "5:12",
+      "capitulo": 5,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "5:12",
+      "pagina_original": 1516,
+      "remissoes": [],
+      "texto": "castrassem. raiva de Paulo é resultado de ver jovens crentes desviados. Jesus tinha algumas palavras igualmente fortes de advertência para aqueles que se atreveu a levar outros ao erro ( Lucas 17:01 , 2 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1516,
+        "rotulo_impresso": "5:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Lucas 17:01",
+          "livro": "Lc",
+          "capitulo": 17,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0078",
+      "referencia": "5:13",
+      "capitulo": 5,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "5:13",
+      "pagina_original": 1516,
+      "remissoes": [],
+      "texto": "liberdade. liberdade cristã é a liberdade do pecado, não liberdade para pecar ( Rom. 06:01 - 07:06 ). Consulte \"A Escravidão da Vontade Liberdade e\" em Jer. 17:09 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1516,
+        "rotulo_impresso": "5:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 06:01",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 1
+        },
+        {
+          "texto": "Jer. 17:09",
+          "livro": "Jr",
+          "capitulo": 17,
+          "versiculo": 9
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0079",
+      "referencia": "5:14",
+      "capitulo": 5,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "5:14",
+      "pagina_original": 1517,
+      "remissoes": [],
+      "texto": "toda a lei. carta de Paulo aos Gálatas não anula a lei. Cristo cumpriu a lei; Ele não aboli-la ( Matt. 05:17 ). Certas disposições da lei, tais como as suas necessidades dietéticas não são mais aplicáveis na nova aliança, mas os mandamentos éticos da lei permanecer como declarações de vontade de Deus para o comportamento cristão ( Rm 8:2-8. ; 13:8-10 ) . amor. Veja Rom. 13:10 ; 1 Coríntios. 13 ; cf. Matt. 19:19 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1517,
+        "rotulo_impresso": "5:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt. 05:17",
+          "livro": "Mt",
+          "capitulo": 5,
+          "versiculo": 17
+        },
+        {
+          "texto": "Rm 8:2",
+          "livro": "Rm",
+          "capitulo": 8,
+          "versiculo": 2
+        },
+        {
+          "texto": "Rom. 13:10",
+          "livro": "Rm",
+          "capitulo": 13,
+          "versiculo": 10
+        },
+        {
+          "texto": "Matt. 19:19",
+          "livro": "Mt",
+          "capitulo": 19,
+          "versiculo": 19
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0080",
+      "referencia": "5:16",
+      "capitulo": 5,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "5:16",
+      "pagina_original": 1517,
+      "remissoes": [],
+      "texto": ". caminhada pelo Espírito habitação do Espírito Santo dentro do crente é um sinal de que o crente faz parte do povo de Deus e um herdeiro das promessas da aliança dadas a Abraão ( 03:14 ; 04:06 ; 05:05 ). A presença do Espírito é também um sinal de que no último dia Deus irá declarar o crente justo ( 5:05 ; 2 Coríntios 1:22. ; 05:05 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1517,
+        "rotulo_impresso": "5:16"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Coríntios 1:22",
+          "livro": "2Co",
+          "capitulo": 1,
+          "versiculo": 22
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0081",
+      "referencia": "5:17",
+      "capitulo": 5,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "5:17",
+      "pagina_original": 1517,
+      "remissoes": [],
+      "texto": ". carneConsulte \"Santificação: O Espírito ea carne\" em 1 Coríntios. 06:11 . Paulo diz em 6:13 que os agitadores da Galácia quer circuncidar os gálatas, a fim de glória em sua \"carne\". A palavra \"carne\" é usado pelo menos três maneiras de Paul. O uso mais amplo, é uma simples referência a humanidade. Outro uso é para o corpo físico. O uso mais restrito, especialmente quando colocados em contraste com o \"espírito\", é para se referir à natureza humana pecaminosa, que inclui a mente e alma. Se os gálatas abandonar Cristo e coloque a sua confiança na lei, eles serão voltando-se para a confiança na carne, e, portanto, a existência sob a maldição da lei. Há esperança, bem como advertência nas palavras de Paulo. Embora os desejos da carne se opõem ao Espírito, os desejos dadas pelo Espírito Santo para nos livrar da carne e da lei.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1517,
+        "rotulo_impresso": "5:17"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Coríntios. 06:11",
+          "livro": "1Co",
+          "capitulo": 6,
+          "versiculo": 11
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0082",
+      "referencia": "5:20",
+      "capitulo": 5,
+      "versiculos": [
+        20
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 20
+        }
+      ],
+      "titulo": "5:20",
+      "pagina_original": 1517,
+      "remissoes": [],
+      "texto": "idolatria ... divisões. Paulo lista pecados graves que os legalistas se condenam, mas segue-os com os próprios pecados que eles eram culpados de (v. 15 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1517,
+        "rotulo_impresso": "5:20"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0083",
+      "referencia": "5:21",
+      "capitulo": 5,
+      "versiculos": [
+        21
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 21
+        }
+      ],
+      "titulo": "5:21",
+      "pagina_original": 1517,
+      "remissoes": [],
+      "texto": "não herdarão o reino de Deus. Uma das quatro ocorrências desta frase nas cartas paulinas ( 1 Co 6:09. , 10 ; 15:50 ;. cf . Ef 5:05 ). O ponto de Paulo é que aqueles que não apresentam as graças do Espírito (v.22 ) em suas vidas não vão participar reino eterno de Deus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1517,
+        "rotulo_impresso": "5:21"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef 5:05",
+          "livro": "Ef",
+          "capitulo": 5,
+          "versiculo": 5
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0084",
+      "referencia": "5:22",
+      "capitulo": 5,
+      "versiculos": [
+        22
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 22
+        }
+      ],
+      "titulo": "5:22",
+      "pagina_original": 1517,
+      "remissoes": [],
+      "texto": "fruto do Espírito. Paulo usa a metáfora de frutas para descrever a conduta do crente em Rom. 06:22 ; Ef. 05:09 ; e Fp. 01:11 . João Batista também afirmou que o verdadeiro arrependimento iria produzir o \"fruto\" do comportamento ético concreto ( Matt 03:08. ; Lucas 03:08 ). O amor produzido pelo Espírito é como o amor de Cristo. Ele vai muito além do desempenho de justiça própria legalista ( Lucas 10:25-37 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1517,
+        "rotulo_impresso": "5:22"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 06:22",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 22
+        },
+        {
+          "texto": "Ef. 05:09",
+          "livro": "Ef",
+          "capitulo": 5,
+          "versiculo": 9
+        },
+        {
+          "texto": "Fp. 01:11",
+          "livro": "Fp",
+          "capitulo": 1,
+          "versiculo": 11
+        },
+        {
+          "texto": "Matt 03:08",
+          "livro": "Mt",
+          "capitulo": 3,
+          "versiculo": 8
+        },
+        {
+          "texto": "Lucas 03:08",
+          "livro": "Lc",
+          "capitulo": 3,
+          "versiculo": 8
+        },
+        {
+          "texto": "Lucas 10:25",
+          "livro": "Lc",
+          "capitulo": 10,
+          "versiculo": 25
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0085",
+      "referencia": "5:24",
+      "capitulo": 5,
+      "versiculos": [
+        24
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 24
+        }
+      ],
+      "titulo": "5:24",
+      "pagina_original": 1517,
+      "remissoes": [],
+      "texto": "Jesus crucificaram a carne. Veja 02:20 ; 06:14 ; Rom. 06:06 . Para o povo de Cristo, a Cruz quebrou o punho da lei ( 02:19 ) e também a aderência da carne. Pela fé, eles reconhecem a realidade de sua união com Cristo na Sua morte. Assim, também, eles têm sido levantadas para uma nova vida no Espírito de Cristo e, portanto, andar no Espírito ( Colossenses 3:01 , 3 , 5 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1517,
+        "rotulo_impresso": "5:24"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 06:06",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 6
+        },
+        {
+          "texto": "Colossenses 3:01",
+          "livro": "Cl",
+          "capitulo": 3,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0086",
+      "referencia": "6:1",
+      "capitulo": 6,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "6:1",
+      "pagina_original": 1518,
+      "remissoes": [],
+      "texto": "você ... espiritual. Aqueles que estão em sintonia com o Espírito ( 5:25 ) deve chegar ao crente que o pecado tem enlaçado, mas deve ter cuidado para que o pecado também enredar-los no processo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1518,
+        "rotulo_impresso": "6:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0087",
+      "referencia": "6:2",
+      "capitulo": 6,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "6:2",
+      "pagina_original": 1518,
+      "remissoes": [],
+      "texto": ". a lei de Cristo Isto inclui amoroso, não apenas com o próximo ( 05:14 ; . Matt 22:39 ), mas o inimigo, bem como ( Matt 05:43. ), com o amor de Deus como modelo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1518,
+        "rotulo_impresso": "6:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt 22:39",
+          "livro": "Mt",
+          "capitulo": 22,
+          "versiculo": 39
+        },
+        {
+          "texto": "Matt 05:43",
+          "livro": "Mt",
+          "capitulo": 5,
+          "versiculo": 43
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0088",
+      "referencia": "6:4",
+      "capitulo": 6,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "6:4",
+      "pagina_original": 1518,
+      "remissoes": [],
+      "texto": "teste de seu próprio trabalho. Paulo exorta os cristãos da Galácia para examinar a si mesmos como indivíduos diante de Deus, ao invés de desenho falsa confiança de comparações relativas com os outros (cf. 2 Cor. 13:05 , 6 ). razão para se vangloriar será em si mesmo. Lit. \"Tem razões para se orgulhar de si mesmo.\" Como Paulo, posteriormente, deixa claro, a razão para \"ostentando\" não é para ser encontrado em sua obediência à lei.Enquanto os judaizantes \"gabava\" de seu sucesso no incentivo legalismo (v. 13 ), Paul \"ostenta\" na cruz de Cristo (v. 14 ;. cf . 2 Coríntios 11:16-0:10 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1518,
+        "rotulo_impresso": "6:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Cor. 13:05",
+          "livro": "2Co",
+          "capitulo": 13,
+          "versiculo": 5
+        },
+        {
+          "texto": "2 Coríntios 11:16",
+          "livro": "2Co",
+          "capitulo": 11,
+          "versiculo": 16
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0089",
+      "referencia": "6:5",
+      "capitulo": 6,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "6:5",
+      "pagina_original": 1519,
+      "remissoes": [],
+      "texto": "de carga. Esta é uma palavra grega diferente do \"fardo\" de v 2 , sinalizando uma mudança na metáfora. Paulo encorajou os cristãos a ajudar os outros com o \"fardo\" de vencer a tentação (v. 2 ). Aqui Paulo quer dizer que não devemos ter orgulho em quanto melhor estamos do que outros, pois só Deus é o nosso Juiz.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1519,
+        "rotulo_impresso": "6:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0090",
+      "referencia": "6:10",
+      "capitulo": 6,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "6:10",
+      "pagina_original": 1519,
+      "remissoes": [],
+      "texto": "A igreja tem a responsabilidade de ajudar a aliviar o sofrimento das pessoas fora da sua comunhão, mas tem uma responsabilidade especial para ajudar os irmãos e irmãs em Cristo que estão em necessidade ( 1 Ts. 3:12 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1519,
+        "rotulo_impresso": "6:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-gl-0091",
+      "referencia": "6:11",
+      "capitulo": 6,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "6:11",
+      "pagina_original": 1519,
+      "remissoes": [],
+      "texto": "Paul, por vezes ditada suas cartas a um secretário ( Rm 16:22. ), mas habitualmente escreveu o próprio conclusão ( 1 Co 16:21. ; coronel 04:18 ; . 2 Tessalonicenses 3:17). Suas \"letras grandes\" pode significar que sua visão era pobre (cf. 04:15 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1519,
+        "rotulo_impresso": "6:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rm 16:22",
+          "livro": "Rm",
+          "capitulo": 16,
+          "versiculo": 22
+        },
+        {
+          "texto": "2 Tessalonicenses 3:17",
+          "livro": "2Ts",
+          "capitulo": 3,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0092",
+      "referencia": "6:12",
+      "capitulo": 6,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "6:12",
+      "pagina_original": 1519,
+      "remissoes": [],
+      "texto": "circuncidado. Ver nota 02:03. não podem ser perseguidos. É possível que aqueles que defendem a circuncisão na Galácia estavam fazendo isso sob a pressão de nacionalistas judeus extremamente zelosos na Judéia (04:17 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1519,
+        "rotulo_impresso": "6:12"
+      },
+      "citacoes_validadas": [],
+      "links_notas": [
+        {
+          "livro": "Gl",
+          "capitulo": 2,
+          "versiculo": 3,
+          "origem_textual": "Ver nota 02:03"
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0093",
+      "referencia": "6:14",
+      "capitulo": 6,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "6:14",
+      "pagina_original": 1519,
+      "remissoes": [],
+      "texto": "ostentação ... na cruz. Para um desenrolar mais detalhada deste conceito, veja 1 Coríntios. 1:18-2:05 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1519,
+        "rotulo_impresso": "6:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Coríntios. 1:18",
+          "livro": "1Co",
+          "capitulo": 1,
+          "versiculo": 18
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0094",
+      "referencia": "6:15",
+      "capitulo": 6,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "6:15",
+      "pagina_original": 1519,
+      "remissoes": [],
+      "texto": "circuncisão. Ver nota 05:06. uma nova criação. actividade do Espírito Santo na vida dos crentes reverte os efeitos da Queda e produz um povo renovada ( 2 Coríntios. 05:17 ), que acabará por tomar o seu lugar nos novos céus ea nova terra ( Ap 21 : 1 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1519,
+        "rotulo_impresso": "6:15"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Coríntios. 05:17",
+          "livro": "2Co",
+          "capitulo": 5,
+          "versiculo": 17
+        },
+        {
+          "texto": "Ap 21 : 1",
+          "livro": "Ap",
+          "capitulo": 21,
+          "versiculo": 1
+        }
+      ],
+      "links_notas": [
+        {
+          "livro": "Gl",
+          "capitulo": 5,
+          "versiculo": 6,
+          "origem_textual": "Ver nota 05:06"
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0095",
+      "referencia": "6:16",
+      "capitulo": 6,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "6:16",
+      "pagina_original": 1519,
+      "remissoes": [],
+      "texto": "Israel de Deus. Esta frase pode se referir às pessoas recém-constituídas de Deus, cuja marca distintiva é o Espírito Santo e não a circuncisão. Tais pessoas incluem tanto gentios e judeus. Mas também pode se referir à \"plenitude\" de Israel, os eleitos da nação judaica por cuja salvação Paul estava profundamente preocupado (cf. Rm 9:1- 5. ; 11:12 , 26 , 31 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1519,
+        "rotulo_impresso": "6:16"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rm 9:1",
+          "livro": "Rm",
+          "capitulo": 9,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0096",
+      "referencia": "6:17",
+      "capitulo": 6,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "6:17",
+      "pagina_original": 1519,
+      "remissoes": [],
+      "texto": "marcas. A palavra grega denota as marcas usadas para marcar um escravo como propriedade de um determinado mestre. A palavra também foi usado para se referir à marca que os sacerdotes pagãos realizados para identificar o deus que eles servido. Paulo usa a palavra para se referir às cicatrizes que ele recebeu durante a sua atividade missionária ( 2 Coríntios. 11:23-25 ). Essas cicatrizes de marca-lo como um escravo de Cristo ( Rm 1:01. ; . Fp 1:01 ; Tito 1:01 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1519,
+        "rotulo_impresso": "6:17"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Coríntios. 11:23",
+          "livro": "2Co",
+          "capitulo": 11,
+          "versiculo": 23
+        },
+        {
+          "texto": "Rm 1:01",
+          "livro": "Rm",
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "texto": "Fp 1:01",
+          "livro": "Fp",
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "texto": "Tito 1:01",
+          "livro": "Tt",
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-gl-0097",
+      "referencia": "6:18",
+      "capitulo": 6,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "6:18",
+      "pagina_original": 1519,
+      "remissoes": [],
+      "texto": "A conclusão adequada para a carta em que Paul é o mais intensamente preocupado com a graça de Deus. A bênção resume esperança de Paulo de que entre os gálatas o evangelho da graça de Deus triunfará.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1519,
+        "rotulo_impresso": "6:18"
+      },
+      "citacoes_validadas": []
+    }
+  ],
+  "artigos": [
+    {
+      "id": "genebra-artigo-gl-001",
+      "titulo": "Justificação e Mérito",
+      "pagina_original": 1512,
+      "paragrafos": [
+        "T ele doutrina da justificação, o centro da tempestade-o da Reforma, era para Paulo, o coração do evangelho ( Rom 1:17. ; 03:21-05:21 ; . Gal 2:15 - 5:01 ), moldando sua mensagem ( Atos 13:38 , 39 ) e sua devoção (2 Coríntios 5:13-21. ; . Fp 3:4-14 ). Embora outros escritores do Novo Testamento afirmam a mesma doutrina em substância, os termos em que os protestantes têm afirmado e defendido por quase cinco séculos são atraídos principalmente de Paul. Justificação é o ato de perdoar os pecadores e aceitá-los como justos por causa de Cristo de Deus. Nele, Deus coloca permanentemente direito seu relacionamento anteriormente alienado consigo mesmo. Esta frase justificativa é a doação de um estado de aceitação por causa de Jesus (de Deus 2 Coríntios. 05:21 ). Julgamento justificador de Deus parece estranho, para pronunciar os pecadores justos pode parecer ser precisamente o tipo de ação injusta por um juiz que proíbe próprias lei de Deus ( Dt 25:1. ; . Prov 17:15 ). No entanto, é um julgamento justo, para a sua base é a justiça de Jesus Cristo. Como \"o último Adão\" ( 1 Coríntios. 15:45 ), nossa cabeça representante atuando em nosso nome, Cristo obedeceu a lei que nos une e suportou o castigo por ilegalidade que merecíamos, e assim \"mereceu\" a nossa justificação. Nossa justificação é em uma base justa ( Rm 3.25. , 26 ; 1 João 1:9 ), com a justiça de Cristo imputada a nossa conta ( Rom 5:18. , 19 ). Decisão justificadora de Deus está em vigor o julgamento do último dia sobre onde passaremos a eternidade, antecipado para o presente e pronunciada aqui e agora. É um juízo sobre o nosso destino eterno; Deus nunca vai voltar atrás, por mais que Satanás pode apelar contra o veredicto ( Zc 3:01. ; . Rm 8.33 , 34 ; Apocalipse 12:10 ). Para ser justificado é estar eternamente seguros ( Rm 5:1-5. ; 08:30 ). Os meios necessários para a justificação é a fé pessoal em Jesus Cristo como Salvador crucificado e ressuscitado ( Rm 4:23-25. ; 10:8-13 ). A fé é necessária porque o solo meritória de nossa justificação é inteiramente em Cristo. Ao entregar-nos na fé de Jesus, Jesus nos dá o Seu dom da justiça, de modo que no próprio ato de \"fechar com Cristo\", como os professores mais velhos reformados colocá-lo, recebemos o perdão divino e aceitação podemos encontrar em nenhum outro lugar ( 02:15 Gal. , 16 ; 03:24 ). A teologia católica romana histórico inclui santificação na definição de justificação, considerada como um processo em vez de um único evento decisivo, e afirma que enquanto a fé contribui para a nossa aceitação com Deus, nossas obras de santificação e de mérito devem contribuir também. Católicos ver o batismo como transmitir a graça santificante que primeiro nos justifica. Depois do sacramento da penitência permite mérito suplementar a ser alcançado por meio de obras, garantindo justificação se a graça da aceitação inicial de Deus é perdida pelo pecado mortal. Este mérito suplementar não obriga Deus para ter misericórdia embora seja o contexto normal para recebê-lo. Na visão católica romana, os crentes efetuar sua própria salvação com a ajuda da graça que flui de Cristo através do sistema sacramental da Igreja. Os reformadores apontou que este ponto de vista da salvação enfraquece o sentimento de confiança que só a graça livre pode proporcionar para aqueles que não têm méritos. Paulo já havia mostrado que todas as pessoas, independentemente da sua piedade, são sem mérito, e precisa de uma justificação livre para que possam ser salvos. A justificativa de que precisa para ser concluída até o destinatário não é lugar de descanso."
+      ]
+    },
+    {
+      "id": "genebra-artigo-gl-003",
+      "titulo": "Liberdade Cristã",
+      "pagina_original": 1517,
+      "paragrafos": [
+        "S alvation em Cristo é a libertação ea vida cristã é uma liberdade Cristo nos libertou ( Gl 5:01. ;. cf João 8:32 , 36 ). Ação libertadora de Cristo não é basicamente social, política ou melhoria econômica, como por vezes é sugerido hoje; é a libertação da lei como um meio de salvação, a partir do poder do pecado, e da superstição. Primeiro, os cristãos foram libertados da lei como um sistema de salvação. Sendo justificados pela fé em Cristo, eles já não estão sob a lei de Deus, mas debaixo da Sua graça ( Rom 3:19. ; 06:14 , 15 ; . Gal 3:23-25 ). Sua posição com Deus (a \"paz\" e \"acesso\" de Rom. 05:01 , 2 ) é assegurada por terem sido aceitos e adotados em Cristo. Não faz, nem nunca será, depende do que eles fazem, nem nunca ser posta em perigo por que eles não conseguem fazer. Eles vivem, não por ser perfeito, mas por ser perdoado. Embora eles são caídos, os seres humanos pensam que podem ganhar um relacionamento correto com Deus por meio de disciplinas de obediência, ritual, e ascetismo. Sem a justiça de Deus, eles vão sobre \"procurando estabelecer a sua própria\" justiça, como Paulo descreve os judeus ( Rom. 10:03 ). Paulo sabia que este é um empreendimento sem esperança. No desempenho humano é sempre bom o suficiente, e há sempre desejos errados no coração, não importa o quão correta as ações exteriores são ( Rom 7,7-11. ;. cf . Fp 3:6 ). Deus olha para o coração em primeiro lugar. Longe de abrir o caminho da vida, o trabalho da lei é despertar, expor e condenar o pecado que permeia nossas vidas morais, tornando-nos conscientes de sua realidade e as consequências ( Rom 3:19. ; 1 Coríntios 15:56. ; Gal . 03:10 ). A futilidade de tratar a lei como um sistema de salvação, e buscando justiça por ele, é simples ( Gal 3:10-12. ; 4:2131 ). Este futilidade é a escravidão da lei a partir do qual Cristo nos liberta. Em segundo lugar, os cristãos foram libertados do domínio do pecado ( João 8:3436 ; . Rom 6:14-23 ). Eles foram sobrenaturalmente regenerado e feito vivo para Deus através da união com Cristo na Sua morte e ressuscitado vida ( Rom. 6:3-11 ). O desejo do seu coração agora é servir a Deus na justiça ( Rom. 6:18 , 22 ). Domínio do pecado envolve não apenas os atos constantes de desobediência, mas também um desrespeito constante para a lei moral de Deus, elevando-se, por vezes, ao ressentimento ou mesmo ódio contra a lei. Agora, porém, a ser alterada de coração, motivada por gratidão pelo dom da graça, e energizado pelo Espírito Santo, os cristãos estão \"no caminho do Espírito e não na velha forma do código escrito\" ( Rm 7.: 6 ). Em terceiro lugar, os cristãos foram libertos do superstições, incluindo a idéia de que a matéria eo prazer físico são intrinsecamente maus. Contra essa idéia, Paulo insiste que os cristãos são livres para desfrutar de boas dádivas de Deus todas as coisas criadas ( 1 Tm. 4:1-5 ), desde que não transgredir a lei moral, nem prejudicar o nosso próprio bemestar espiritual ou de outros ( 1 Coríntios 06:12. , 13 ; 8:7-13 )."
+      ]
+    }
+  ],
+  "remissoes": []
+}

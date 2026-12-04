@@ -1,0 +1,2836 @@
+{
+  "schema": "notas-genebra-v1",
+  "livro": "Cl",
+  "titulo": "Colossenses",
+  "fonte": {
+    "titulo": "Bíblia de Estudo de Genebra",
+    "arquivo": "biblia-de-estudo-genebra.pdf",
+    "paginas_pdf": [
+      1554,
+      1565
+    ],
+    "observacao": "Texto transcrito do PDF fornecido; inconsistências linguísticas da fonte não foram corrigidas por suposição."
+  },
+  "estado_editorial": "revisao_estrutural_lote_2_com_pendencias",
+  "notas": [
+    {
+      "id": "gen-cl-0001",
+      "referencia": "1:1-1:2",
+      "capitulo": 1,
+      "versiculos": [
+        1,
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "1:1-1:2",
+      "pagina_original": 1554,
+      "remissoes": [],
+      "texto": "Com relação saudações de Paulo, ver nota Rom. 01:01.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1554,
+        "rotulo_impresso": "1:1-1:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 01:01",
+          "livro": "Rm",
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0002",
+      "referencia": "1:1",
+      "capitulo": 1,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "1:1",
+      "pagina_original": 1554,
+      "remissoes": [],
+      "texto": ". Timoteo Veja Introdução à 1 Timóteo: Data e ocasião.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1554,
+        "rotulo_impresso": "1:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0003",
+      "referencia": "1:4",
+      "capitulo": 1,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "1:4",
+      "pagina_original": 1554,
+      "remissoes": [],
+      "texto": "fé em Cristo Jesus. Diante de um ensino que circula em Colossos que questionou se somente Cristo poderia ser suficiente, Paulo lembra aos leitores através de sua oração de ação de graças que o que eles já têm \"em Cristo\" é suficiente.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1554,
+        "rotulo_impresso": "1:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0004",
+      "referencia": "1:5",
+      "capitulo": 1,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "1:5",
+      "pagina_original": 1554,
+      "remissoes": [],
+      "texto": ". causa da esperança Fé, esperança e amor, são fundamentais para a compreensão de Paulo sobre a vida cristã ( Rm 5:2-5. ; . 1 Coríntios 13:13 ; 05:05 Gal. , 6 ; 1 Ts . 01:03 ; 05:08 ;. cf . Hebreus 10:22-24 ).Ele trata-los como presentes de Deus e não como virtudes produzidos pelos próprios crentes. Paulo enfatiza a soberania de Deus na salvação e à segurança dos crentes na sua relação com Cristo ( Ef 1:04. ; 02:08 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1554,
+        "rotulo_impresso": "1:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rm 5:2",
+          "livro": "Rm",
+          "capitulo": 5,
+          "versiculo": 2
+        },
+        {
+          "texto": "1 Coríntios 13:13",
+          "livro": "1Co",
+          "capitulo": 13,
+          "versiculo": 13
+        },
+        {
+          "texto": "Hebreus 10:22",
+          "livro": "Hb",
+          "capitulo": 10,
+          "versiculo": 22
+        },
+        {
+          "texto": "Ef 1:04",
+          "livro": "Ef",
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0005",
+      "referencia": "1:6",
+      "capitulo": 1,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "1:6",
+      "pagina_original": 1554,
+      "remissoes": [],
+      "texto": "em todo o mundo. Veja a nota sobre v 23.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1554,
+        "rotulo_impresso": "1:6"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0006",
+      "referencia": "1:7",
+      "capitulo": 1,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "1:7",
+      "pagina_original": 1554,
+      "remissoes": [],
+      "texto": ". Epafras Ver Introdução: Data e ocasião.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1554,
+        "rotulo_impresso": "1:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0007",
+      "referencia": "1:10",
+      "capitulo": 1,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "1:10",
+      "pagina_original": 1554,
+      "remissoes": [],
+      "texto": "totalmente do seu agrado. Consulte \"agradar a Deus\" em 1 Tess. 02:04 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1554,
+        "rotulo_impresso": "1:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0008",
+      "referencia": "1:12-1:14",
+      "capitulo": 1,
+      "versiculos": [
+        12,
+        13,
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "1:12-1:14",
+      "pagina_original": 1554,
+      "remissoes": [],
+      "texto": "Paulo expressa sua gratidão pelo bom começo Colossenses \"(vv. 3-8 ), e encoraja-os a reconhecer que seu Pai celestial decisivamente os resgatou do poder das trevas. Eles podem, portanto, ser grato para a redenção que gozam ( 02:07 ; 03:17 ; 04:02 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1554,
+        "rotulo_impresso": "1:12-1:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0009",
+      "referencia": "1:12",
+      "capitulo": 1,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "1:12",
+      "pagina_original": 1554,
+      "remissoes": [],
+      "texto": "qualificado você. O falso ensino em Colossos resultou na covardia diante dos seres sobrenaturais pagãs pensado para ter o poder de desqualificar mesmo os crentes de vida com Deus ( 2:16 , 18 , 20-23 ). Isso explica o uso de Paulo de \"qualificado\" aqui- nenhum poder no universo pode questionar as credenciais daqueles que estão \"em Cristo\" (vv. 2 , 4 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1554,
+        "rotulo_impresso": "1:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0012",
+      "referencia": "1:15-1:20",
+      "capitulo": 1,
+      "versiculos": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 18
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 19
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 20
+        }
+      ],
+      "titulo": "1:15-1:20",
+      "pagina_original": 1555,
+      "remissoes": [],
+      "texto": "Paulo, entra em uma doxologia para a grandeza ea glória de Jesus Cristo. Muitos acreditam que Paulo está se apropriando de um hino cristão primitivo. Ao apontar para a supremacia de Cristo, tanto na criação (vv. 15-17 ) e na redenção (vv. 18- 20 ), ele aponta o que estava faltando no falso ensino em Colossos-uma visão adequada da pessoa de Cristo. Ao fazer isso em uma espécie de hino, ele convida os leitores para adorar o Filho de Deus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1555,
+        "rotulo_impresso": "1:15-1:20"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0013",
+      "referencia": "1:15",
+      "capitulo": 1,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "1:15",
+      "pagina_original": 1555,
+      "remissoes": [],
+      "texto": "imagem do Deus invisível. Para Paulo, a crença na divindade de Cristo ( Rm 9:05. ; . Fp 2:06 ; Tito 2:13 ) é prático. Uma vez que Ele é, por natureza, Deus, Cristo revela o Deus que é de outro modo invisível (1 Tm 1:17. ; 06:16 ). O pensamento também é encontrada em João 1:1-18 e Heb. 01:03 . Calvin observa que \"devemos ter o cuidado de não olhar para ele em qualquer outro lugar, para além de tudo o que Cristo oferece-se a nós em nome de Deus, vai passar a ser um ídolo\" ( Comentário sobre Colossenses 1:15). o primogênito de toda a criação. Paulo não está dizendo que o Filho foi o primeiro a ser criado (v. 17 nota). No Antigo Testamento, filho primogênito seria o principal herdeiro de uma propriedade ( Dt 21:17. ;. cf . Ex 04:22 ; . Salmos 89:27 ). Usado de Cristo, o termo \"primogênito\" significa que Ele tem tal honra e dignidade, não que Ele era o filho mais velho de uma família. Cristo é especialmente amado por seu pai (v. 13 ), e todas as coisas foram criadas Nele, por Ele e para Ele (vv. 16 , 17 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1555,
+        "rotulo_impresso": "1:15"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rm 9:05",
+          "livro": "Rm",
+          "capitulo": 9,
+          "versiculo": 5
+        },
+        {
+          "texto": "Fp 2:06",
+          "livro": "Fp",
+          "capitulo": 2,
+          "versiculo": 6
+        },
+        {
+          "texto": "Tito 2:13",
+          "livro": "Tt",
+          "capitulo": 2,
+          "versiculo": 13
+        },
+        {
+          "texto": "João 1:1",
+          "livro": "Jo",
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "texto": "Heb. 01:03",
+          "livro": "Hb",
+          "capitulo": 1,
+          "versiculo": 3
+        },
+        {
+          "texto": "Colossenses 1:15",
+          "livro": "Cl",
+          "capitulo": 1,
+          "versiculo": 15
+        },
+        {
+          "texto": "Dt 21:17",
+          "livro": "Dt",
+          "capitulo": 21,
+          "versiculo": 17
+        },
+        {
+          "texto": "Ex 04:22",
+          "livro": "Ex",
+          "capitulo": 4,
+          "versiculo": 22
+        },
+        {
+          "texto": "Salmos 89:27",
+          "livro": "Sl",
+          "capitulo": 89,
+          "versiculo": 27
+        }
+      ],
+      "texto_fonte_original": "imagem do Deus invisível. Para Paulo, a crença na divindade de Cristo ( Rm 9:05. ; . Fp 2:06 ; Tito 2:13 ) é prático. Uma vez que Ele é, por natureza, Deus, Cristo revela o Deus que é de outro modo invisível (1 Tm 1:17. ; 06:16 ). O pensamento também é encontrada em João 1:1-18 e Heb. 01:03 . Calvin observa que \"devemos ter o cuidado de não olhar para ele em qualquer outro lugar, para além de tudo o que Cristo oferece-se a nós em nome de Deus, vai passar a ser um ídolo\" ( Comentário sobre Colossenses 1:15). o primogênito de toda a criação. Paulo não está dizendo que o Filho foi o primeiro a ser criado (v. 17 nota). No Antigo Testamento, filho primogênito seria o principal herdeiro de uma propriedade ( Dt 21:17. ;. cf . Ex 04:22 ; . Ester 89:27 ). Usado de Cristo, o termo \"primogênito\" significa que Ele tem tal honra e dignidade, não que Ele era o filho mais velho de uma família. Cristo é especialmente amado por seu pai (v. 13 ), e todas as coisas foram criadas Nele, por Ele e para Ele (vv. 16 , 17 ).",
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "nome_livro_incompativel",
+            "original": "Ester 89:27",
+            "corrigido": "Salmos 89:27",
+            "metodo": "Ester não possui este capítulo; o versículo foi encontrado em Salmos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gen-cl-0014",
+      "referencia": "1:16",
+      "capitulo": 1,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "1:16",
+      "pagina_original": 1555,
+      "remissoes": [],
+      "texto": "Tudo foi criado por meio dele e para ele. Porque Ele é ao mesmo tempo agente e objetivo da criação, Cristo é o Senhor de tudo o que é, mesmo da hierarquia angelical que Colossenses acho que eles devem aplacar ou reverenciam.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1555,
+        "rotulo_impresso": "1:16"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0015",
+      "referencia": "1:17",
+      "capitulo": 1,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "1:17",
+      "pagina_original": 1555,
+      "remissoes": [],
+      "texto": "Um forte reafirmação da prioridade temporal e significado universal de Cristo, este verso faz o que estava implícito explícito no v 16 : Cristo existiu antes de tudo a criação. Ele próprio é não criado. Tampouco pode-se dizer, como seguidores de Arius (c. ANÚNCIO 250-336) depois mantidos, que \"houve um tempo em que ele não era.\" O pensamento de que Jesus é o sustentador momento-a-momento e poder unificador do universo é ecoado em Heb. 01:02 , 3 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1555,
+        "rotulo_impresso": "1:17"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Heb. 01:02",
+          "livro": "Hb",
+          "capitulo": 1,
+          "versiculo": 2
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0016",
+      "referencia": "1:18",
+      "capitulo": 1,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "1:18",
+      "pagina_original": 1555,
+      "remissoes": [],
+      "texto": "cabeça do corpo, da igreja. Usando este tema da segunda seção do hino, Paulo explica a imagem em Ef. 1:21-23 , e trabalha as suas implicações em Ef. 04:15 e 05:23 . O Preeinence de Cristo ( 01:18 ) Cristo No governo Na Em sabedoria Em Na vida cristã universal reconciliaçãoe do observância conhecimento religiosa • A imagem • nos • A fonte de • Estamos • A fonte da visível de reconcilia todos os vivos nele nossa vida Deus com a sua tesouros da ( 2:11-13 )nova em (01:15 ) morte sabedoria e •Não há Deus • O agente (01:21 , 22 do necessida ( 03:01 , 3 , da criação )conhecimen de de 4 ) (1:16 ) • Mora em to legalismo e • Nele • O nós como ( 02:02 , 3 ) ritualismo morremos sustentad nossa • filosofia ( 2:16-23 ) para o poder or esperança mundana do pecado ( 01:17 ) da glória não se ( 3:3-5 ) ( 01:27 ) conforma • A cabeça da igreja (01:18 ) com ele ( 02:08 ) [7] . o princípio, o primogênito dentre os mortos a ressurreição de Jesus marca o início de uma nova criação (3:10 nota; . 2 Coríntios 5:17 ). Como o primeiro a ressuscitar dentre os mortos, Cristo inaugura a nova era esperada pelos profetas do Antigo Testamento ( Atos 2:29-36 ; 13:32-35 ) e funda uma nova humanidade em si mesmo para substituir a antiga humanidade em Adão. Sua própria ressurreição é uma antecipação e uma garantia da ressurreição de que todos os seus irmãos e irmãs irão desfrutar ( Rom 8:29. ; . 1 Coríntios 15:20-28 ; . Heb 1:06 ; 12:23 ). que ... preeminente. Sem diminuir a glória do Filho pré-existente já tinha com o Pai, o Novo Testamento ensina que a ressurreição de Cristo assinala para ele um novo e mais elevado de pé, e ganha para Ele um nome ainda maior ( Atos 13:33 , 34 ; Rom 1:04. ; . Ef 1:20-23 ; . Fp 2:1-11 ; . Heb 1:04 , 5 ). Em virtude da sua ressurreição dentre os mortos, Jesus Cristo é o Senhor do universo que foi criado por Ele, que Ele tem sempre sustentado, e que agora Ele redimiu.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1555,
+        "rotulo_impresso": "1:18"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef. 1:21",
+          "livro": "Ef",
+          "capitulo": 1,
+          "versiculo": 21
+        },
+        {
+          "texto": "Ef. 04:15",
+          "livro": "Ef",
+          "capitulo": 4,
+          "versiculo": 15
+        },
+        {
+          "texto": "2 Coríntios 5:17",
+          "livro": "2Co",
+          "capitulo": 5,
+          "versiculo": 17
+        },
+        {
+          "texto": "Atos 2:29",
+          "livro": "At",
+          "capitulo": 2,
+          "versiculo": 29
+        },
+        {
+          "texto": "Rom 8:29",
+          "livro": "Rm",
+          "capitulo": 8,
+          "versiculo": 29
+        },
+        {
+          "texto": "1 Coríntios 15:20",
+          "livro": "1Co",
+          "capitulo": 15,
+          "versiculo": 20
+        },
+        {
+          "texto": "Heb 1:06",
+          "livro": "Hb",
+          "capitulo": 1,
+          "versiculo": 6
+        },
+        {
+          "texto": "Atos 13:33",
+          "livro": "At",
+          "capitulo": 13,
+          "versiculo": 33
+        },
+        {
+          "texto": "Rom 1:04",
+          "livro": "Rm",
+          "capitulo": 1,
+          "versiculo": 4
+        },
+        {
+          "texto": "Ef 1:20",
+          "livro": "Ef",
+          "capitulo": 1,
+          "versiculo": 20
+        },
+        {
+          "texto": "Fp 2:1",
+          "livro": "Fp",
+          "capitulo": 2,
+          "versiculo": 1
+        },
+        {
+          "texto": "Heb 1:04",
+          "livro": "Hb",
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0017",
+      "referencia": "1:19",
+      "capitulo": 1,
+      "versiculos": [
+        19
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 19
+        }
+      ],
+      "titulo": "1:19",
+      "pagina_original": 1557,
+      "remissoes": [],
+      "texto": "Veja 02:09 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1557,
+        "rotulo_impresso": "1:19"
+      },
+      "citacoes_validadas": [],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      }
+    },
+    {
+      "id": "gen-cl-0018",
+      "referencia": "1:20",
+      "capitulo": 1,
+      "versiculos": [
+        20
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 20
+        }
+      ],
+      "titulo": "1:20",
+      "pagina_original": 1557,
+      "remissoes": [],
+      "texto": "O ponto alto do hino. Queda da humanidade no pecado trouxe consigo a corrupção de toda a criação, visível e invisível ( Gen. 3 ; . Rom 5:12 ; 08:20 ; . Ef 2:02 ; 06:12 ). Por meio da encarnação e morte expiatória de Cristo, a justiça de Deus é satisfeita ( Rom. 3:21-26 ), a paz entre Deus ea humanidade é restaurada ( 2 Coríntios. 5:17-21 ), a eventual glorificação da ordem criada é assegurada ( Rom . 8:18-21 ) e os seres espirituais rebeldes têm seus poderes limitados (02:15 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1557,
+        "rotulo_impresso": "1:20"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom 5:12",
+          "livro": "Rm",
+          "capitulo": 5,
+          "versiculo": 12
+        },
+        {
+          "texto": "Ef 2:02",
+          "livro": "Ef",
+          "capitulo": 2,
+          "versiculo": 2
+        },
+        {
+          "texto": "Rom. 3:21",
+          "livro": "Rm",
+          "capitulo": 3,
+          "versiculo": 21
+        },
+        {
+          "texto": "2 Coríntios. 5:17",
+          "livro": "2Co",
+          "capitulo": 5,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0019",
+      "referencia": "1:21-1:23",
+      "capitulo": 1,
+      "versiculos": [
+        21,
+        22,
+        23
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 21
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 22
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 23
+        }
+      ],
+      "titulo": "1:21-1:23",
+      "pagina_original": 1557,
+      "remissoes": [],
+      "texto": "Tendo considerado papel majestoso de Cristo na criação e na reconciliação e pacificação do universo, Paul retorna aos Colossenses se. Uma vez que os inimigos de Deus e alienada de sua vida, eles já foram dadas paz com Deus ( Rom. 05:01 , 2 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1557,
+        "rotulo_impresso": "1:21-1:23"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 05:01",
+          "livro": "Rm",
+          "capitulo": 5,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0020",
+      "referencia": "1:21",
+      "capitulo": 1,
+      "versiculos": [
+        21
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 21
+        }
+      ],
+      "titulo": "1:21",
+      "pagina_original": 1557,
+      "remissoes": [],
+      "texto": "alienados ... maldades. O texto pode ser tomado como uma indicação de que ou alienação mental de Deus tem uma raiz comportamental ou alienação mental que se expressa comportamentalmente. O ponto de Paulo é que a mente e vai cooperar em sua rebelião contra Deus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1557,
+        "rotulo_impresso": "1:21"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0021",
+      "referencia": "1:22",
+      "capitulo": 1,
+      "versiculos": [
+        22
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 22
+        }
+      ],
+      "titulo": "1:22",
+      "pagina_original": 1557,
+      "remissoes": [],
+      "texto": "A morte de Cristo na carne significa que a reconciliação Deus realizou não é meramente uma questão de pacificação universal dos poderes hostis; ele traz consigo a renovação pessoal e purificação de quem entender e aderir ao evangelho ( 2:13 ; . Rom 5:6-11 ; . Ef 2:4-10 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1557,
+        "rotulo_impresso": "1:22"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom 5:6",
+          "livro": "Rm",
+          "capitulo": 5,
+          "versiculo": 6
+        },
+        {
+          "texto": "Ef 2:4",
+          "livro": "Ef",
+          "capitulo": 2,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0022",
+      "referencia": "1:23",
+      "capitulo": 1,
+      "versiculos": [
+        23
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 23
+        }
+      ],
+      "titulo": "1:23",
+      "pagina_original": 1557,
+      "remissoes": [],
+      "texto": "permanecer na fé ... não mudando de esperança. Saving fé é perseverante e permanente fé (v. 11 ), ancorado na esperança (v. 5 ). Mas ao contrário do ensino dos adversários, a verdadeira fé ea esperança são em nenhum outro lugar do que em Cristo. Esta relação com Cristo é confirmada pela fé e esperança, e não por disciplinas ascéticas rigorosas. . pregado a toda criatura Paul se pode falar de uma das condições da consumação dos séculos, a proclamação mundial do evangelho (v. 6 ; . Matt 24:14 ; Marcos 13:10 ), como já tendo sido concluída. Paulo aqui está usando hipérbole (exagero literário para dar ênfase). Ainda assim, apontando o seu ministério nos centros urbanos do Império Romano, ele entendeu-se ser de alcançar o mundo civilizado ( Atos 19:10 ; . Rom 15:1825 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1557,
+        "rotulo_impresso": "1:23"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt 24:14",
+          "livro": "Mt",
+          "capitulo": 24,
+          "versiculo": 14
+        },
+        {
+          "texto": "Marcos 13:10",
+          "livro": "Mc",
+          "capitulo": 13,
+          "versiculo": 10
+        },
+        {
+          "texto": "Atos 19:10",
+          "livro": "At",
+          "capitulo": 19,
+          "versiculo": 10
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0023",
+      "referencia": "1:24-2:5",
+      "capitulo": 1,
+      "versiculos": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 24
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 25
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 26
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 27
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 28
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 29
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "1:24-2:5",
+      "pagina_original": 1557,
+      "remissoes": [],
+      "texto": "Paulo lembrou aos Colossenses do escopo cósmico do senhorio de Cristo ( 1:15-20 ) ea maneira como a obra redentora de Cristo veio para carregar em suas vidas ( 01:21 , 23 ). Agora, ele se volta para o seu próprio papel no plano redentor de Deus e da relação que ele espera estabelecer entre ele e Colossenses, a maioria dos quais ele não se reuniu, a fim de atraí-los do cativeiro da chamada \"filosofia\" em sua meio ( 2:08).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1557,
+        "rotulo_impresso": "1:24-2:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0024",
+      "referencia": "1:24",
+      "capitulo": 1,
+      "versiculos": [
+        24
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 24
+        }
+      ],
+      "titulo": "1:24",
+      "pagina_original": 1557,
+      "remissoes": [],
+      "texto": "encher o que está faltando. Dado o contexto dessa passagem, o que sublinha a total suficiência de Cristo, assim como o que ele diz em outro lugar (por exemplo, Rom 3:21-26. ; . 2 Coríntios 5:17-21 ), Paulo não quer dizer que a obra salvadora de Cristo na cruz é deficiente em algum aspecto. Em vez disso, porque a Igreja é chamada a sofrer por Cristo ( 2 Cor 4:7-12. ; . 1 Tessalonicenses 3:2-4 ), há um requisito divinamente de sofrimento para ser suportado pelos cristãos. Paulo também pode ter em vista aqui os sofrimentos que acompanharão as endtimes ( Matt 24:21. , 22 ), um período iniciou-se com a morte e ressurreição de Cristo ( Rm 13:11-14. ; . 1 Cor 7:29 ). Isso também explica a referência ao sofrimento de Paulo por causa da igreja ( Ef 3:13. ; . 2 Tm 2:10 ). Como servo do Evangelho, Paulo se regozija em sua oportunidade de participar dos sofrimentos do povo de Deus. A passagem não quer dizer que a igreja é uma encarnação contínua de Cristo, cujos membros pelo sofrimento adicionar salvar mérito além do que Cristo alcançou.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1557,
+        "rotulo_impresso": "1:24"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom 3:21",
+          "livro": "Rm",
+          "capitulo": 3,
+          "versiculo": 21
+        },
+        {
+          "texto": "2 Coríntios 5:17",
+          "livro": "2Co",
+          "capitulo": 5,
+          "versiculo": 17
+        },
+        {
+          "texto": "2 Cor 4:7",
+          "livro": "2Co",
+          "capitulo": 4,
+          "versiculo": 7
+        },
+        {
+          "texto": "1 Tessalonicenses 3:2",
+          "livro": "1Ts",
+          "capitulo": 3,
+          "versiculo": 2
+        },
+        {
+          "texto": "Matt 24:21",
+          "livro": "Mt",
+          "capitulo": 24,
+          "versiculo": 21
+        },
+        {
+          "texto": "Rm 13:11",
+          "livro": "Rm",
+          "capitulo": 13,
+          "versiculo": 11
+        },
+        {
+          "texto": "1 Cor 7:29",
+          "livro": "1Co",
+          "capitulo": 7,
+          "versiculo": 29
+        },
+        {
+          "texto": "Ef 3:13",
+          "livro": "Ef",
+          "capitulo": 3,
+          "versiculo": 13
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0025",
+      "referencia": "1:26",
+      "capitulo": 1,
+      "versiculos": [
+        26
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 26
+        }
+      ],
+      "titulo": "1:26",
+      "pagina_original": 1558,
+      "remissoes": [],
+      "texto": "mistério. Nas contemporânea religião pagã os \"mistérios\" eram idéias secretas dadas (geralmente para uma taxa) para um seleto, iniciado poucos. Com alguma ironia Paulo usa o termo para a revelação que Deus fez disponível gratuitamente para as nações (v. 27 ;02:02 ; 04:03 ; . Ef 1:09 ; 03:03 , 4 , 9 ; 05:32 ; 6 : 19 ). Em uso de Paulo, \"mistério\" se refere ao que já foi escondido, mas agora está sendo revelado. escondido. propósito salvífico de Deus para os gentios foi em grande parte escondido deles antes da vinda de Cristo. As gerações anteriores foram autorizados a \"andar em seus próprios caminhos\" ( Atos 14:16 ;. cf Rm 1:24-32. ; . Ef 2,12 ). O Antigo Testamento revelado em sombras, sinais, e sugere que Deus pessoalmente fixar residência em seu povo (v. 27 ; . Ez 36:25-27 ), e que Ele iria criar uma nova humanidade unindo gentios e judeus através do Messias (Gn 12:3; 09:09 Zech, 10;. 03:05 Ef, 6 notas.).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1558,
+        "rotulo_impresso": "1:26"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef 1:09",
+          "livro": "Ef",
+          "capitulo": 1,
+          "versiculo": 9
+        },
+        {
+          "texto": "Atos 14:16",
+          "livro": "At",
+          "capitulo": 14,
+          "versiculo": 16
+        },
+        {
+          "texto": "Rm 1:24",
+          "livro": "Rm",
+          "capitulo": 1,
+          "versiculo": 24
+        },
+        {
+          "texto": "Ez 36:25",
+          "livro": "Ez",
+          "capitulo": 36,
+          "versiculo": 25
+        },
+        {
+          "texto": "Gn 12:3",
+          "livro": "Gn",
+          "capitulo": 12,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0026",
+      "referencia": "2:1",
+      "capitulo": 2,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "2:1",
+      "pagina_original": 1558,
+      "remissoes": [],
+      "texto": ". Laodicéia Ver Introdução: Data e ocasião. Embora Paulo não tinha visitado esta igreja quer, ele esperava esta carta para ser lida lá ( 04:16 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1558,
+        "rotulo_impresso": "2:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0027",
+      "referencia": "2:6-2:7",
+      "capitulo": 2,
+      "versiculos": [
+        6,
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "2:6-2:7",
+      "pagina_original": 1558,
+      "remissoes": [],
+      "texto": "Um bom exemplo do estilo pastoral de Paulo, em que o \"dever\" da vida cristã se baseia no \"é\" de ter recebido o dom da vida em Cristo. Embora Paulo às vezes descreve a boa notícia de Jesus Cristo como uma tradição que pode ser recebido, o seu uso de \"tradição\" não se refere ao costume humano ou parecer histórico, mas para a entrega de uma mensagem divina de Deus ( 1 Cor 11.: 2 ; . 2 Tessalonicenses 3:06 ). Porque Colossenses continuará na base do que eles já têm vindo a conhecer de Cristo, seu maior obediência será fundamentada na gratidão ( 03:17 ) em vez de frustrado, ansioso culpa (3:1 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1558,
+        "rotulo_impresso": "2:6-2:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Tessalonicenses 3:06",
+          "livro": "2Ts",
+          "capitulo": 3,
+          "versiculo": 6
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0028",
+      "referencia": "2:8",
+      "capitulo": 2,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "2:8",
+      "pagina_original": 1558,
+      "remissoes": [],
+      "texto": ". os espíritos elementares do mundo Ver Introdução: Dificuldades Interpretativo.02:09 , 10 A refutação impressionante dos falsos mestres que incentivam submissão aos \"espíritos elementares\" (v. 8 ) como um meio de superar os medos de não ser aceitável diante de Deus. Conforme descrito nos versos seguintes, a \"plenitude\" de Deus que os falsos mestres pretende oferecer reside em Cristo e é obtida somente através dele ( 1:19 , 20 ). Consulte \"Jesus Cristo, Deus e Homem\" em João 1:14 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1558,
+        "rotulo_impresso": "2:8"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "João 1:14",
+          "livro": "Jo",
+          "capitulo": 1,
+          "versiculo": 14
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0029",
+      "referencia": "2:11",
+      "capitulo": 2,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "2:11",
+      "pagina_original": 1558,
+      "remissoes": [],
+      "texto": "circuncisão. Pensa-se frequentemente que Paulo menciona a circuncisão, neste ponto, porque os falsos mestres em Colossos estavam elogiando-o, tanto quanto aqueles na Galácia estavam. No entanto, nesta carta não há nenhum argumento direto feito contra a circuncisão, como há em Gálatas. É melhor pensar em Paulo como introduzir o tema para mostrar que algo do que Colossenses são prometidos pelos falsos mestres- poder sobre a carne (v. 23 ) já é deles na sua relação com Cristo. Como o rito iniciando da antiga aliança, a circuncisão tinha sinalizado cortando o pecado, passando por uma mudança de coração, e ser incluído na família da fé ( Dt 10:16. ; 30:6 ; . Jer 04:04 ; 09:25 , 26 ; Ez 44:7. , 9). Dramaticamente, Paulo diz que em seu batismo em Cristo e no Seu corpo, essas nações já foram circuncidados. O batismo é \"a circuncisão de Cristo\", e isso significa o lavar dos pecados, renovação pessoal pelo Espírito de Deus, e de membros do corpo de Cristo (cf. v 13 ; Atos 2:38 ; . Rom 6:04 ; 1 Co 0:13. ; Tito 3:5 ; 1 Pedro 3:21. ). A passagem faz um ponto importante sobre a unidade da aliança da graça, tanto no Antigo e Novo Testamento era: os crentes gentios não são esperadas para acompanhar o pacto velho modo de identificação com Deus e Seu povo ( Atos 15 ). Mas a sua fé em Cristo, no entanto, fez-lhes o máximo de filhos de Abraão como se fossem crentes judeus étnicos ( 02:28 Rom. , 29 ; . Gal 3:26-29 ; . Fp 3:03 ). Batismo não é idêntica à circuncisão, mas lhe corresponde na sua essência ( Rom. 04:11 ) e substituiu-o como o sinal da aliança.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1558,
+        "rotulo_impresso": "2:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Dt 10:16",
+          "livro": "Dt",
+          "capitulo": 10,
+          "versiculo": 16
+        },
+        {
+          "texto": "Jer 04:04",
+          "livro": "Jr",
+          "capitulo": 4,
+          "versiculo": 4
+        },
+        {
+          "texto": "Ez 44:7",
+          "livro": "Ez",
+          "capitulo": 44,
+          "versiculo": 7
+        },
+        {
+          "texto": "Atos 2:38",
+          "livro": "At",
+          "capitulo": 2,
+          "versiculo": 38
+        },
+        {
+          "texto": "Rom 6:04",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 4
+        },
+        {
+          "texto": "Tito 3:5",
+          "livro": "Tt",
+          "capitulo": 3,
+          "versiculo": 5
+        },
+        {
+          "texto": "1 Pedro 3:21",
+          "livro": "1Pe",
+          "capitulo": 3,
+          "versiculo": 21
+        },
+        {
+          "texto": "Gal 3:26",
+          "livro": "Gl",
+          "capitulo": 3,
+          "versiculo": 26
+        },
+        {
+          "texto": "Fp 3:03",
+          "livro": "Fp",
+          "capitulo": 3,
+          "versiculo": 3
+        },
+        {
+          "texto": "Rom. 04:11",
+          "livro": "Rm",
+          "capitulo": 4,
+          "versiculo": 11
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0030",
+      "referencia": "2:13",
+      "capitulo": 2,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "2:13",
+      "pagina_original": 1559,
+      "remissoes": [],
+      "texto": "nos perdoou todos os nossos pecados. Ele é mais característico de Paulo falar de justificação do que do perdão, e do pecado no singular do que de pecados no plural ( Rom. 5:12-21 ). Seu propósito aqui pode ser enfatizar que Deus tem não só vencer o pecado como um poder geral, mas Ele também pôs de lado a culpa que decorre de atos particulares. Consulte \"Regeneração: O Novo Nascimento\" em João 3:3 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1559,
+        "rotulo_impresso": "2:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 5:12",
+          "livro": "Rm",
+          "capitulo": 5,
+          "versiculo": 12
+        },
+        {
+          "texto": "João 3:3",
+          "livro": "Jo",
+          "capitulo": 3,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0031",
+      "referencia": "2:14",
+      "capitulo": 2,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "2:14",
+      "pagina_original": 1559,
+      "remissoes": [],
+      "texto": "cancelar o registro da dívida. A lei é comparado a um certificado de endividamento escrito pela própria mão do devedor. Jesus nasceu \"sob a lei\", sujeito às suas demandas e maldições ( Gal. 4:04 ). Na cruz, Ele foi \"feito ... para ser pecado\" ( 2 Coríntios. 05:21 ) e suportou a maldição da lei contra a injustiça ( Gal. 3:13 ). Na execução da sentença de morte sobre Jesus quando Ele foi pregado na cruz, Paulo vê o cancelamento da sentença de morte que se puseram contra transgressores da lei. O crente não está mais sujeita à ameaça da condenação da lei.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1559,
+        "rotulo_impresso": "2:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gal. 4:04",
+          "livro": "Gl",
+          "capitulo": 4,
+          "versiculo": 4
+        },
+        {
+          "texto": "2 Coríntios. 05:21",
+          "livro": "2Co",
+          "capitulo": 5,
+          "versiculo": 21
+        },
+        {
+          "texto": "Gal. 3:13",
+          "livro": "Gl",
+          "capitulo": 3,
+          "versiculo": 13
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0032",
+      "referencia": "2:15",
+      "capitulo": 2,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "2:15",
+      "pagina_original": 1559,
+      "remissoes": [],
+      "texto": "colocá-los para abrir vergonha. A imagem é de um general romano conquistando desfilando seus inimigos derrotados e humilhados por trás de seu carro. Uma luta cósmica invisível ocorreu na cruz, eo príncipe deste século foi \"expulso\" (João 12:31 ), \"jogado para a terra\" ( Ap 12:9 ), e \"ligado\" ( Ap. 20:02 , ver também Mateus 12:29. ; Lucas 10:18 ). Através da morte de Jesus para os pecadores, Satanás foi roubado de seu poder para intimidar e controlar as pessoas através da ameaça de morte e separação eterna de Deus ( Ez 18. ; . Rom 5:12 ; 06:23 ; . Hb 2:14 , 15 ). A luta com Satanás e suas legiões não verá a sua conclusão até a volta do Senhor em glória ( 2 Coríntios 4:04. ; . Ef 6:1018 ; . 1 Pedro 5:08 ), mas o poder do diabo está quebrado. Como Lutero cantou: \"Eis o seu castigo é certo.\" Com o solo de suas constantes acusações tirado, os poderes hostis de Satanás perderam sua vantagem para sempre. Consulte \"Demônios\" em Deut. 32:17 .02:16 , 17 Em Colossos, o sábado foi mantido e festivais observado, a fim de aplacar os poderes sobrenaturais ou anjos pensados para dirigir o curso das estrelas, regular o calendário e determinar o destino humano.Isso, diz Paulo, é uma forma de escravidão do qual Cristo veio para libertar os homens e mulheres.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1559,
+        "rotulo_impresso": "2:15"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "João 12:31",
+          "livro": "Jo",
+          "capitulo": 12,
+          "versiculo": 31
+        },
+        {
+          "texto": "Ap 12:9",
+          "livro": "Ap",
+          "capitulo": 12,
+          "versiculo": 9
+        },
+        {
+          "texto": "Ap. 20:02",
+          "livro": "Ap",
+          "capitulo": 20,
+          "versiculo": 2
+        },
+        {
+          "texto": "Mateus 12:29",
+          "livro": "Mt",
+          "capitulo": 12,
+          "versiculo": 29
+        },
+        {
+          "texto": "Lucas 10:18",
+          "livro": "Lc",
+          "capitulo": 10,
+          "versiculo": 18
+        },
+        {
+          "texto": "Rom 5:12",
+          "livro": "Rm",
+          "capitulo": 5,
+          "versiculo": 12
+        },
+        {
+          "texto": "Hb 2:14",
+          "livro": "Hb",
+          "capitulo": 2,
+          "versiculo": 14
+        },
+        {
+          "texto": "2 Coríntios 4:04",
+          "livro": "2Co",
+          "capitulo": 4,
+          "versiculo": 4
+        },
+        {
+          "texto": "1 Pedro 5:08",
+          "livro": "1Pe",
+          "capitulo": 5,
+          "versiculo": 8
+        },
+        {
+          "texto": "Deut. 32:17",
+          "livro": "Dt",
+          "capitulo": 32,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0033",
+      "referencia": "2:18",
+      "capitulo": 2,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "2:18",
+      "pagina_original": 1559,
+      "remissoes": [],
+      "texto": "culto dos anjos. Isto pode ser tomado como referência para práticas encontradas entre alguns místicos judeus, cujo objetivo era participar na adoração angelical diante do trono de Deus e alcançar a oração extática pela ascese e estrita observância da Torá. Neste caso, o \"culto dos anjos\" significaria \"culto junto com os anjos.\" Essa linha de interpretação assume que os falsos mestres realmente praticado uma forma mais ou menos judaísmo ortodoxo e queria adorar a Deus. Mas a aparência dada pelo Colossenses é que a igreja estava sendo tentado a adorar a Deus, mas não espíritos intermediário entre Deus e os seres humanos (Introdução: Dificuldades Interpretativo).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1559,
+        "rotulo_impresso": "2:18"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0034",
+      "referencia": "2:19",
+      "capitulo": 2,
+      "versiculos": [
+        19
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 19
+        }
+      ],
+      "titulo": "2:19",
+      "pagina_original": 1559,
+      "remissoes": [],
+      "texto": "Para buscar o favor de seres angelicais é deixar de honrar a Cristo para que Ele é como a plenitude da divindade (v. 9 ; 1:19 ); e em segundo lugar, para não apreciar a totalidade da redenção que foi conquistado em sua morte e ressurreição (vv. 10-15 ; 1:2022 ). Head ... corpo. Esta linguagem olha para trás em 01:18 , e à frente da maneira como Paulo desenvolve a idéia da vida cristã sob a liderança de Cristo no contexto de filiação na igreja em 3:01-4:06 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1559,
+        "rotulo_impresso": "2:19"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0035",
+      "referencia": "2:20",
+      "capitulo": 2,
+      "versiculos": [
+        20
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 20
+        }
+      ],
+      "titulo": "2:20",
+      "pagina_original": 1560,
+      "remissoes": [],
+      "texto": ". espíritos elementais Ver Introdução: Dificuldades Interpretativo; nota teológica \"Os cristãos no Mundo\" na próxima página.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1560,
+        "rotulo_impresso": "2:20"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0036",
+      "referencia": "2:23",
+      "capitulo": 2,
+      "versiculos": [
+        23
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 23
+        }
+      ],
+      "titulo": "2:23",
+      "pagina_original": 1560,
+      "remissoes": [],
+      "texto": "self-made religião. Deus aceita a adoração oferecidos de acordo com Sua vontade revelada nas Escrituras, não exercícios religiosos feito no ditame da capricho humano presunçoso ( Matt. 15:09 ). A idéia de que Deus deve ser adorado apenas na maneira que Ele instituiu teve uma profunda influência nas igrejas reformadas. de nenhum valor. The Greek deste versículo é muito difícil. Ele, aparentemente, não significa apenas que as disciplinas ascéticas Paulo está opostas são inúteis, mas que são ativamente prejudicial, emocionante o seu próprio tipo de \"satisfação da carne.\" Este é precisamente o que os reformadores-eminentemente Luther-viu-se contra na rituais extrabíblicos que surgiram na igreja medieval.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1560,
+        "rotulo_impresso": "2:23"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt. 15:09",
+          "livro": "Mt",
+          "capitulo": 15,
+          "versiculo": 9
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0037",
+      "referencia": "3:1-4:6",
+      "capitulo": 3,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 18
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 19
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 20
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 21
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 22
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 23
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 24
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 25
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "3:1-4:6",
+      "pagina_original": 1561,
+      "remissoes": [],
+      "texto": "O caminho para a maturidade não é o caminho de revelações secretas, ou de disciplinas de auto-punição. Ele consiste em compreender e viver em função da morte do crente e da ressurreição \"com Cristo\" (3:01 ). Os Colossenses tem uma falsa noção da realidade celeste, que, ironicamente, leva-os a esforços infrutíferos no plano terrestre.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1561,
+        "rotulo_impresso": "3:1-4:6"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0038",
+      "referencia": "3:1",
+      "capitulo": 3,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "3:1",
+      "pagina_original": 1561,
+      "remissoes": [],
+      "texto": ". Se, pois, ressuscitastes com Cristo Observe as declarações paralelas de fato nesta secção crentes morreram com Cristo (v. 3 ; 02:11 , 12 , 20 ); eles foram ressuscitados com Ele (v. 1 ; 02:12 , 13 ); eles estão com Cristo no céu (v. 3 ; . Ef 2:06 ); eles vão estar com Ele em Seu retorno (v. 4 ); eles têm \"adiar o velho homem\" (v. 9 ), e \"colocar o novo auto\" (v. 10 ). As instruções de Paulo para o comportamento vir somente após sua descrição da redenção Deus ricamente agraciado com o Seu povo (2:6, 7 nota). A obediência é uma resposta a favor de Deus, e não um meio de ganhar dele. . sentado à direita de Deus A, tema exultante fundamental no Novo Testamento ( Atos 2:33-35 ; 05:31 ; 07:55 , 56 ; . Rom 8:34 ; . Ef 1:20 ; Heb 1. : 3 , 13 ; 08:01 ; 10:12 ; 12:02 ; 1 Pe 3:22. ; Ap 3:21 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1561,
+        "rotulo_impresso": "3:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef 2:06",
+          "livro": "Ef",
+          "capitulo": 2,
+          "versiculo": 6
+        },
+        {
+          "texto": "Atos 2:33",
+          "livro": "At",
+          "capitulo": 2,
+          "versiculo": 33
+        },
+        {
+          "texto": "Rom 8:34",
+          "livro": "Rm",
+          "capitulo": 8,
+          "versiculo": 34
+        },
+        {
+          "texto": "Ef 1:20",
+          "livro": "Ef",
+          "capitulo": 1,
+          "versiculo": 20
+        },
+        {
+          "texto": "Ap 3:21",
+          "livro": "Ap",
+          "capitulo": 3,
+          "versiculo": 21
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0039",
+      "referencia": "3:3",
+      "capitulo": 3,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "3:3",
+      "pagina_original": 1561,
+      "remissoes": [],
+      "texto": "escondida com Cristo em Deus. Alguns entendem que isso significa que a nova vida do cristão não é óbvio para os outros e é \"escondido\" ou oculto nesse sentido. No entanto, a comparação com 2:03 indica que mais está em vista. O crente está inseparavelmente unido a Cristo (João 6:51-58 nota;. Cf Gal 2:20. ). A realidade completa da nova vida ainda não está totalmente revelado, mas deve ser \"escondida com Cristo em Deus\" significa que a nova vida está segura em Cristo. O que Deus tem dado livremente nem homem nem anjo pode tirar ( João 10:29 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1561,
+        "rotulo_impresso": "3:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "João 6:51",
+          "livro": "Jo",
+          "capitulo": 6,
+          "versiculo": 51
+        },
+        {
+          "texto": "Gal 2:20",
+          "livro": "Gl",
+          "capitulo": 2,
+          "versiculo": 20
+        },
+        {
+          "texto": "João 10:29",
+          "livro": "Jo",
+          "capitulo": 10,
+          "versiculo": 29
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0040",
+      "referencia": "3:4",
+      "capitulo": 3,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "3:4",
+      "pagina_original": 1561,
+      "remissoes": [],
+      "texto": "Quando Cristo ... aparece. A esperança do retorno de Cristo é central para a ética desta seção (vv. 5-11 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1561,
+        "rotulo_impresso": "3:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0041",
+      "referencia": "3:5",
+      "capitulo": 3,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "3:5",
+      "pagina_original": 1561,
+      "remissoes": [],
+      "texto": "condenado à morte. A primeira de uma série de imperativos comportamentais que continuam através de 4:06 . Embora Paulo rejeita ascetismo legalista, ele convida os crentes a se tornar, na prática, o que eles são, em princípio: mortos para o pecado e vivos para Deus ( Rom 6:1-14. ). Há uma maneira de viver incompatível com a vida em Cristo, e Paulo chama para uma partida rigorosa de que a vida antiga. No verso 5 , ele enumera cinco vícios; quatro têm a ver com sexo, o quinto é a avareza; no v 8 ele lista mais cinco vices, todos que têm a ver com a raiva e linguagem ultrajante.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1561,
+        "rotulo_impresso": "3:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom 6:1",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0042",
+      "referencia": "3:7",
+      "capitulo": 3,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "3:7",
+      "pagina_original": 1562,
+      "remissoes": [],
+      "texto": "Nestes você também andou uma vez. Ou seja, antes de serem levados \"para o reino do seu Filho amado\" ( 01:13 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1562,
+        "rotulo_impresso": "3:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0043",
+      "referencia": "3:10",
+      "capitulo": 3,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "3:10",
+      "pagina_original": 1562,
+      "remissoes": [],
+      "texto": "novo eu. Em Cristo, segundo Adão de Deus ( 1 Coríntios. 15:20-28 , 45-49 ), a raça humana é reconstituída. Cada um dos atributos Paulo lista em v 12 pode ser atribuída ao caráter de Deus em geral, ou especificamente a Cristo. Isso demonstra como, literalmente, Paulo compreendeu a idéia de crentes assumindo a \"imagem\" de seu Criador. Ver \"A Imagem de Deus\" em Gênesis 01:27 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1562,
+        "rotulo_impresso": "3:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Coríntios. 15:20",
+          "livro": "1Co",
+          "capitulo": 15,
+          "versiculo": 20
+        },
+        {
+          "texto": "Gênesis 01:27",
+          "livro": "Gn",
+          "capitulo": 1,
+          "versiculo": 27
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0044",
+      "referencia": "3:11",
+      "capitulo": 3,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "3:11",
+      "pagina_original": 1562,
+      "remissoes": [],
+      "texto": "Este versículo provavelmente foi escrito com um olho para a exclusividade dos falsos mestres de Colossos. No entanto, a unidade de cross-cultural de todos os que pertencem a Cristo é uma idéia que vem à mente facilmente, de Paulo ( Gl 3:28. ; . 1 Co 7:17-24 ).bárbaro. Aqueles que não falavam grego eram considerados incivilizados pelos gregos. Cita. por reputação, uma classe de escravos incultos retirados de tribos ao redor do Mar Negro. Citas foram satirizado na comédia grega por causa de suas maneiras rudes e discurso, e Josefo chamou de \"pouco melhor do que animais selvagens.\" escravo, livre. No corpo de Cristo, as distinções de posição social são irrelevantes ( 1 Coríntios. 7:17-24 ). Simultaneamente, como instruções separadas de Paulo aos escravos e donos de escravos em 03:22-04:01deixam claro, a unidade em Cristo não implica ou mandato uma uniformidade de função ou capacidade. O que é importante é reconhecer que \"Cristo é tudo em todos.\" Nas igrejas paulinas, diversas posições sociais continuaram a existir e não foram sujeitos a um processo de nivelamento uniforme. Em vez disso, tornam-se oportunidades para expressar o amor de Cristo através de fronteiras sociais tradicionais.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1562,
+        "rotulo_impresso": "3:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gl 3:28",
+          "livro": "Gl",
+          "capitulo": 3,
+          "versiculo": 28
+        },
+        {
+          "texto": "1 Coríntios. 7:17",
+          "livro": "1Co",
+          "capitulo": 7,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0045",
+      "referencia": "3:12-3:14",
+      "capitulo": 3,
+      "versiculos": [
+        12,
+        13,
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "3:12-3:14",
+      "pagina_original": 1562,
+      "remissoes": [],
+      "texto": "Estes versículos descrevem as obrigações que todos os cristãos têm para com o outro; 3:18-4:02 vai se concentrar em oportunidades de serviço dentro dos relacionamentos especificados.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1562,
+        "rotulo_impresso": "3:12-3:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0046",
+      "referencia": "3:12",
+      "capitulo": 3,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "3:12",
+      "pagina_original": 1562,
+      "remissoes": [],
+      "texto": "colocar. Paul prevê crentes assumindo o caráter do próprio Senhor. O \"novo\" do verso 10 não é algo que os crentes devem construir pelo seu próprio poder. As novas identidades tomar forma como eles vêm para conhecer melhor a Cristo, pois Ele é a imagem do Deus invisível e Aquele em quem todos os tesouros da sabedoria e do conhecimento estão ocultos ( 01:15 ; 02:03 ). . como eleitos de Deus, santos e amados Em contraste com medo dos poderes cósmicos Colossenses \", os crentes têm direito a uma noção clara de que Deus garante a sua relação com Ele ( João 6:37 , 44 , 65 ;15:16 ; Ef. 01:04 , 5 ; . Fp 1:06 ). Eles podem saber que eles foram declarados santos na base de uma justiça que não é a sua própria ( Rm 3:21-26. ; . 1 Coríntios 01:02 , 30 ), e que Deus realmente, mesmo apaixonada, ama-los ( João 3:16 ; . Rom 8:32 ; . Gal 2:20 ; Tito 3:04 ; 1 João 4:9 , 10 ). corações compassivos. Uma, de relacionamento emocional cuidado com aqueles cujas vidas estão feridos e quebrados ( Matt 09:36. ; 14:14 ; . Rom 12:01 ). . bondade prontidão para fazer o bem, mesmo quando podem ser imerecido ( Rm 2:04. ; Tito 3:04 ). . humildade A postura de humildade e servidão ( Marcos 10:45 ; . Fp 2:1-11 ). . mansidão Ou, \"gentileza\" em oferecer ajuda, uma abordagem não-coercitiva de promover a mudança na vida dos outros ( Matt 11:29. ; . 2 Coríntios 10:01 ; . Gal 6:01 ; . 2 Tm 2:25 ) . . paciência vontade de assumir a visão de longo prazo em face da fragilidade humana ( Rom 2:04. ; . 1 Tm 1:16 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1562,
+        "rotulo_impresso": "3:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "João 6:37",
+          "livro": "Jo",
+          "capitulo": 6,
+          "versiculo": 37
+        },
+        {
+          "texto": "Ef. 01:04",
+          "livro": "Ef",
+          "capitulo": 1,
+          "versiculo": 4
+        },
+        {
+          "texto": "Fp 1:06",
+          "livro": "Fp",
+          "capitulo": 1,
+          "versiculo": 6
+        },
+        {
+          "texto": "Rm 3:21",
+          "livro": "Rm",
+          "capitulo": 3,
+          "versiculo": 21
+        },
+        {
+          "texto": "1 Coríntios 01:02",
+          "livro": "1Co",
+          "capitulo": 1,
+          "versiculo": 2
+        },
+        {
+          "texto": "João 3:16",
+          "livro": "Jo",
+          "capitulo": 3,
+          "versiculo": 16
+        },
+        {
+          "texto": "Rom 8:32",
+          "livro": "Rm",
+          "capitulo": 8,
+          "versiculo": 32
+        },
+        {
+          "texto": "Gal 2:20",
+          "livro": "Gl",
+          "capitulo": 2,
+          "versiculo": 20
+        },
+        {
+          "texto": "Tito 3:04",
+          "livro": "Tt",
+          "capitulo": 3,
+          "versiculo": 4
+        },
+        {
+          "texto": "1 João 4:9",
+          "livro": "1Jo",
+          "capitulo": 4,
+          "versiculo": 9
+        },
+        {
+          "texto": "Matt 09:36",
+          "livro": "Mt",
+          "capitulo": 9,
+          "versiculo": 36
+        },
+        {
+          "texto": "Rom 12:01",
+          "livro": "Rm",
+          "capitulo": 12,
+          "versiculo": 1
+        },
+        {
+          "texto": "Rm 2:04",
+          "livro": "Rm",
+          "capitulo": 2,
+          "versiculo": 4
+        },
+        {
+          "texto": "Tito 3:04",
+          "livro": "Tt",
+          "capitulo": 3,
+          "versiculo": 4
+        },
+        {
+          "texto": "Marcos 10:45",
+          "livro": "Mc",
+          "capitulo": 10,
+          "versiculo": 45
+        },
+        {
+          "texto": "Fp 2:1",
+          "livro": "Fp",
+          "capitulo": 2,
+          "versiculo": 1
+        },
+        {
+          "texto": "Matt 11:29",
+          "livro": "Mt",
+          "capitulo": 11,
+          "versiculo": 29
+        },
+        {
+          "texto": "2 Coríntios 10:01",
+          "livro": "2Co",
+          "capitulo": 10,
+          "versiculo": 1
+        },
+        {
+          "texto": "Gal 6:01",
+          "livro": "Gl",
+          "capitulo": 6,
+          "versiculo": 1
+        },
+        {
+          "texto": "Rom 2:04",
+          "livro": "Rm",
+          "capitulo": 2,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0047",
+      "referencia": "3:13-3:14",
+      "capitulo": 3,
+      "versiculos": [
+        13,
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "3:13-3:14",
+      "pagina_original": 1563,
+      "remissoes": [],
+      "texto": "Ver Ef. 04:32-05:02 , onde Paulo fundamenta a tolerância cristã, perdão e amor explicitamente no exemplo fornecido pelo padrão redentor da obra de Cristo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1563,
+        "rotulo_impresso": "3:13-3:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef. 04:32",
+          "livro": "Ef",
+          "capitulo": 4,
+          "versiculo": 32
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0048",
+      "referencia": "3:15",
+      "capitulo": 3,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "3:15",
+      "pagina_original": 1563,
+      "remissoes": [],
+      "texto": "a paz de Cristo. Na sua prática de amor, perdão e graça, a comunidade cristã é ser uma vitrine da reconciliação e da paz Cristo trouxe entre o céu ea terra ( 1:2022 ; 02:14 , 15 ), e dentro de uma humanidade fraturada (vv. 11 , 13 ). Muitos manuscritos ler \"a paz de Deus\" neste versículo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1563,
+        "rotulo_impresso": "3:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0049",
+      "referencia": "3:16",
+      "capitulo": 3,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "3:16",
+      "pagina_original": 1563,
+      "remissoes": [
+        "genebra-artigo-cl-002"
+      ],
+      "texto": "habite em vós abundantemente. Porque o crente está unido com Cristo (03:03 nota), não só a \"palavra de Cristo\", mas o próprio Cristo vive nos corações dos fiéis ( Gl 2:20. ; Ef. 03:17 ;. cf . Rom 08:09 ). Com sabedoria presente de Deus desta forma ( 3:03 ., cf . 1 Coríntios 01:30 ), as exigências éticas do amor cristão pode ser vivida em todas as partes da vida, incluindo as responsabilidades diárias que são revisados em 03:18 - 4:06 ). ensinar e admoestar. A primeira metade deste versículo é que lembra muito 01:28 . No ministério do Colossenses um ao outro, a palavra de Cristo vai ser tão eficaz quanto a presença do próprio apóstolo. salmos, hinos e cânticos espirituais. Na tradução grega do Antigo Testamento, os três nomes usados nesta frase muitas vezes são sinônimos. Não é provável que em Colossenses que designar três tipos diferentes de música ( Ef. 5:19 ). Veja nota teológica \"Música na Igreja\" na próxima página.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1563,
+        "rotulo_impresso": "3:16"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gl 2:20",
+          "livro": "Gl",
+          "capitulo": 2,
+          "versiculo": 20
+        },
+        {
+          "texto": "Ef. 03:17",
+          "livro": "Ef",
+          "capitulo": 3,
+          "versiculo": 17
+        },
+        {
+          "texto": "Rom 08:09",
+          "livro": "Rm",
+          "capitulo": 8,
+          "versiculo": 9
+        },
+        {
+          "texto": "1 Coríntios 01:30",
+          "livro": "1Co",
+          "capitulo": 1,
+          "versiculo": 30
+        },
+        {
+          "texto": "Ef. 5:19",
+          "livro": "Ef",
+          "capitulo": 5,
+          "versiculo": 19
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0050",
+      "referencia": "3:17",
+      "capitulo": 3,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "3:17",
+      "pagina_original": 1563,
+      "remissoes": [],
+      "texto": "fazer tudo em nome do Senhor Jesus. Consulte \"Padrão de Deus para o Culto\" no 1 Cr.. 16:29 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1563,
+        "rotulo_impresso": "3:17"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0051",
+      "referencia": "3:18-3:19",
+      "capitulo": 3,
+      "versiculos": [
+        18,
+        19
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 18
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 19
+        }
+      ],
+      "titulo": "3:18-3:19",
+      "pagina_original": 1563,
+      "remissoes": [],
+      "texto": "Ver nota Ef. 5:22-32; \"A família cristã\" em Ef. 05:22 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1563,
+        "rotulo_impresso": "3:18-3:19"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef. 5:22",
+          "livro": "Ef",
+          "capitulo": 5,
+          "versiculo": 22
+        },
+        {
+          "texto": "Ef. 05:22",
+          "livro": "Ef",
+          "capitulo": 5,
+          "versiculo": 22
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0052",
+      "referencia": "3:20-3:21",
+      "capitulo": 3,
+      "versiculos": [
+        20,
+        21
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 20
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 21
+        }
+      ],
+      "titulo": "3:20-3:21",
+      "pagina_original": 1563,
+      "remissoes": [],
+      "texto": "Consultar as notas Ef. 6:1-3, 4.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1563,
+        "rotulo_impresso": "3:20-3:21"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef. 6:1",
+          "livro": "Ef",
+          "capitulo": 6,
+          "versiculo": 1
+        }
+      ],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      }
+    },
+    {
+      "id": "gen-cl-0053",
+      "referencia": "3:22-4:1",
+      "capitulo": 3,
+      "versiculos": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 22
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 23
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 24
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 25
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "3:22-4:1",
+      "pagina_original": 1563,
+      "remissoes": [],
+      "texto": "Este tratamento de escravos e livres em Colossenses está provavelmente relacionado com o assunto da carta a Filemon. Onésimo era um escravo fugitivo que Paulo estava voltando com uma carta a seu proprietário Filemon. Onésimo estava acompanhando Tíquico com a carta aos Colossenses ( 4:7-9 ), e eles provavelmente estavam levando a carta a Filemon, bem como (Introdução a Filemom).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1563,
+        "rotulo_impresso": "3:22-4:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0054",
+      "referencia": "4:2-4:6",
+      "capitulo": 4,
+      "versiculos": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "4:2-4:6",
+      "pagina_original": 1564,
+      "remissoes": [],
+      "texto": "Duas outras maneiras pelas quais os crentes podem definir suas \"mentes em coisas que são de cima\" ( 03:02 ) estão orando (Efésios 6:18-20 nota) e contar a sua fé com sabedoria e persuasiva para pessoas de fora, de modo que eles podem ser atraídos para a plenitude da vida em Cristo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1564,
+        "rotulo_impresso": "4:2-4:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Efésios 6:18",
+          "livro": "Ef",
+          "capitulo": 6,
+          "versiculo": 18
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0055",
+      "referencia": "4:7-4:17",
+      "capitulo": 4,
+      "versiculos": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "4:7-4:17",
+      "pagina_original": 1564,
+      "remissoes": [],
+      "texto": "A carta termina com um breve olhar sobre a complexa rede e fluido de líderes que amarradas igrejas de Paulo juntos. Alguns dos mesmos nomes ocorrer em Philem. 23 , 24 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1564,
+        "rotulo_impresso": "4:7-4:17"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0056",
+      "referencia": "4:7",
+      "capitulo": 4,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "4:7",
+      "pagina_original": 1564,
+      "remissoes": [],
+      "texto": "Tíquico. A transportadora principal das cartas aos Colossenses, Filemom, e Efésios ( Ef. 6:21 , 22 ). Mencionada pela primeira vez como parte da comitiva de Paulo em Atos 20:04 , Tíquico era da província romana da Ásia (na atual Turquia), e parece ter sido um dos emissários mais confiáveis de Paulo até o final do seu ministério ( 2 Tm 4.: 12 ; Tito 3:12 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1564,
+        "rotulo_impresso": "4:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef. 6:21",
+          "livro": "Ef",
+          "capitulo": 6,
+          "versiculo": 21
+        },
+        {
+          "texto": "Atos 20:04",
+          "livro": "At",
+          "capitulo": 20,
+          "versiculo": 4
+        },
+        {
+          "texto": "Tito 3:12",
+          "livro": "Tt",
+          "capitulo": 3,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0057",
+      "referencia": "4:9",
+      "capitulo": 4,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "4:9",
+      "pagina_original": 1564,
+      "remissoes": [],
+      "texto": "Onésimo. Consulte Introdução a Filemon.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1564,
+        "rotulo_impresso": "4:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0058",
+      "referencia": "4:10",
+      "capitulo": 4,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "4:10",
+      "pagina_original": 1564,
+      "remissoes": [],
+      "texto": "Aristarco. Este judeu de Tessalônica tinha sido publicamente associado com o ministério tumultuoso de Paulo em Éfeso ( Atos 19:29 ). Ele tinha viajado com a companhia de Paulo, através da Grécia ( Atos 20:04 ) e sobre a Jerusalém e Roma ( Atos 27:2 ), onde agora partilhada prisão do apóstolo. . Marcos A fenda que havia surgido mais de uma década antes entre Paulo e os primos Barnabé e João Marcos (autor do Evangelho de Marcos, Atos 13:13 ; 15:37-40 ) tinha curado ( 2 Tm 4:11. ; Philem. 24 ). Menção especial de Paulo de Marcos testifica do poder da obra reconciliadora de Cristo ( 1:20-22 ) e para a paz que está a governar dentro do corpo de Cristo ( 3:15 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1564,
+        "rotulo_impresso": "4:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 19:29",
+          "livro": "At",
+          "capitulo": 19,
+          "versiculo": 29
+        },
+        {
+          "texto": "Atos 20:04",
+          "livro": "At",
+          "capitulo": 20,
+          "versiculo": 4
+        },
+        {
+          "texto": "Atos 27:2",
+          "livro": "At",
+          "capitulo": 27,
+          "versiculo": 2
+        },
+        {
+          "texto": "Atos 13:13",
+          "livro": "At",
+          "capitulo": 13,
+          "versiculo": 13
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0059",
+      "referencia": "4:11",
+      "capitulo": 4,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "4:11",
+      "pagina_original": 1564,
+      "remissoes": [],
+      "texto": "Jesus, que é chamado de Justus. Caso contrário desconhecida.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1564,
+        "rotulo_impresso": "4:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0060",
+      "referencia": "4:12",
+      "capitulo": 4,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "4:12",
+      "pagina_original": 1564,
+      "remissoes": [],
+      "texto": ". Epafras Ver 01:07 ; Introdução: Data e ocasião.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1564,
+        "rotulo_impresso": "4:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0061",
+      "referencia": "4:13",
+      "capitulo": 4,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "4:13",
+      "pagina_original": 1565,
+      "remissoes": [],
+      "texto": ". Hierapolis Ver Introdução: Data e ocasião.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1565,
+        "rotulo_impresso": "4:13"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0062",
+      "referencia": "4:14",
+      "capitulo": 4,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "4:14",
+      "pagina_original": 1565,
+      "remissoes": [],
+      "texto": "Lucas. Este companheiro de viagem de Paulo em Atos estava com Paul sobre o que pode ter sido a véspera de sua morte ( 2 Tm. 4:11 ). Como o autor do Evangelho de Lucas e Atos, ele também era cronista de Paulo. Apesar de sua escrita mostra que ele seja alfabetizado excepcionalmente, a menção da sua profissão não necessariamente marcá-lo como um homem de alta posição social, uma vez que os médicos eram freqüentemente escravos. Demas. Demas abandonou Paulo durante sua segunda prisão em Roma ( 2 Tm. 4:10 ). Ele é mencionado uma outra vez ( 24 Philem. ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1565,
+        "rotulo_impresso": "4:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0063",
+      "referencia": "4:15",
+      "capitulo": 4,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "4:15",
+      "pagina_original": 1565,
+      "remissoes": [],
+      "texto": "Nympha. Alguns manuscritos identificar essa pessoa, que sediou a casa da igreja de Laodicéia, como mulher. Existem várias referências às mulheres (cujo estado civil não é mencionado) como patronos ou anfitriões de igrejas, ou como trabalhadores no ministério ( Atos 12:12 ; 16:13-15 ; . Rom 16:01 , 2 , 6 , 7 , 12 , 13 ; 04:02 Fp. , 3 ; 2 Jo 1 , 5 ). O padrão de relações entre homens e mulheres, em especial maridos e esposas, estabelecidos no 03:18 e paralelos ( 1 Co 14:33-35. ; . Ef 5:22-33 ; . 1 Tim 2:11-15 ) foi que não sejam incompatíveis com a parceria no ministério que existia entre homens e mulheres na igreja primitiva. igreja em sua casa. Não há nenhuma evidência de igrejas que possuem propriedade separada para a adoração até o meio do terceiro século. Até então, as igrejas domésticas eram a norma. Aqueles que exerceu um ministério de hospitalidade por ter igrejas em suas casas eram benfeitores importantes da Igreja primitiva ( Atos 12:12 ; . Rom 16:05 ; 1 Coríntios 16:19. ; . Philem 2 ). Na hotelaria, ver Rom. 12:13 ; 1 Tm. 03:02 ; Tito 1:08 ; Heb. 13:02 ; 1 Ped. 04:09 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1565,
+        "rotulo_impresso": "4:15"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 12:12",
+          "livro": "At",
+          "capitulo": 12,
+          "versiculo": 12
+        },
+        {
+          "texto": "Rom 16:01",
+          "livro": "Rm",
+          "capitulo": 16,
+          "versiculo": 1
+        },
+        {
+          "texto": "Ef 5:22",
+          "livro": "Ef",
+          "capitulo": 5,
+          "versiculo": 22
+        },
+        {
+          "texto": "1 Tim 2:11",
+          "livro": "1Tm",
+          "capitulo": 2,
+          "versiculo": 11
+        },
+        {
+          "texto": "Atos 12:12",
+          "livro": "At",
+          "capitulo": 12,
+          "versiculo": 12
+        },
+        {
+          "texto": "Rom 16:05",
+          "livro": "Rm",
+          "capitulo": 16,
+          "versiculo": 5
+        },
+        {
+          "texto": "1 Coríntios 16:19",
+          "livro": "1Co",
+          "capitulo": 16,
+          "versiculo": 19
+        },
+        {
+          "texto": "Rom. 12:13",
+          "livro": "Rm",
+          "capitulo": 12,
+          "versiculo": 13
+        },
+        {
+          "texto": "Tito 1:08",
+          "livro": "Tt",
+          "capitulo": 1,
+          "versiculo": 8
+        },
+        {
+          "texto": "Heb. 13:02",
+          "livro": "Hb",
+          "capitulo": 13,
+          "versiculo": 2
+        },
+        {
+          "texto": "1 Ped. 04:09",
+          "livro": "1Pe",
+          "capitulo": 4,
+          "versiculo": 9
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0064",
+      "referencia": "4:16",
+      "capitulo": 4,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "4:16",
+      "pagina_original": 1565,
+      "remissoes": [],
+      "texto": ". carta de Laodicéia Alguns sugerem que Paulo está se referindo à carta aos Efésios, que em alguns manuscritos antigos não tem um destino, e que pode ter saído como uma carta circular (Introdução aos Efésios: Data e ocasião). Desde Tíquico é o portador de Efésios também ( Ef. 6:21 , 22 ), a conclusão de que as cartas de Éfeso e Laodicéia eram uma ea mesma implicaria que Colossenses e Efésios foram escritos mais ou menos na mesma época, e que viajou Tíquico primeiro a Laodicéia e depois para Colossos. No entanto, ele pode ser mais natural supor, com base no estilo mais reflexivo de Efésios, que foi escrito algum tempo depois de Colossenses, e que Tíquico trouxe a carta aos Efésios em volta para as igrejas em uma viagem posterior (se, de fato, era uma carta circular). A melhor proposta para a identidade da carta de Laodicéia é que foi uma carta separada, que não sobreviveu.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1565,
+        "rotulo_impresso": "4:16"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef. 6:21",
+          "livro": "Ef",
+          "capitulo": 6,
+          "versiculo": 21
+        }
+      ]
+    },
+    {
+      "id": "gen-cl-0065",
+      "referencia": "4:17",
+      "capitulo": 4,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "4:17",
+      "pagina_original": 1565,
+      "remissoes": [],
+      "texto": "Arquipo. Se Filemon foi anfitrião da igreja casa em Colossos, que tinha visto o incidente Onésimo, este versículo pode muito bem sugerir que Arquipo era seu líder espiritual.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1565,
+        "rotulo_impresso": "4:17"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-cl-0066",
+      "referencia": "4:18",
+      "capitulo": 4,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "4:18",
+      "pagina_original": 1565,
+      "remissoes": [],
+      "texto": "com a minha própria mão. prática geral de Paulo era para ditar suas cartas, mas para escrever as frases finais si mesmo. Estas secções finais que variam, dependendo das circunstâncias. Às vezes, eles incluem saudações pessoais para fortalecer o vínculo entre ele, seus trabalhadores e suas igrejas (vv. 7-17 ; . Rom 16 ); às vezes eles incluem um resumo do conteúdo da carta (por exemplo, Gal 6:11-17. ); e às vezes eles tinham uma assinatura que garante a autenticidade da carta ( 1 Coríntios 16:21. ; . Philem 19 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1565,
+        "rotulo_impresso": "4:18"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gal 6:11",
+          "livro": "Gl",
+          "capitulo": 6,
+          "versiculo": 11
+        },
+        {
+          "texto": "1 Coríntios 16:21",
+          "livro": "1Co",
+          "capitulo": 16,
+          "versiculo": 21
+        }
+      ]
+    }
+  ],
+  "artigos": [
+    {
+      "id": "genebra-artigo-cl-002",
+      "titulo": "Música na Igreja",
+      "pagina_original": 1563,
+      "paragrafos": [
+        "S ome ramos da fé reformada, ansiosos para proteger a igreja da adição de tradição humana, impressionado com a continuidade entre Israel ea Igreja, e percebendo que os termos \"salmos\", \"hinos\" e \"músicas\" são usados em o Livro dos Salmos, acreditam que Paul previu apenas o canto dos salmos do Velho Testamento no culto público. Esta restrição parece, no entanto, perder o seu ponto. Ele acumula os termos para destacar a ampla gama de expressão musical que o louvor agradecido e sincero de Deus chama do corpo de Cristo. A palavra \"salmos\" refere-se, pelo menos, para o uso de Saltério do Antigo Testamento ( Lucas 20:42 ; 24:44 ; Atos 1:20 ; 13:33 ), mas também pode referir-se a composições novas para o culto ( 1 Cor 14. : 26 ). A palavra \"espiritual\" (Grego pneumatikos ) qualifica os potencialmente secular prazo \"canções\" como sendo ensinado ou guiados pelo Espírito (cf. 1 Cor 2:06;. 15:44, 45 notas). A obra redentora de Cristo trouxe uma onda de hinos de louvor do seu povo, muitas vezes padronizados após as canções do Antigo Testamento (por exemplo, Lucas 1:4653 , 67-79 ; 02:14 , 29-32 ). Paul pessoalmente empregada música dentro de seu próprio culto ( Atos 16:25 ), e ele tem sido observado que as cartas contêm porções de hinos cristãos ( Ef 5:14. ; . Fp 2:6-11 ; Colossenses 1:15 -20 ; 1 Tm 3:16. e notas).Canções cristãs de louvor aparecem também ser a base João 1:1-14 ; Heb. 01:03 ; 1 Ped. 1:1821 ; 2:21-25 ; 3:18-22 . As \"novas músicas\" do livro do Apocalipse são eles próprios um estudo na vibração da adoração cristã primitiva ( Ap. 04:08 , 11 ; 05:09 , 10 , 12 , 13 , 07:10 , 12 ; 11:15 , 17 , 18 ; 12:10-12 ; 15:03 , 4 ; 19:18 ; 21:03 , 4 )."
+      ]
+    }
+  ],
+  "remissoes": []
+}

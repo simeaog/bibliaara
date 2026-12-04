@@ -1,0 +1,2486 @@
+{
+  "schema": "notas-genebra-v1",
+  "livro": "1Pe",
+  "titulo": "1 Pedro",
+  "fonte": {
+    "titulo": "Bíblia de Estudo de Genebra",
+    "arquivo": "biblia-de-estudo-genebra.pdf",
+    "paginas_pdf": [
+      1665,
+      1678
+    ],
+    "observacao": "Texto transcrito do PDF fornecido; inconsistências linguísticas da fonte não foram corrigidas por suposição."
+  },
+  "estado_editorial": "revisao_estrutural_lote_2_com_pendencias",
+  "notas": [
+    {
+      "id": "gen-1pe-0001",
+      "referencia": "1:1",
+      "capitulo": 1,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "1:1",
+      "pagina_original": 1665,
+      "remissoes": [],
+      "texto": ". Pedro O nome (que significa \"rocha\") foi dada por Jesus ( Mateus 16:18. ; João 1:42 ), antecipando o papel do discípulo na igreja primitiva. Seu nome dado em hebraico foi, provavelmente, \"Simeão\", ou \"Simon\" em grego. \"Cefas\" ( João 01:42 ; . 1 Co 1:12 ) é a transliteração da palavra aramaica para \"rock\".apóstolo. Ver nota 2 Coríntios. 01:01. eleitos. Pedro lembra a seus leitores de sua posição privilegiada e segura como os objetos da soberana, gracioso, escolha eterna de Deus para o seu povo em e através de Jesus Cristo ( 02:09 , 10 ). exilados. Esta palavra (visto novamente em 2:11 ) enfatiza o carácter temporário da estada de um estrangeiro em um lugar. Como exilados, os cristãos vivem no mundo, mas a sua verdadeira pátria está nos céus ( Fp 3:20. ; . Hebreus 11:13-16 ) e sua esperança está ancorada lá. a dispersão. Esta palavra (do grego diáspora ) foi um termo técnico entre os judeus de língua grega para os judeus que viviam fora da Palestina ( João 7:35 ). Aqui ele é provavelmente usada figurativamente para descrever os cristãos como pessoas que estão longe de sua verdadeira pátria. Pontus. Apesar 1 Pedro tem o caráter de uma carta geral (como Tiago, 2 Pedro, 1 João, Judas), ela difere das outras Epístolas gerais na medida em que especifica as áreas em que os leitores viveram.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1665,
+        "rotulo_impresso": "1:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Mateus 16:18",
+          "livro": "Mt",
+          "capitulo": 16,
+          "versiculo": 18
+        },
+        {
+          "texto": "João 1:42",
+          "livro": "Jo",
+          "capitulo": 1,
+          "versiculo": 42
+        },
+        {
+          "texto": "João 01:42",
+          "livro": "Jo",
+          "capitulo": 1,
+          "versiculo": 42
+        },
+        {
+          "texto": "2 Coríntios. 01:01",
+          "livro": "2Co",
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "texto": "Fp 3:20",
+          "livro": "Fp",
+          "capitulo": 3,
+          "versiculo": 20
+        },
+        {
+          "texto": "Hebreus 11:13",
+          "livro": "Hb",
+          "capitulo": 11,
+          "versiculo": 13
+        },
+        {
+          "texto": "João 7:35",
+          "livro": "Jo",
+          "capitulo": 7,
+          "versiculo": 35
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0003",
+      "referencia": "1:3",
+      "capitulo": 1,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "1:3",
+      "pagina_original": 1666,
+      "remissoes": [],
+      "texto": "De acordo com a sua grande misericórdia. Isso enfatiza que a salvação é inteiramente baseado em iniciativa amorosa de Deus. . nos fez nascer de novo Embora o verbo usado aqui e em 1:23 ocorre em nenhum outro lugar no Novo Testamento, o pensamento é encontrado com freqüência ( João 1:12 , 13 ; 3:3-8 ; Tito 3:5 ; Tiago 1:18 ). . esperança viva A palavra chave nesta epístola é \"esperança\" ( 01:13 , 21 ; 03:15 ). Na Bíblia, a esperança não é a incerteza ou a ilusão, mas uma expectativa confiante de bênçãos futuras com base em fatos e promessas. \"Viver\" indica o caráter eterno e permanente desta esperança.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1666,
+        "rotulo_impresso": "1:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "João 1:12",
+          "livro": "Jo",
+          "capitulo": 1,
+          "versiculo": 12
+        },
+        {
+          "texto": "Tito 3:5",
+          "livro": "Tt",
+          "capitulo": 3,
+          "versiculo": 5
+        },
+        {
+          "texto": "Tiago 1:18",
+          "livro": "Tg",
+          "capitulo": 1,
+          "versiculo": 18
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0004",
+      "referencia": "1:4",
+      "capitulo": 1,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "1:4",
+      "pagina_original": 1666,
+      "remissoes": [],
+      "texto": "herança. Como filhos de Deus pelo novo nascimento, os cristãos são herdeiros de Deus e co-herdeiros com Cristo ( Rom. 8:16 , 17 ). Sua herança é chamado de \"salvação\" (v. 5 ; . Heb 1:14 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1666,
+        "rotulo_impresso": "1:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 8:16",
+          "livro": "Rm",
+          "capitulo": 8,
+          "versiculo": 16
+        },
+        {
+          "texto": "Heb 1:14",
+          "livro": "Hb",
+          "capitulo": 1,
+          "versiculo": 14
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0005",
+      "referencia": "1:5",
+      "capitulo": 1,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "1:5",
+      "pagina_original": 1666,
+      "remissoes": [],
+      "texto": "que pelo poder de Deus sois guardados, mediante a fé. Este versículo enfatiza tanto a prioridade da graça divina e da importância da ação humana que resulta da graça. A fé é o dom de Deus, mas os crentes ainda são responsáveis por exercer a fé, ou a confiança inabalável, em batalha espiritual ( 5:08 , 9 ; . Ef 6:16 ; . Fp 2:12 , 13 ). A força da proteção de Deus é transmitida por meio de um termo militar, aqui traduzida como \"guardado\", significando defesa vigilante de uma fortaleza. . salvação Aqui, a palavra significa libertação futura completa e final do pecado e pleno gozo da glória eterna (v. 9 ; 04:13 , 14 ; 05:01 , 4 ).pela última vez. retorno de Cristo ea manifestação final do Seu poder e glória.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1666,
+        "rotulo_impresso": "1:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef 6:16",
+          "livro": "Ef",
+          "capitulo": 6,
+          "versiculo": 16
+        },
+        {
+          "texto": "Fp 2:12",
+          "livro": "Fp",
+          "capitulo": 2,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0006",
+      "referencia": "1:6",
+      "capitulo": 1,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "1:6",
+      "pagina_original": 1666,
+      "remissoes": [],
+      "texto": "se necessário. Embora Deus nunca tenta ninguém a pecar ( Tiago 1:13 ), Ele permite ou envia provações quando necessário e na medida certa para o fortalecimento da fé (v. 7 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1666,
+        "rotulo_impresso": "1:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Tiago 1:13",
+          "livro": "Tg",
+          "capitulo": 1,
+          "versiculo": 13
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0007",
+      "referencia": "1:7",
+      "capitulo": 1,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "1:7",
+      "pagina_original": 1666,
+      "remissoes": [],
+      "texto": "Isso explica por que os ensaios podem ser necessárias (v. 6 ; cf. 05:03 Rom. , 4 ; Tiago 1:2-4 ). testado pelo fogo. Enquanto os homens usam o fogo para refinar metais preciosos, de modo que Deus usa os ensaios para distinguir a fé genuína da profissão superficial, e ao mesmo tempo fortalecer a fé ( Jó 23:10 ). Uma carta para os cristãos no Exterior A Primeira Epístola de Pedro é dirigida \"aos peregrinos da Dispersão no Pntus, Galácia, Capadócia, Ásia e Bitínia\". Escrevendo de Roma (indicado pelo nome de código \"Babilônia\" em 1 Ped. 5:13), o autor encoraja-os a ser forte na fé, como eles encontram na fé, como eles encontram perseguições. ser encontrada a resultar em louvor, glória e honra. O objetivo final dos ensaios é a recompensa da glorificação ( 05:01 , 4 ). . na revelação de Jesus Cristo Esta é a segunda vinda (v. 5 ; 04:13 ; 05:01 ; . 1 Coríntios 4:3-5 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1666,
+        "rotulo_impresso": "1:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Tiago 1:2",
+          "livro": "Tg",
+          "capitulo": 1,
+          "versiculo": 2
+        },
+        {
+          "texto": "1 Ped. 5:13",
+          "livro": "1Pe",
+          "capitulo": 5,
+          "versiculo": 13
+        },
+        {
+          "texto": "1 Coríntios 4:3",
+          "livro": "1Co",
+          "capitulo": 4,
+          "versiculo": 3
+        },
+        {
+          "texto": "Jó 23:10",
+          "livro": "Jó",
+          "capitulo": 23,
+          "versiculo": 10
+        }
+      ],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "alias_jo_jo",
+            "original": "Jo",
+            "corrigido": "Jó",
+            "citacao": "Jó 23:10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gen-1pe-0008",
+      "referencia": "1:9",
+      "capitulo": 1,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "1:9",
+      "pagina_original": 1667,
+      "remissoes": [],
+      "texto": "obtenção. crentes já desfrutam de certos elementos essenciais da salvação (por exemplo, de paz e de comunhão com Deus), mas plena posse aguarda o retorno de Cristo (v. 5 ).almas. usado aqui para significar \"eu\" ou \"pessoa\"; comparar o mesmo uso de 3:20 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1667,
+        "rotulo_impresso": "1:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-1pe-0010",
+      "referencia": "1:12",
+      "capitulo": 1,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "1:12",
+      "pagina_original": 1667,
+      "remissoes": [],
+      "texto": "Foi revelado a eles. Pedro não diz como ou quando os profetas soube que eles estavam realmente servindo as gerações futuras. A imagem não pode ser exibida. Talvez o computador não tenha memória suficiente para abrir a imagem ou talvez ela esteja corrompida. Reinicie o computador e abra o arquivo novamente. Se ainda assim aparecer o x vermelho, poderá ser necessário excluir a imagem e inseri-la novamente. coisas ... anunciado. Os sofrimentos e glórias de Cristo (v. 11 ) são o conteúdo do evangelho ( Lucas 24:25-27 , 45-47 ). Os eventos previstos pelos profetas são os eventos cumpridas em Cristo e disse para a igreja pelos mensageiros do evangelho. Espírito Santo enviado do céu. A origem da mensagem do evangelho é Deus. O mesmo Espírito que inspirou os profetas dirigiu os mensageiros do evangelho. O Velho eo Novo Testamentos são uma unidade centrada em Cristo e Sua salvação. anjos anseiam observar. seres celestiais estão intensamente interessados em redenção, mas o seu conhecimento e experiência dela são limitadas. O plano de Deus é dado a conhecer a eles através da Igreja ( Ef. 3:10 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1667,
+        "rotulo_impresso": "1:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Lucas 24:25",
+          "livro": "Lc",
+          "capitulo": 24,
+          "versiculo": 25
+        },
+        {
+          "texto": "Ef. 3:10",
+          "livro": "Ef",
+          "capitulo": 3,
+          "versiculo": 10
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0011",
+      "referencia": "1:13",
+      "capitulo": 1,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "1:13",
+      "pagina_original": 1668,
+      "remissoes": [],
+      "texto": "preparar suas mentes para a ação. , como diríamos, \"apertar o cinto\" ou \"arregaçar as mangas\". Pedro pede-nos para se preparar para vigoroso e sustentado esforço espiritual.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1668,
+        "rotulo_impresso": "1:13"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-1pe-0012",
+      "referencia": "1:15",
+      "capitulo": 1,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "1:15",
+      "pagina_original": 1668,
+      "remissoes": [],
+      "texto": "chamou. iniciativa graciosa de Deus efetivamente nos chama para a vida nova em Cristo. ser santo. Assim como Israel do Antigo Testamento foi separado por Deus das nações vizinhas para ser santo, assim também a igreja deve ser separado do pecado para o serviço de Deus ( 2:09 ; . Lev 19:02 ). Padrão do cristão de e motivação para a santidade é a perfeição moral absoluta do próprio Deus (v. 16 ; . Mateus 5:48 ; . Ef 5:01 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1668,
+        "rotulo_impresso": "1:15"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Mateus 5:48",
+          "livro": "Mt",
+          "capitulo": 5,
+          "versiculo": 48
+        },
+        {
+          "texto": "Ef 5:01",
+          "livro": "Ef",
+          "capitulo": 5,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0013",
+      "referencia": "1:17",
+      "capitulo": 1,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "1:17",
+      "pagina_original": 1668,
+      "remissoes": [],
+      "texto": ". Pai que julga imparcialmente cristãos Apesar de não ser condenado por seus pecados ( 2:24 ; Is 53:4. , 5 ), eles serão julgados por seus atos como cristãos e é recompensado ( Rom 14:10 -. 12 ; . 1 Co 3:12-15 ). A recompensa prometida, no entanto, não é baseada estritamente no mérito; embora seja concedido de acordo com as obras, a recompensa ainda é gracioso. Agostinho chamou de Deus coroando seus próprios dons. com medo. Deus é Pai e Juiz, e os crentes devem aproximar-se dEle com reverência humilde e temor ( Sl. 34:11 ). durante todo o tempo de sua exílio. A palavra grega para \"exílio\", sugere aqueles que vivem em um lugar como estrangeiros unnaturalized e enfatiza estatuto temporário, peregrino do cristão no mundo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1668,
+        "rotulo_impresso": "1:17"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is 53:4",
+          "livro": "Is",
+          "capitulo": 53,
+          "versiculo": 4
+        },
+        {
+          "texto": "Rom 14:10",
+          "livro": "Rm",
+          "capitulo": 14,
+          "versiculo": 10
+        },
+        {
+          "texto": "Sl. 34:11",
+          "livro": "Sl",
+          "capitulo": 34,
+          "versiculo": 11
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0014",
+      "referencia": "1:18",
+      "capitulo": 1,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "1:18",
+      "pagina_original": 1668,
+      "remissoes": [],
+      "texto": "resgatados. Libertado da escravidão do pecado pelo pagamento de um preço ( Rom 8:02. ; . Gl 3:13 ; . Ef 1:07 ). O preço da redenção é o sangue de Cristo (v. 19 ). vã maneira de viver herdada. O vazio e inutilidade de adoração pagã é um tema freqüente dos escritores bíblicos ( Jer 02:05. ; Atos 14:15 ). Embora o Novo Testamento condena certas tradições judaicas que, adicionadas às exigências da lei do Antigo Testamento ( Marcos 7:8-13 ), Pedro aqui parece ter Gentile paganismo em vista ( 01:14 ; 04:03 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1668,
+        "rotulo_impresso": "1:18"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom 8:02",
+          "livro": "Rm",
+          "capitulo": 8,
+          "versiculo": 2
+        },
+        {
+          "texto": "Gl 3:13",
+          "livro": "Gl",
+          "capitulo": 3,
+          "versiculo": 13
+        },
+        {
+          "texto": "Ef 1:07",
+          "livro": "Ef",
+          "capitulo": 1,
+          "versiculo": 7
+        },
+        {
+          "texto": "Jer 02:05",
+          "livro": "Jr",
+          "capitulo": 2,
+          "versiculo": 5
+        },
+        {
+          "texto": "Atos 14:15",
+          "livro": "At",
+          "capitulo": 14,
+          "versiculo": 15
+        },
+        {
+          "texto": "Marcos 7:8",
+          "livro": "Mc",
+          "capitulo": 7,
+          "versiculo": 8
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0015",
+      "referencia": "1:19",
+      "capitulo": 1,
+      "versiculos": [
+        19
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 19
+        }
+      ],
+      "titulo": "1:19",
+      "pagina_original": 1668,
+      "remissoes": [],
+      "texto": ". cordeiro O cordeiro é a partir do sistema sacrificial do Antigo Testamento, especialmente a Páscoa ( Ex 12:03. ; Is 53,7. ; João 1:29 ). sem defeito ou mancha. Para ser aceitável, um sacrifício tinha que ser livre de todo defeito ( Lev. 22:20-25 ). Vida sem pecado de Cristo qualificou-o para morrer pelos pecados dos outros ( Heb 4:15. ; 07:26 , 27 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1668,
+        "rotulo_impresso": "1:19"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex 12:03",
+          "livro": "Ex",
+          "capitulo": 12,
+          "versiculo": 3
+        },
+        {
+          "texto": "João 1:29",
+          "livro": "Jo",
+          "capitulo": 1,
+          "versiculo": 29
+        },
+        {
+          "texto": "Heb 4:15",
+          "livro": "Hb",
+          "capitulo": 4,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0016",
+      "referencia": "1:20",
+      "capitulo": 1,
+      "versiculos": [
+        20
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 20
+        }
+      ],
+      "titulo": "1:20",
+      "pagina_original": 1669,
+      "remissoes": [],
+      "texto": ". antes da fundação do mundo, Cristo foi escolhido como o Redentor dos eleitos na eternidade passada ( João 17:24 ; . Ef 1:04 ). . últimos tempos Inclui todo o período entre a primeira ea segunda vinda de Jesus ( Atos 2:17 ; . Heb 1:02 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1669,
+        "rotulo_impresso": "1:20"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "João 17:24",
+          "livro": "Jo",
+          "capitulo": 17,
+          "versiculo": 24
+        },
+        {
+          "texto": "Ef 1:04",
+          "livro": "Ef",
+          "capitulo": 1,
+          "versiculo": 4
+        },
+        {
+          "texto": "Atos 2:17",
+          "livro": "At",
+          "capitulo": 2,
+          "versiculo": 17
+        },
+        {
+          "texto": "Heb 1:02",
+          "livro": "Hb",
+          "capitulo": 1,
+          "versiculo": 2
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0017",
+      "referencia": "1:21",
+      "capitulo": 1,
+      "versiculos": [
+        21
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 21
+        }
+      ],
+      "titulo": "1:21",
+      "pagina_original": 1669,
+      "remissoes": [],
+      "texto": "por ele credes em Deus. como o mediador entre Deus ea humanidade, Cristo oferece o único acesso a Deus ( João 14:6 ). Em Cristo, o Pai é revelado ( João 1:18 ), e da morte redentora de Cristo abriu o caminho de acesso a Deus ( 03:18 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1669,
+        "rotulo_impresso": "1:21"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "João 14:6",
+          "livro": "Jo",
+          "capitulo": 14,
+          "versiculo": 6
+        },
+        {
+          "texto": "João 1:18",
+          "livro": "Jo",
+          "capitulo": 1,
+          "versiculo": 18
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0018",
+      "referencia": "1:23",
+      "capitulo": 1,
+      "versiculos": [
+        23
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 23
+        }
+      ],
+      "titulo": "1:23",
+      "pagina_original": 1669,
+      "remissoes": [],
+      "texto": "O amor genuíno e duradouro para os outros (v. 22 ) só é possível por causa do amor que Deus tem mostrado primeiro a nós, dando-nos o novo nascimento em Cristo ( João 13:35 ; 1 João 4:7-11 ). . nascer de novo Ver nota 1:3; \"Regeneração: O Novo Nascimento\" em João 3:3 . perecível ... imperecível. Pedro compara e contrasta procriação humana com o poder da Palavra de Deus (que dá vida Lucas 8:11 ). . através da palavra de Deus ... A Palavra de Deus é usado pelo Espírito Santo como um instrumento para trazer os pecadores para o conhecimento da graça de Deus em Jesus Cristo ( Hb 4:12. ; Tiago 1:18 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1669,
+        "rotulo_impresso": "1:23"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "João 13:35",
+          "livro": "Jo",
+          "capitulo": 13,
+          "versiculo": 35
+        },
+        {
+          "texto": "1 João 4:7",
+          "livro": "1Jo",
+          "capitulo": 4,
+          "versiculo": 7
+        },
+        {
+          "texto": "João 3:3",
+          "livro": "Jo",
+          "capitulo": 3,
+          "versiculo": 3
+        },
+        {
+          "texto": "Lucas 8:11",
+          "livro": "Lc",
+          "capitulo": 8,
+          "versiculo": 11
+        },
+        {
+          "texto": "Hb 4:12",
+          "livro": "Hb",
+          "capitulo": 4,
+          "versiculo": 12
+        },
+        {
+          "texto": "Tiago 1:18",
+          "livro": "Tg",
+          "capitulo": 1,
+          "versiculo": 18
+        }
+      ],
+      "links_notas": [
+        {
+          "livro": "1Pe",
+          "capitulo": 1,
+          "versiculo": 3,
+          "origem_textual": "Ver nota 1:3"
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0019",
+      "referencia": "2:2",
+      "capitulo": 2,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "2:2",
+      "pagina_original": 1669,
+      "remissoes": [],
+      "texto": "recém-nascidos. Pedro continua a imagem do novo nascimento ( 01:23 ). Os crentes devem ter o mesmo desejo de alimento espiritual que uma criança saudável tem para o leite de sua mãe. puro ... leite. Embora as igrejas para que Pedro escreve sem dúvida incluiu muitos recémconvertidos, a ênfase neste ponto não é que o ensino deveria ser elementar, como o \"leite\" de 1 Coríntios. 3:1-3 , mas que deve ser pura. Se for fundada sobre a Palavra de Deus, o ensino será puro e nutritivo ( 1:22-25 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1669,
+        "rotulo_impresso": "2:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Coríntios. 3:1",
+          "livro": "1Co",
+          "capitulo": 3,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0020",
+      "referencia": "2:4",
+      "capitulo": 2,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "2:4",
+      "pagina_original": 1669,
+      "remissoes": [],
+      "texto": "vir a ele. \"Vir\" a Cristo inclui o arrependimento inicial e fé, mas o grego tenso implica um desenho contínuo próximo também. pedra viva. Cristo é esta pedra ( 1 Coríntios. 10:04 ). A imagem de \"rock\" e \"pedra\" é comum no Antigo Testamento ( Sl 118:22. ; . Is 08:14 ; 28:16 ) e é aplicado por Jesus a si mesmo ( Mateus 21:42. ). \"Viver\" indica que Cristo é a fonte e doador da vida ( João 1:4 ; . 1 Coríntios 15:45 ). Jesus usa frequentemente imagens tiradas cantaria, um comércio Ele estava intimamente familiarizado com. Carpenters na Antiguidade trabalhou com pedras bem como madeira.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1669,
+        "rotulo_impresso": "2:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Coríntios. 10:04",
+          "livro": "1Co",
+          "capitulo": 10,
+          "versiculo": 4
+        },
+        {
+          "texto": "Sl 118:22",
+          "livro": "Sl",
+          "capitulo": 118,
+          "versiculo": 22
+        },
+        {
+          "texto": "Is 08:14",
+          "livro": "Is",
+          "capitulo": 8,
+          "versiculo": 14
+        },
+        {
+          "texto": "Mateus 21:42",
+          "livro": "Mt",
+          "capitulo": 21,
+          "versiculo": 42
+        },
+        {
+          "texto": "João 1:4",
+          "livro": "Jo",
+          "capitulo": 1,
+          "versiculo": 4
+        },
+        {
+          "texto": "1 Coríntios 15:45",
+          "livro": "1Co",
+          "capitulo": 15,
+          "versiculo": 45
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0022",
+      "referencia": "2:6",
+      "capitulo": 2,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "2:6",
+      "pagina_original": 1670,
+      "remissoes": [],
+      "texto": "pedra angular. A grande pedra colocada para a fundação no local onde duas paredes se unir e de especial importância para a estabilidade de todo o edifício. A igreja está estabelecida sobre os profetas e apóstolos, que são mantidos juntos por pedra angular Cristo ( Ef. 2:20 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1670,
+        "rotulo_impresso": "2:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef. 2:20",
+          "livro": "Ef",
+          "capitulo": 2,
+          "versiculo": 20
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0023",
+      "referencia": "2:7",
+      "capitulo": 2,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "2:7",
+      "pagina_original": 1670,
+      "remissoes": [],
+      "texto": "a pedra angular. Lit. \"A cabeça da esquina.\"",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1670,
+        "rotulo_impresso": "2:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-1pe-0024",
+      "referencia": "2:8",
+      "capitulo": 2,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "2:8",
+      "pagina_original": 1670,
+      "remissoes": [],
+      "texto": "estavam destinados. Este versículo ensina tanto a soberania divina ea responsabilidade humana. As pessoas estão condenadas (\"tropeçar\") porque \"desobedecer\", mas essa desobediência não ocorre sem a vontade soberana de Deus ( Rom. 9:14-24 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1670,
+        "rotulo_impresso": "2:8"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 9:14",
+          "livro": "Rm",
+          "capitulo": 9,
+          "versiculo": 14
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0025",
+      "referencia": "2:9-2:10",
+      "capitulo": 2,
+      "versiculos": [
+        9,
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "2:9-2:10",
+      "pagina_original": 1670,
+      "remissoes": [],
+      "texto": "linguagem de Pedro nestes versos, aplicando-se os termos do Antigo Testamento para Israel para a igreja, afirma a continuidade entre o Israel do Antigo Testamento ea igreja do Novo Testamento, representando-os como um só povo de Deus.02:09 Mas você. Isto marca um forte contraste entre o destino dos descrentes (v. 8 ) eo estado dos eleitos. O tema da escolha soberana de Deus de Cristo e da Igreja é destaque nesta passagem (vv. 6 , 9 ). que você pode proclamar. eleição e vocação do povo de Deus não é só para a salvação, mas para o serviço também. Todos os crentes são chamados a dar testemunho alegre de atos salvíficos de Deus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1670,
+        "rotulo_impresso": "2:9-2:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-1pe-0026",
+      "referencia": "2:10",
+      "capitulo": 2,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "2:10",
+      "pagina_original": 1670,
+      "remissoes": [],
+      "texto": "não um povo, mas agora sois povo de Deus. A palavra grega traduzida como \"povo\" ( laos ) é usado na Septuaginta, a tradução grega do Antigo Testamento, principalmente para Israel. Continuando a aplicar aos textos do Antigo Testamento da Igreja que tratam de Israel, Pedro se baseia na Septuaginta de Hos. 01:06 , 9 , 10 ; e 02:23 . Em seu contexto original, esta é uma profecia sobre o Deus de Israel abraçar depois que Ele tinha rejeitado ela. Pedro, como Paulo ( Rom. 09:25 , 26 ), interpreta a Oséias passagens para incluir a recepção de gentios no povo de Deus. A misericórdia de Deus se estende a judeus e gentios igualmente indignos, e não há continuidade essencial entre Israel do Antigo Testamento ea igreja do Novo Testamento.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1670,
+        "rotulo_impresso": "2:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 09:25",
+          "livro": "Rm",
+          "capitulo": 9,
+          "versiculo": 25
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0027",
+      "referencia": "2:11",
+      "capitulo": 2,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "2:11",
+      "pagina_original": 1670,
+      "remissoes": [],
+      "texto": "paixões da carne. desejos corporais não estão errados em si mesmos, mas são pervertidos por natureza pecaminosa do homem. A expressão inclui não apenas os pecados do corpo, mas outros desejos de nossa natureza decaída ( Gal. 5:19-21 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1670,
+        "rotulo_impresso": "2:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gal. 5:19",
+          "livro": "Gl",
+          "capitulo": 5,
+          "versiculo": 19
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0028",
+      "referencia": "2:12",
+      "capitulo": 2,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "2:12",
+      "pagina_original": 1670,
+      "remissoes": [],
+      "texto": ". falam contra vós outros como malfeitores Entre as acusações contra os cristãos no tempo de Pedro eram deslealdade para com o imperador ( João 19:12 ), a propagação dos costumes ilegais ( Atos 16:20 ,21 ), a difamação dos deuses ( Atos 19: 23-27 ), e troublemaking geral ( Atos 17:6 , 7 ). glorificar a Deus no dia da visitação. \"visitação\" de Deus é o Seu desenho perto ou para julgamento ou misericórdia.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1670,
+        "rotulo_impresso": "2:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "João 19:12",
+          "livro": "Jo",
+          "capitulo": 19,
+          "versiculo": 12
+        },
+        {
+          "texto": "Atos 16:20",
+          "livro": "At",
+          "capitulo": 16,
+          "versiculo": 20
+        },
+        {
+          "texto": "Atos 19: 23",
+          "livro": "At",
+          "capitulo": 19,
+          "versiculo": 23
+        },
+        {
+          "texto": "Atos 17:6",
+          "livro": "At",
+          "capitulo": 17,
+          "versiculo": 6
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0029",
+      "referencia": "2:13",
+      "capitulo": 2,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "2:13",
+      "pagina_original": 1671,
+      "remissoes": [],
+      "texto": "Seja assunto ... a toda instituição humana. Isso introduz o tema da submissão voluntária e obediência àqueles em autoridade desenvolvido em 2:13 - 03:06 . por amor do Senhor. Uma pessoa deve submeter-se a ordenanças, porque isso irá elogiar Cristo aos outros e manter a reprovação do Seu nome. Apresentação para os outros também, em si, é um serviço a Cristo (Colossenses 3:23 , 24 ). o imperador como supremo. principalmente o imperador romano, neste momento Nero ( AD 54-68). O rei é supremo, em relação aos governadores e outros governantes. Embora Pedro não discute a origem da autoridade real (cf. . Rom 13:1-7 ), a Escritura ensina em outro lugar que a submissão é necessária, desde que não implique violação da lei de Deus ( Mateus 22:21. ; Atos 04:19 ; 05:29 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1671,
+        "rotulo_impresso": "2:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Colossenses 3:23",
+          "livro": "Cl",
+          "capitulo": 3,
+          "versiculo": 23
+        },
+        {
+          "texto": "Rom 13:1",
+          "livro": "Rm",
+          "capitulo": 13,
+          "versiculo": 1
+        },
+        {
+          "texto": "Mateus 22:21",
+          "livro": "Mt",
+          "capitulo": 22,
+          "versiculo": 21
+        },
+        {
+          "texto": "Atos 04:19",
+          "livro": "At",
+          "capitulo": 4,
+          "versiculo": 19
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0030",
+      "referencia": "2:16",
+      "capitulo": 2,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "2:16",
+      "pagina_original": 1671,
+      "remissoes": [],
+      "texto": "livre. submissão não significa uma negação da liberdade cristã, mas é o ato de pessoas verdadeiramente livres de Deus. Comportamento cristão pagã ( 02:11 ,12 ) em uma sociedade Christans são exortados a ser ... Porque ... Bons cida 14) dãos (2:13, Homens tolos serão silenciados (2:15) Servos (2:18) obedientes Cristo é o nosso exemplo (2:21) Esposas (3:1) Submisso Alguns maridos incrédulos será vencida por seus exemplos (3:1, 2) Maridos (3:7) atenciosos Suas orações serão ouvidas (3:7) Irmãos e irmãs compassivo (3:8) Eles vão herdar uma bênção (3:9) . ... não como um disfarce para o mal a liberdade cristã não deve ser utilizada como um pretexto para a rebelião ( 1 Co 7:20-24. ) ou uma licença para o pecado ( Gl 5,13. ; . 2 Pedro 2:19 , 20 ). como servos de Deus. liberdade cristã não repousa sobre fuga de serviço, mas em uma mudança de mestres ( Rom. 6:22 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1671,
+        "rotulo_impresso": "2:16"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Pedro 2:19",
+          "livro": "2Pe",
+          "capitulo": 2,
+          "versiculo": 19
+        },
+        {
+          "texto": "Rom. 6:22",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 22
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0031",
+      "referencia": "2:17",
+      "capitulo": 2,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "2:17",
+      "pagina_original": 1672,
+      "remissoes": [],
+      "texto": "Honra a todos. A exortação é tanto a reconhecer o valor de cada pessoa como um portador da imagem de Deus, ou o que é mais provável, neste contexto, a respeitar todos aqueles em posições de autoridade. Temei a Deus. Veja a nota 1.17.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1672,
+        "rotulo_impresso": "2:17"
+      },
+      "citacoes_validadas": [],
+      "links_notas": [
+        {
+          "livro": "1Pe",
+          "capitulo": 1,
+          "versiculo": 17,
+          "origem_textual": "Veja a nota 1.17"
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0032",
+      "referencia": "2:18",
+      "capitulo": 2,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "2:18",
+      "pagina_original": 1672,
+      "remissoes": [],
+      "texto": "servos. A grande maioria desses servos eram escravos e foram tratados como propriedade. Em grande medida, a economia do mundo antigo dependia de escravidão. Como outros escritores do Novo Testamento, Pedro não condena a escravidão, e os escravos são ordenados a obedecer seus mestres. No entanto, o Novo Testamento exige que os escravos ser tratados com respeito e mestres não estão a maltratar seus escravos ( Ef 6:09. ; coronel 04:01 ). Além disso, a igualdade espiritual de escravos e livres na comunidade da igreja é fortemente enfatizada ( Gal 3:28. , cf. 1 Coríntios 12:13. ; Cl 3.11 ), e os escravos são encorajados a procurar a sua liberdade por meios legais ( 1 Coríntios. 7:21-24 ). No final dos anos 1700, quando a escravidão foi atacada, esses ensinamentos ajudaram a minar a instituição da escravidão.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1672,
+        "rotulo_impresso": "2:18"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef 6:09",
+          "livro": "Ef",
+          "capitulo": 6,
+          "versiculo": 9
+        },
+        {
+          "texto": "Gal 3:28",
+          "livro": "Gl",
+          "capitulo": 3,
+          "versiculo": 28
+        },
+        {
+          "texto": "1 Coríntios 12:13",
+          "livro": "1Co",
+          "capitulo": 12,
+          "versiculo": 13
+        },
+        {
+          "texto": "Cl 3.11",
+          "livro": "Cl",
+          "capitulo": 3,
+          "versiculo": 11
+        },
+        {
+          "texto": "1 Coríntios. 7:21",
+          "livro": "1Co",
+          "capitulo": 7,
+          "versiculo": 21
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0033",
+      "referencia": "2:21",
+      "capitulo": 2,
+      "versiculos": [
+        21
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 21
+        }
+      ],
+      "titulo": "2:21",
+      "pagina_original": 1672,
+      "remissoes": [],
+      "texto": "para isso você foi chamado ... deixando-lhe um exemplo. sofrimento faz parte do chamado do cristão ( 2 Tm. 3:12 ) porque foi a primeira parte de Cristo ( João 15:1820 ). Os cristãos estão unidos com Cristo em Seus sofrimentos, bem como a sua ressurreição ( 2 Coríntios 1:05. ; 04:10 ; . Filipenses 3:10 , 11 ), eo exemplo de Cristo fornece um padrão pelo qual os cristãos devem compreender o seu próprio vive.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1672,
+        "rotulo_impresso": "2:21"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Coríntios 1:05",
+          "livro": "2Co",
+          "capitulo": 1,
+          "versiculo": 5
+        },
+        {
+          "texto": "Filipenses 3:10",
+          "livro": "Fp",
+          "capitulo": 3,
+          "versiculo": 10
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0034",
+      "referencia": "2:22",
+      "capitulo": 2,
+      "versiculos": [
+        22
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 22
+        }
+      ],
+      "titulo": "2:22",
+      "pagina_original": 1672,
+      "remissoes": [],
+      "texto": "Veja \"A impecabilidade de Jesus\" em Heb. 04:15 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1672,
+        "rotulo_impresso": "2:22"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Heb. 04:15",
+          "livro": "Hb",
+          "capitulo": 4,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0035",
+      "referencia": "2:24",
+      "capitulo": 2,
+      "versiculos": [
+        24
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 24
+        }
+      ],
+      "titulo": "2:24",
+      "pagina_original": 1672,
+      "remissoes": [],
+      "texto": "os nossos pecados. Veja Is. 53:12 . Cristo é mais do que um exemplo; Ele é o portador de pecados. Como o sacrifício perfeito ( 01:19 ; 02:24 ), Cristo sofreu a maldição do pecado, aceitando a punição nossos pecados mereciam e proporcionando perdão e liberdade. árvore. cruz ( Atos 10:39 ). Este idioma Antigo Testamento enfatiza que Cristo morreu carregando uma maldição ( Dt 21:22-23. ; . Gl 3:13 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1672,
+        "rotulo_impresso": "2:24"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is. 53:12",
+          "livro": "Is",
+          "capitulo": 53,
+          "versiculo": 12
+        },
+        {
+          "texto": "Atos 10:39",
+          "livro": "At",
+          "capitulo": 10,
+          "versiculo": 39
+        },
+        {
+          "texto": "Dt 21:22",
+          "livro": "Dt",
+          "capitulo": 21,
+          "versiculo": 22
+        },
+        {
+          "texto": "Gl 3:13",
+          "livro": "Gl",
+          "capitulo": 3,
+          "versiculo": 13
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0036",
+      "referencia": "2:25",
+      "capitulo": 2,
+      "versiculos": [
+        25
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 25
+        }
+      ],
+      "titulo": "2:25",
+      "pagina_original": 1672,
+      "remissoes": [],
+      "texto": "mas já voltaram. Refere-se a conversão inicial dos leitores para Cristo e sugere o redirecionamento de vida e de novo apego pessoal. Pastor. imagens Familiar Antigo Testamento para o cuidado do Seu povo da aliança de Deus ( Sl 23:01. ; . Ez 34 ; 37:24 ) é aplicada a Cristo ( 5:04 ; João 10:11 ; . Heb 13:20 ; Ap. 7:17 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1672,
+        "rotulo_impresso": "2:25"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Sl 23:01",
+          "livro": "Sl",
+          "capitulo": 23,
+          "versiculo": 1
+        },
+        {
+          "texto": "João 10:11",
+          "livro": "Jo",
+          "capitulo": 10,
+          "versiculo": 11
+        },
+        {
+          "texto": "Heb 13:20",
+          "livro": "Hb",
+          "capitulo": 13,
+          "versiculo": 20
+        },
+        {
+          "texto": "Ap. 7:17",
+          "livro": "Ap",
+          "capitulo": 7,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0037",
+      "referencia": "3:1",
+      "capitulo": 3,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "3:1",
+      "pagina_original": 1672,
+      "remissoes": [],
+      "texto": "Da mesma forma, mulheres, sede sujeitas. A palavra \"também\" remete para o princípio geral da submissão em 2:13 e não se destina a igualar a submissão da esposa ao marido com a de um escravo de um mestre. A palavra \"também\" se repete no versículo 7 , estabelecendo que, assim como a esposa se submete ao marido, assim também o marido deve dar compreensão e honra à esposa (cf. Ef. 5:25 ). A relação entre homens e mulheres envolve tanto a igualdade espiritual (\"herdeiros com você\", v 7 ;. cf . Gal 3:28 ) e alguma diferenciação de papéis e funções no lar e na igreja ( Ef 5:22-33. ; 1 Tm. 2:8-15 ). sem dizer uma palavra. Na antiga cultura romana era esperado a esposa de adotar a religião de seu marido, e algumas das mulheres cristãs nas igrejas da Ásia, aparentemente, tinha cônjuges incrédulos. Pedro exorta essas esposas cristãs não depender de argumento, que pode ser visto como insubordinação pelos maridos já suspeitas. Em vez disso, a capacidade de resposta suave das esposas irá recomendar o evangelho aos seus cônjuges incrédulos. O princípio duradouro envolvidos nesta declaração não é silêncio (v. 15 ), mas uma sensibilidade para as preocupações do marido descrente para que o evangelho pode ser apresentado da melhor forma.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1672,
+        "rotulo_impresso": "3:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef. 5:25",
+          "livro": "Ef",
+          "capitulo": 5,
+          "versiculo": 25
+        },
+        {
+          "texto": "Gal 3:28",
+          "livro": "Gl",
+          "capitulo": 3,
+          "versiculo": 28
+        },
+        {
+          "texto": "Ef 5:22",
+          "livro": "Ef",
+          "capitulo": 5,
+          "versiculo": 22
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0038",
+      "referencia": "3:3",
+      "capitulo": 3,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "3:3",
+      "pagina_original": 1673,
+      "remissoes": [],
+      "texto": "cabelo ... ouro ... roupas. Not a proibição geral de modesto adorno, mas uma advertência contra a preocupação com as aparências externas ( 1 Tm. 2:09 , 10 ). Excesso nesta área é bem atestada na literatura pagã e da arte do primeiro século. O princípio ordenado é modéstia.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1673,
+        "rotulo_impresso": "3:3"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-1pe-0039",
+      "referencia": "3:6",
+      "capitulo": 3,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "3:6",
+      "pagina_original": 1673,
+      "remissoes": [],
+      "texto": "chamá-lo de senhor. Uma expressão oriental convencional de respeito e submissão ( Gênesis 18:12 ). filhos. Ou seja, aqueles que se assemelham a Sarah em sua atitude submissa. fazer o bem. Aqui submissão aos maridos é principalmente em vista (cf. 2:15 ), mas isso provavelmente inclui lealdade contínua a Cristo também. não tenha medo. Ao lidar com maridos incrédulos (v. 1 nota), as esposas cristãs eram para manter seu compromisso com Cristo e, ao mesmo tempo, mostrando deferência apropriada a seus maridos. As dificuldades pode levar a insatisfação e intimidação por parte do marido e, portanto, ao \"medo\" por parte da esposa.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1673,
+        "rotulo_impresso": "3:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 18:12",
+          "livro": "Gn",
+          "capitulo": 18,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0040",
+      "referencia": "3:7",
+      "capitulo": 3,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "3:7",
+      "pagina_original": 1673,
+      "remissoes": [],
+      "texto": "o vaso mais frágil. \"mais fraco\" refere-se a força física, não para a capacidade moral, espiritual ou mental do esposa. A discrepância na força física fornece uma razão para a consideração especial o marido é para mostrar a sua esposa. herdeiros com você da graça da vida. Fellowship na fé acrescenta uma outra razão para mostrar respeito. Aqui Pedro assume que ambos, marido e mulher nesta situação são os cristãos (cf. v 1 ). As mulheres gozam de igualdade espiritual completo com homens ( Gal. 3:28 ). suas orações ... prejudicada. estranhamento dos outros, muitas vezes afeta o nosso relacionamento com Deus ( Matt. 05:23 , 24 ). Em particular, a inobservância a vontade de Deus para o relacionamento conjugal pode atrapalhar nossa relação espiritual com Deus. A importância das relações familiares saudáveis, resulta da comparação tipológica de Cristo e da igreja com o marido ea esposa ( . 05:23 Ef , 24 ), e pela caracterização persistente Novo Testamento da Igreja como família de Deus ( 1:14 - 17 ; . Rom 8:1417 ; 1 Tm 3:14. , 15 ; 05:01 , 2 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1673,
+        "rotulo_impresso": "3:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gal. 3:28",
+          "livro": "Gl",
+          "capitulo": 3,
+          "versiculo": 28
+        },
+        {
+          "texto": "Matt. 05:23",
+          "livro": "Mt",
+          "capitulo": 5,
+          "versiculo": 23
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0041",
+      "referencia": "3:8-3:9",
+      "capitulo": 3,
+      "versiculos": [
+        8,
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "3:8-3:9",
+      "pagina_original": 1673,
+      "remissoes": [],
+      "texto": "Nota o ensino paralelo em Rom. 12:9-21 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1673,
+        "rotulo_impresso": "3:8-3:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 12:9",
+          "livro": "Rm",
+          "capitulo": 12,
+          "versiculo": 9
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0042",
+      "referencia": "3:9",
+      "capitulo": 3,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "3:9",
+      "pagina_original": 1673,
+      "remissoes": [],
+      "texto": "Não retribuam ... bênção. cristãos não devem retaliar em resposta à perseguição, mas ao invés disso são a \"abençoar\" os seus inimigos ( 1 Co 4:12. ;. cf . 1 Tessalonicenses 5:15 ). Essa bênção pode assumir a forma de oração ( Matt. 05:44 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1673,
+        "rotulo_impresso": "3:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Tessalonicenses 5:15",
+          "livro": "1Ts",
+          "capitulo": 5,
+          "versiculo": 15
+        },
+        {
+          "texto": "Matt. 05:44",
+          "livro": "Mt",
+          "capitulo": 5,
+          "versiculo": 44
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0044",
+      "referencia": "3:14",
+      "capitulo": 3,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "3:14",
+      "pagina_original": 1673,
+      "remissoes": [],
+      "texto": "abençoado. Recorda Matt. 5:10-12 . Cristãos que sofrem pela verdade são abençoados por Deus, mesmo que a sua recompensa está atrasado.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1673,
+        "rotulo_impresso": "3:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt. 5:10",
+          "livro": "Mt",
+          "capitulo": 5,
+          "versiculo": 10
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0045",
+      "referencia": "3:15",
+      "capitulo": 3,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "3:15",
+      "pagina_original": 1674,
+      "remissoes": [],
+      "texto": "sempre sendo preparado. Prontidão para confessar Cristo é um aspecto importante da criação santificai a Cristo, como Senhor. defesa. A palavra pode sugerir resposta a perguntas abusivas ou zombeteiros de pessoas hostis. Essa resposta inclui uma explicação sobre os principais pontos do cristianismo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1674,
+        "rotulo_impresso": "3:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-1pe-0046",
+      "referencia": "3:16",
+      "capitulo": 3,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "3:16",
+      "pagina_original": 1674,
+      "remissoes": [],
+      "texto": "insultar seu bom comportamento. pelo seu comportamento cristãos mostram que as acusações contra eles são infundadas ( 02:12 , 15 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1674,
+        "rotulo_impresso": "3:16"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-1pe-0047",
+      "referencia": "3:17",
+      "capitulo": 3,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "3:17",
+      "pagina_original": 1674,
+      "remissoes": [],
+      "texto": "se que deve ser a vontade de Deus. sofrimento injusto é dentro da providência de Deus, e é para o bem de seus filhos e sua própria glória ( 01:06 , 7 ; 04:19 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1674,
+        "rotulo_impresso": "3:17"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-1pe-0048",
+      "referencia": "3:18",
+      "capitulo": 3,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "3:18",
+      "pagina_original": 1674,
+      "remissoes": [],
+      "texto": "uma vez. morte vicária de Cristo é suficiente, e não mais sacrifícios são necessários ( Heb. 09:12 , 26-28). vivificado no espírito. Veja Rom. 01:04 ; 08:11 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1674,
+        "rotulo_impresso": "3:18"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Heb. 09:12",
+          "livro": "Hb",
+          "capitulo": 9,
+          "versiculo": 12
+        },
+        {
+          "texto": "Rom. 01:04",
+          "livro": "Rm",
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0049",
+      "referencia": "3:19",
+      "capitulo": 3,
+      "versiculos": [
+        19
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 19
+        }
+      ],
+      "titulo": "3:19",
+      "pagina_original": 1674,
+      "remissoes": [],
+      "texto": ". proclamou aos espíritos em prisão . Quatro principais interpretações de vv 19 , 20 podem ser mencionadas: (a) Cristo como pré-encarnado e pregando através de Noé ( 2 Pedro 2:05. ) para as pessoas antes do dilúvio ( Gênesis 6-8 ). Noé chamou ao arrependimento, mas eles desobedeceram e agora estão presos. O ponto do argumento de Pedro, então, seria que, como Deus vindicado Noé então, Ele vindicar os cristãos agora. (B) a pregação de Cristo, no curto intervalo entre a Sua morte e ressurreição, durante uma \"descida ao inferno.\" Diz-se que Cristo anunciou Sua vitória aos espíritos dos ímpios contemporâneos de Noé confinados no reino dos mortos. (C) Uma idéia similar é que Cristo proclamou sua vitória aos anjos caídos, muitas vezes identificado com os \"filhos de Deus\" de Gênesis 06:02 , 4 (cf. Jó 1:6 ; 02:01 ), no seu local de confinamento.(D) Cristo proclamando Sua vitória aos anjos caídos depois da Ressurreição, no momento da sua ascensão ao céu. O ponto dos últimos três interpretações é que, assim como Jesus foi justificado, assim também os cristãos será vindicado.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1674,
+        "rotulo_impresso": "3:19"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Pedro 2:05",
+          "livro": "2Pe",
+          "capitulo": 2,
+          "versiculo": 5
+        },
+        {
+          "texto": "Gênesis 06:02",
+          "livro": "Gn",
+          "capitulo": 6,
+          "versiculo": 2
+        },
+        {
+          "texto": "Jó 1:6",
+          "livro": "Jó",
+          "capitulo": 1,
+          "versiculo": 6
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0050",
+      "referencia": "3:21",
+      "capitulo": 3,
+      "versiculos": [
+        21
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 21
+        }
+      ],
+      "titulo": "3:21",
+      "pagina_original": 1674,
+      "remissoes": [],
+      "texto": "Batismo, o que corresponde a isso, agora vos salva. batismo é um sinal e selo da graça de Deus em Jesus Cristo. A declaração surpreendente que o batismo \"poupa\" mostra o quão perto é a relação entre o sinal ea realidade que significa. Salvação física de Noé através das águas do dilúvio prefigurado nas águas do batismo e da salvação que eles significam. O batismo simboliza juízo sobre o pecado na morte de Cristo e, em seguida, também renovação da vida ( Rom. 6:04 ). As enchentes foram julgamento para os ímpios, e ao mesmo tempo a salvação física para o justo, Noé e sua família. não como uma remoção da sujeira do corpo. Lest seus leitores erroneamente atribuem um poder mágico ou mecânica para o sacramento, Pedro afirma que os meios de salvação não é o desempenho do rito externo, mas o que ele simboliza união com Cristo em Sua morte e ressurreição.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1674,
+        "rotulo_impresso": "3:21"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 6:04",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0051",
+      "referencia": "3:22",
+      "capitulo": 3,
+      "versiculos": [
+        22
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 22
+        }
+      ],
+      "titulo": "3:22",
+      "pagina_original": 1674,
+      "remissoes": [],
+      "texto": ". se à direita de Deus o lugar de privilégio supremo e soberania no universo ( Ef 1:20-23. ; . Heb 1:03 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1674,
+        "rotulo_impresso": "3:22"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef 1:20",
+          "livro": "Ef",
+          "capitulo": 1,
+          "versiculo": 20
+        },
+        {
+          "texto": "Heb 1:03",
+          "livro": "Hb",
+          "capitulo": 1,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0052",
+      "referencia": "4:1",
+      "capitulo": 4,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "4:1",
+      "pagina_original": 1674,
+      "remissoes": [],
+      "texto": "já cessou do pecado. Alguns interpretam isso para se referir aos efeitos de construção de caráter de sofrimento. Mas a referência anterior ao batismo ( 3:21 ., cf . Rom 6:1-10 ) indica que Pedro está pensando na união dos fiéis com Cristo em seu sofrimento e morte, uma união particularmente simbolizado pelo batismo ( Rm 6. 4 ). Ainda que Cristo foi sempre impecável ( 02:22 ; 2 Cor 5:21. ; . Heb 4:15 ), Ele, no entanto, totalmente identificado com a humanidade pecadora vindo \"em semelhança da carne do pecado\" ( Rm 8:03. ) e tornando-se sujeito à tentação, sofrimento, e morte ( Marcos 1:12 , 13 ; . Heb 2:10 ; 04:15 ). Cristo \"morreu para o pecado\" ( Rom. 6:10 ) no sentido de que após a Sua morte e ressurreição Ele não estava mais sujeito ao poder do pecado e da morte.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1674,
+        "rotulo_impresso": "4:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom 6:1",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 1
+        },
+        {
+          "texto": "Rm 6. 4",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 4
+        },
+        {
+          "texto": "2 Cor 5:21",
+          "livro": "2Co",
+          "capitulo": 5,
+          "versiculo": 21
+        },
+        {
+          "texto": "Heb 4:15",
+          "livro": "Hb",
+          "capitulo": 4,
+          "versiculo": 15
+        },
+        {
+          "texto": "Rm 8:03",
+          "livro": "Rm",
+          "capitulo": 8,
+          "versiculo": 3
+        },
+        {
+          "texto": "Marcos 1:12",
+          "livro": "Mc",
+          "capitulo": 1,
+          "versiculo": 12
+        },
+        {
+          "texto": "Heb 2:10",
+          "livro": "Hb",
+          "capitulo": 2,
+          "versiculo": 10
+        },
+        {
+          "texto": "Rom. 6:10",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 10
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0054",
+      "referencia": "4:6",
+      "capitulo": 4,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "4:6",
+      "pagina_original": 1675,
+      "remissoes": [],
+      "texto": "Pois este é o porquê. Este versículo segue-se na idéia de um julgamento divino universal apenas declarou, mas o motivo ou a finalidade da pregação não é dado até o final do verso. foi pregado até mesmo para aqueles que estão mortos. Embora alguns conectar essa pregação com 3:19 , 20 , o mais provável é não relacionado. Essas pessoas podem ter sido os cristãos que ouviram Pedro pregar, mas que tinha morrido no momento da carta.julgados na carne. Provavelmente uma referência à morte física dos ouvintes. Embora Cristo triunfou sobre a morte física na Sua morte e ressurreição ( Rom. 06:09 ), toda a extensão do que a vitória ainda não foi manifestado na vida do povo de Deus, ea morte física é uma realidade cristãos ainda enfrentam. No entanto, agora desfrutar de ressurreição espiritual através da união com Cristo, e temos plena certeza de que a vitória de Cristo será estendido para os nossos corpos físicos ( 1 Coríntios 15:25. , 26 ;. cf . Rom 08:11 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1675,
+        "rotulo_impresso": "4:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 06:09",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 9
+        },
+        {
+          "texto": "1 Coríntios 15:25",
+          "livro": "1Co",
+          "capitulo": 15,
+          "versiculo": 25
+        },
+        {
+          "texto": "Rom 08:11",
+          "livro": "Rm",
+          "capitulo": 8,
+          "versiculo": 11
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0055",
+      "referencia": "4:7",
+      "capitulo": 4,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "4:7",
+      "pagina_original": 1675,
+      "remissoes": [],
+      "texto": "está na mão. O \"fim de todas as coisas\" pode referir-se à destruição de Jerusalém, no ANÚNCIO de 70, ou, de forma mais abrangente, para a consumação final do Reino de Cristo no Seu retorno. A chamada para a vigilância é freqüente no Novo Testamento. Todo o período entre a Ressurreição de Cristo e Sua segunda vinda é visto como os \"últimos tempos\" (1:20 nota; Atos 02:17 ; 1 Tm 4:01 nota.).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1675,
+        "rotulo_impresso": "4:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 02:17",
+          "livro": "At",
+          "capitulo": 2,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0056",
+      "referencia": "4:8",
+      "capitulo": 4,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "4:8",
+      "pagina_original": 1675,
+      "remissoes": [],
+      "texto": ". tampas de amor ... pecados Amor mantém nenhum registro dos erros, mas perdoa em resposta ao perdão de Deus ( Pv 10:12. ; . Matt 18:21 , 22 ; . 1 Co 13:4-7 ; Tiago 5:20 ) . Veja o \"amor\" em 1 Coríntios.13:13 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1675,
+        "rotulo_impresso": "4:8"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Pv 10:12",
+          "livro": "Pv",
+          "capitulo": 10,
+          "versiculo": 12
+        },
+        {
+          "texto": "Matt 18:21",
+          "livro": "Mt",
+          "capitulo": 18,
+          "versiculo": 21
+        },
+        {
+          "texto": "Tiago 5:20",
+          "livro": "Tg",
+          "capitulo": 5,
+          "versiculo": 20
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0058",
+      "referencia": "4:10",
+      "capitulo": 4,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "4:10",
+      "pagina_original": 1675,
+      "remissoes": [],
+      "texto": "... cada servir. Veja Rom. 12:3-8 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1675,
+        "rotulo_impresso": "4:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 12:3",
+          "livro": "Rm",
+          "capitulo": 12,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0059",
+      "referencia": "4:13",
+      "capitulo": 4,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "4:13",
+      "pagina_original": 1675,
+      "remissoes": [],
+      "texto": "Mas se alegrar. o mesmo paradoxo de exultação no sofrimento é encontrada em 1:06 , 7 . sofrimentos. share de Cristo os cristãos partes nos sofrimentos de Cristo, não contribuindo para obra consumada de Cristo de expiação do pecado, mas pela experiência maus tratos semelhantes, porque eles são identificados e unidos com Cristo (vv. 14 , 16 ; . Rom 8:17 ; 2 Cor . 01:05 e nota; . Fp 1:29 ; Cl 1:24 e nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1675,
+        "rotulo_impresso": "4:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom 8:17",
+          "livro": "Rm",
+          "capitulo": 8,
+          "versiculo": 17
+        },
+        {
+          "texto": "Fp 1:29",
+          "livro": "Fp",
+          "capitulo": 1,
+          "versiculo": 29
+        },
+        {
+          "texto": "Cl 1:24",
+          "livro": "Cl",
+          "capitulo": 1,
+          "versiculo": 24
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0060",
+      "referencia": "4:17",
+      "capitulo": 4,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "4:17",
+      "pagina_original": 1676,
+      "remissoes": [],
+      "texto": "julgamento ... na casa de Deus. Pedro retorna ao tema da soberania divina sobre o sofrimento do povo de Deus. Este julgamento pode ter o propósito de purificação ( Mal 3:2-4. ; . Heb 12:9-11 ), ou de fortalecimento da fé ( 01:06 , 7 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1676,
+        "rotulo_impresso": "4:17"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Heb 12:9",
+          "livro": "Hb",
+          "capitulo": 12,
+          "versiculo": 9
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0061",
+      "referencia": "4:18",
+      "capitulo": 4,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "4:18",
+      "pagina_original": 1676,
+      "remissoes": [],
+      "texto": "justo dificilmente se salva. Não é que a salvação final é incerto, mas que o caminho para isso é através da disciplina dura (Matt 07:14. ; Atos 14:22 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1676,
+        "rotulo_impresso": "4:18"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt 07:14",
+          "livro": "Mt",
+          "capitulo": 7,
+          "versiculo": 14
+        },
+        {
+          "texto": "Atos 14:22",
+          "livro": "At",
+          "capitulo": 14,
+          "versiculo": 22
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0062",
+      "referencia": "5:1",
+      "capitulo": 5,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "5:1",
+      "pagina_original": 1676,
+      "remissoes": [],
+      "texto": "um velho companheiro. Embora Pedro já mencionou seu escritório como um apóstolo ( 01:01 ), aqui ele enfatiza a sua solidariedade e presbitério compartilhado com os líderes das igrejas da Ásia, de modo a incentivá-los.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1676,
+        "rotulo_impresso": "5:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-1pe-0063",
+      "referencia": "5:2",
+      "capitulo": 5,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "5:2",
+      "pagina_original": 1677,
+      "remissoes": [],
+      "texto": "pastor do rebanho de Deus. Esta frase descreve amplamente as funções de presbíteros. As imagens pastor sugere cuidado, proteção, disciplina e orientação (2:25 nota). Jesus retratado Seu próprio cuidado para a igreja ( João 10:1-18 ) e juros graciosa de Deus nos pecadores ( Lucas 15:3-7 ) como obras de pastoreio. O uso da palavra por Pedro relembra sua própria recomissionamento ( João 21:15-17 ). Veja teológicas nota \"Pastores e Pastoral\". . não para ganho vergonhoso Pedro condena não uma compensação justa, mas o amor do ganho e do abuso de confiança ( 1 Co 9:14. ; . 1 Tm 5:17 , 18 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1677,
+        "rotulo_impresso": "5:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "João 10:1",
+          "livro": "Jo",
+          "capitulo": 10,
+          "versiculo": 1
+        },
+        {
+          "texto": "Lucas 15:3",
+          "livro": "Lc",
+          "capitulo": 15,
+          "versiculo": 3
+        },
+        {
+          "texto": "João 21:15",
+          "livro": "Jo",
+          "capitulo": 21,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0065",
+      "referencia": "5:4",
+      "capitulo": 5,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "5:4",
+      "pagina_original": 1677,
+      "remissoes": [],
+      "texto": "Sumo Pastor. Cristo ( 02:25 ). O título traz a relação de cuidado e trabalho pastoral de Cristo com a de líderes da igreja, que servem como subpastores responsável perante o Supremo Pastor.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1677,
+        "rotulo_impresso": "5:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-1pe-0066",
+      "referencia": "5:5",
+      "capitulo": 5,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "5:5",
+      "pagina_original": 1677,
+      "remissoes": [],
+      "texto": "anciãos. No v 1 a palavra grega é usada no sentido técnico do titular de um escritório da igreja, mas aqui é provavelmente uma referência mais geral para as pessoas mais velhas (cf. 1 Tm 5:01. ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1677,
+        "rotulo_impresso": "5:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-1pe-0067",
+      "referencia": "5:8",
+      "capitulo": 5,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "5:8",
+      "pagina_original": 1677,
+      "remissoes": [],
+      "texto": "adversário, o Diabo. A palavra grega traduzida como \"adversário\" era de uso comum para um oponente em uma ação judicial, e \"diabo\" (grego diabolos ) é a tradução usual do hebraico Satan , que significa \"caluniador\" ou \"acusador \"e também serve como um bom nome para o diabo ( Jó 1:6 ; 03:01 Zech. , 2 ,. cf Ap 12:9 , 10 ). A frase revela a fonte suprema por trás de toda a perseguição. . leão O imaginário é, talvez, emprestado do Livro dos Salmos onde os inimigos do salmista e os ímpios são comparados com leões ( Sl 07:02. ; 10:09 , 10 ). A metáfora transmite a força e destrutividade do diabo e acentua a necessidade de vigilância por parte dos crentes.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1677,
+        "rotulo_impresso": "5:8"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jó 1:6",
+          "livro": "Jó",
+          "capitulo": 1,
+          "versiculo": 6
+        },
+        {
+          "texto": "Ap 12:9",
+          "livro": "Ap",
+          "capitulo": 12,
+          "versiculo": 9
+        },
+        {
+          "texto": "Sl 07:02",
+          "livro": "Sl",
+          "capitulo": 7,
+          "versiculo": 2
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0068",
+      "referencia": "5:10",
+      "capitulo": 5,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "5:10",
+      "pagina_original": 1677,
+      "remissoes": [],
+      "texto": "Deus de toda graça. Deus concede ajuda e força suficiente para cada ocasião e necessidade. chamou para a sua glória eterna. plano eterno de Deus para os crentes vai trazê-los para a glória ( João 17:22-24 ; . Rom 8:28-30 ; 2 Coríntios 4:17. ; . 2 Tm 2:10 ). em Cristo. Todas as bênçãos da graça de Deus nesta vida e na próxima vir através da união do crente com Cristo. Ver nota 2 Coríntios. 05:17.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1677,
+        "rotulo_impresso": "5:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "João 17:22",
+          "livro": "Jo",
+          "capitulo": 17,
+          "versiculo": 22
+        },
+        {
+          "texto": "Rom 8:28",
+          "livro": "Rm",
+          "capitulo": 8,
+          "versiculo": 28
+        },
+        {
+          "texto": "2 Coríntios 4:17",
+          "livro": "2Co",
+          "capitulo": 4,
+          "versiculo": 17
+        },
+        {
+          "texto": "2 Coríntios. 05:17",
+          "livro": "2Co",
+          "capitulo": 5,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0069",
+      "referencia": "5:12",
+      "capitulo": 5,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "5:12",
+      "pagina_original": 1677,
+      "remissoes": [],
+      "texto": "Por Silvano. Provavelmente este é Silas, companheiro de Paulo na segunda viagem missionária ( Atos 15:40 ). Silvano pode simplesmente ter realizado a epístola, ou ele pode ter agido como um secretário, talvez até mesmo ajudando Pedro redigir a carta.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1677,
+        "rotulo_impresso": "5:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 15:40",
+          "livro": "At",
+          "capitulo": 15,
+          "versiculo": 40
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0070",
+      "referencia": "5:13",
+      "capitulo": 5,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "5:13",
+      "pagina_original": 1677,
+      "remissoes": [],
+      "texto": ". Ela ... em Babilônia provavelmente uma referência à igreja em Roma (Introdução: Data e ocasião). . Marcos, meu filho João Marcos ( Atos 12:12 , 25 ; 13:05 , 13 ; 15:37-39 ). De acordo com Papias (c. ANÚNCIO 60-130), Marcos trabalhou em estreita colaboração com Pedro e derivados muita da informação para o Evangelho de Marcos a partir do apóstolo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1677,
+        "rotulo_impresso": "5:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 12:12",
+          "livro": "At",
+          "capitulo": 12,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-1pe-0071",
+      "referencia": "5:14",
+      "capitulo": 5,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "5:14",
+      "pagina_original": 1678,
+      "remissoes": [],
+      "texto": ". beijo de amor O beijo foi e é uma forma comum de saudação no Próximo Oriente ( Matt 26:48. , 49 ; Lucas 15:20 ), correspondendo a aperto de mão de hoje. Para os cristãos, a forma cultural tornou-se um sinal externo de seu amor e de unidade (um \"ósculo santo\", Rom 16:16. ; . 1 Tessalonicenses 5:26 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1678,
+        "rotulo_impresso": "5:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt 26:48",
+          "livro": "Mt",
+          "capitulo": 26,
+          "versiculo": 48
+        },
+        {
+          "texto": "Lucas 15:20",
+          "livro": "Lc",
+          "capitulo": 15,
+          "versiculo": 20
+        },
+        {
+          "texto": "Rom 16:16",
+          "livro": "Rm",
+          "capitulo": 16,
+          "versiculo": 16
+        },
+        {
+          "texto": "1 Tessalonicenses 5:26",
+          "livro": "1Ts",
+          "capitulo": 5,
+          "versiculo": 26
+        }
+      ]
+    }
+  ],
+  "artigos": [],
+  "remissoes": []
+}

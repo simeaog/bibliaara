@@ -1,0 +1,321 @@
+{
+  "schema": "notas-genebra-v1",
+  "livro": "Fm",
+  "titulo": "Filemom",
+  "fonte": {
+    "titulo": "Bíblia de Estudo de Genebra",
+    "arquivo": "biblia-de-estudo-genebra.pdf",
+    "paginas_pdf": [
+      1615,
+      1616
+    ],
+    "observacao": "Texto transcrito do PDF fornecido; inconsistências linguísticas da fonte não foram corrigidas por suposição."
+  },
+  "estado_editorial": "revisao_estrutural_lote_2_com_pendencias",
+  "notas": [
+    {
+      "id": "gen-fm-0001",
+      "referencia": "1",
+      "capitulo": 1,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "1",
+      "pagina_original": 1615,
+      "remissoes": [],
+      "texto": "prisioneiro. Paulo sabe que ele pertence a Cristo, e se ele está na prisão é pela permissão de Cristo ( Fil. 1:07 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1615,
+        "rotulo_impresso": "1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-fm-0002",
+      "referencia": "2",
+      "capitulo": 1,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "2",
+      "pagina_original": 1615,
+      "remissoes": [],
+      "texto": "Áfia ... Arquipo. Estas são provavelmente membros da família de Filemon, uma vez que eles são mencionados, além da igreja. . na sua casa Os primeiros cristãos se reuniam nas casas dos crentes ( 1 Co 16:19. ; Col. 4:15 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1615,
+        "rotulo_impresso": "2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Col. 4:15",
+          "livro": "Cl",
+          "capitulo": 4,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-fm-0003",
+      "referencia": "6",
+      "capitulo": 1,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "6",
+      "pagina_original": 1615,
+      "remissoes": [],
+      "texto": "pode tornar-se eficaz. Paulo vai sugerir um bom trabalho que irá chamar a generosidade de Filemon de forma importante e visível.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1615,
+        "rotulo_impresso": "6"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-fm-0004",
+      "referencia": "7",
+      "capitulo": 1,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "7",
+      "pagina_original": 1615,
+      "remissoes": [],
+      "texto": "corações. A palavra traduzida como \"coração\" é usado também nos vv. 12 e 20 . Ela enfatiza as emoções mais do que a palavra grega comum para \"coração\". Como Amor Works (v. 7 )",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1615,
+        "rotulo_impresso": "7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-fm-0005",
+      "referencia": "9",
+      "capitulo": 1,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "9",
+      "pagina_original": 1616,
+      "remissoes": [],
+      "texto": "um homem velho. Paulo apela para a misericórdia, descrevendo-se como idade e na prisão. Ele faz isso \"por amor\", não para seu próprio bem.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1616,
+        "rotulo_impresso": "9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-fm-0006",
+      "referencia": "10",
+      "capitulo": 1,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "10",
+      "pagina_original": 1616,
+      "remissoes": [],
+      "texto": "meu filho, Onésimo. Onésimo é filho espiritual de Paulo, porque ele se converteu através do ministério de Paulo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1616,
+        "rotulo_impresso": "10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-fm-0007",
+      "referencia": "11",
+      "capitulo": 1,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "11",
+      "pagina_original": 1616,
+      "remissoes": [],
+      "texto": "inúteis ... útil. Paulo faz uma brincadeira com o nome de palavras-Onésimo significa \"útil\" ou \"benéfico\" (nota de texto). O trocadilho suaviza o efeito sobre Filemon de ter que ouvir sobre alguém que o tinha ferido.Onésimo tinha fugido e, provavelmente, tinha sido roubado (v. 18 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1616,
+        "rotulo_impresso": "11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-fm-0008",
+      "referencia": "14",
+      "capitulo": 1,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "14",
+      "pagina_original": 1616,
+      "remissoes": [],
+      "texto": ". de sua própria vontade Em suas cartas Paulo apela mais uma vez ao princípio de que uma ação livre e voluntária é de mais valor do que aquele que é obrigatório ( 1 Co 9:16. , 17 ; . 2 Coríntios 9:07 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1616,
+        "rotulo_impresso": "14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Coríntios 9:07",
+          "livro": "2Co",
+          "capitulo": 9,
+          "versiculo": 7
+        }
+      ]
+    },
+    {
+      "id": "gen-fm-0009",
+      "referencia": "16",
+      "capitulo": 1,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "16",
+      "pagina_original": 1616,
+      "remissoes": [],
+      "texto": "mais do que um escravo. Paulo parece estar perguntando Filemon para definir Onésimo livre. Está implícito que a liberdade comum dos cristãos em Cristo é incompatível com o estado de escravidão, marcada como é por compulsão (v. 14 nota), para não mencionar as cadeias (v. 10 , 13, 14 , ver 1 Pe 2. : 18 notas).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1616,
+        "rotulo_impresso": "16"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-fm-0010",
+      "referencia": "17",
+      "capitulo": 1,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "17",
+      "pagina_original": 1616,
+      "remissoes": [],
+      "texto": "como você iria me receber. Paulo está disposto a jogar sua amizade com Filemom no equilíbrio para se certificar de que Filemon não vai recusar o seu pedido de Onésimo. Oferta de Paulo para pagar dívidas de Onésimo (v. 18 ) é real, mas secundário em comparação.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1616,
+        "rotulo_impresso": "17"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-fm-0011",
+      "referencia": "19",
+      "capitulo": 1,
+      "versiculos": [
+        19
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 19
+        }
+      ],
+      "titulo": "19",
+      "pagina_original": 1616,
+      "remissoes": [],
+      "texto": "até mesmo o seu próprio eu. Isso significa que Filemon, como Onésimo, devido a sua fé cristã para o ministério de Paulo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1616,
+        "rotulo_impresso": "19"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-fm-0012",
+      "referencia": "22",
+      "capitulo": 1,
+      "versiculos": [
+        22
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 22
+        }
+      ],
+      "titulo": "22",
+      "pagina_original": 1616,
+      "remissoes": [],
+      "texto": "quartos de hóspedes. Paulo antecipa a ser liberada, o que aparentemente aconteceu. Se ele chegou a Colossos não é conhecido.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1616,
+        "rotulo_impresso": "22"
+      },
+      "citacoes_validadas": []
+    }
+  ],
+  "artigos": [],
+  "remissoes": []
+}

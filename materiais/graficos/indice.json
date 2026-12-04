@@ -1,0 +1,585 @@
+{
+  "schema": "graficos-proposta-v1",
+  "estado": "nao_ativado",
+  "itens": [
+    {
+      "id": "gn-p29",
+      "livro": "Gn",
+      "pagina_impressa": 29,
+      "pagina_pdf": 19,
+      "arquivo": "materiais/graficos/gn-p29.png",
+      "sha256": "89f38a03a50936670f1c7b4786d039f0b73836477bc708f25e2346675cde28c7",
+      "dimensoes": [
+        964,
+        696
+      ],
+      "fonte": "003 - Gênesis (Gn).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/Gn-p29-tabua-das-nacoes.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "Gn — p. 29",
+      "referencia_contextual": null
+    },
+    {
+      "id": "gn-p34",
+      "livro": "Gn",
+      "pagina_impressa": 34,
+      "pagina_pdf": 24,
+      "arquivo": "materiais/graficos/gn-p34.png",
+      "sha256": "0bee413794d3f3ede49d2cc782fe57372c776f9a815a800ad04d56121739b010",
+      "dimensoes": [
+        720,
+        597
+      ],
+      "fonte": "003 - Gênesis (Gn).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/Gn-p34-migracao-de-abraao.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "Gn — p. 34",
+      "referencia_contextual": null
+    },
+    {
+      "id": "gn-p36",
+      "livro": "Gn",
+      "pagina_impressa": 36,
+      "pagina_pdf": 26,
+      "arquivo": "materiais/graficos/gn-p36.png",
+      "sha256": "d1e4fd78fe631604f36b857ebf16ac71df102c832b097724c85cfcfd0690b777",
+      "dimensoes": [
+        720,
+        600
+      ],
+      "fonte": "003 - Gênesis (Gn).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/Gn-p36-abraao-em-canaa.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "Gn — p. 36",
+      "referencia_contextual": null
+    },
+    {
+      "id": "gn-p66",
+      "livro": "Gn",
+      "pagina_impressa": 66,
+      "pagina_pdf": 56,
+      "arquivo": "materiais/graficos/gn-p66.png",
+      "sha256": "7bdfe224d0754820da35f15e8297c223eeca48452319ba76b397c840d371bc32",
+      "dimensoes": [
+        720,
+        1203
+      ],
+      "fonte": "003 - Gênesis (Gn).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/Gn-p66-viagens-de-jaco.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "Gn — p. 66",
+      "referencia_contextual": null
+    },
+    {
+      "id": "gn-p72",
+      "livro": "Gn",
+      "pagina_impressa": 72,
+      "pagina_pdf": 62,
+      "arquivo": "materiais/graficos/gn-p72.png",
+      "sha256": "a523479bbc7e4e3d7977b6e0140eecab2a207c24b7263b6fd72f7b2b653afac6",
+      "dimensoes": [
+        717,
+        582
+      ],
+      "fonte": "003 - Gênesis (Gn).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/Gn-p72-jornadas-de-jose.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "Gn — p. 72",
+      "referencia_contextual": null
+    },
+    {
+      "id": "ex-p115",
+      "livro": "Ex",
+      "pagina_impressa": 115,
+      "pagina_pdf": 17,
+      "arquivo": "materiais/graficos/ex-p115.png",
+      "sha256": "9c2d147a3da561fc4039e6e5eaa30aa2517ae6879a6f98b54e68edfbab640a15",
+      "dimensoes": [
+        956,
+        1028
+      ],
+      "fonte": "005 - Êxodo (Ex).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/Ex-p115-rota-do-exodo.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "Ex — p. 115",
+      "referencia_contextual": null
+    },
+    {
+      "id": "nm-p227",
+      "livro": "Nm",
+      "pagina_impressa": 227,
+      "pagina_pdf": 27,
+      "arquivo": "materiais/graficos/nm-p227.png",
+      "sha256": "8b596d90ea91c76eab0282940450ed496fb8786f51059a93c4efa60d0a694d5d",
+      "dimensoes": [
+        823,
+        1489
+      ],
+      "fonte": "009 - Números (Nm).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/Nm-mapa-p227.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "Nm — p. 227",
+      "referencia_contextual": "Nm 20",
+      "id_legado": "nm-20-jornada-cades",
+      "arquivo_legado": "materiais/mapas/Nm-20-jornada-a-partir-de-cades-barneia.png"
+    },
+    {
+      "id": "1sm-p434",
+      "livro": "1Sm",
+      "pagina_impressa": 434,
+      "pagina_pdf": 31,
+      "arquivo": "materiais/graficos/1sm-p434.png",
+      "sha256": "dcd2acbfb8aeaf9bc3291422950094e967cb88fa99d1417057aad75f0f0082b4",
+      "dimensoes": [
+        518,
+        749
+      ],
+      "fonte": "020 - 1 Samuel (1Sm).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/1Sm-mapa-davi-foge-de-saul-p434.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "1Sm — p. 434",
+      "referencia_contextual": null
+    },
+    {
+      "id": "2sm-p460",
+      "livro": "2Sm",
+      "pagina_impressa": 460,
+      "pagina_pdf": 8,
+      "arquivo": "materiais/graficos/2sm-p460.png",
+      "sha256": "10ac11a007be86af220f1d48caf44e4b441f15ab294e30037c795c0637e74d65",
+      "dimensoes": [
+        845,
+        732
+      ],
+      "fonte": "022 - 2 Samuel (2Sm).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/2Sm-reconstrucao-jerusalem-davi-p460.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "2Sm — p. 460",
+      "referencia_contextual": null
+    },
+    {
+      "id": "2sm-p465",
+      "livro": "2Sm",
+      "pagina_impressa": 465,
+      "pagina_pdf": 13,
+      "arquivo": "materiais/graficos/2sm-p465.png",
+      "sha256": "85d03a6bf87a83468580908d533de3e2b0d8edd21e41edf34e206bb22fe5ba6c",
+      "dimensoes": [
+        618,
+        1164
+      ],
+      "fonte": "022 - 2 Samuel (2Sm).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/2Sm-guerras-conquista-davi-p465.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "2Sm — p. 465",
+      "referencia_contextual": null
+    },
+    {
+      "id": "2sm-p492",
+      "livro": "2Sm",
+      "pagina_impressa": 492,
+      "pagina_pdf": 40,
+      "arquivo": "materiais/graficos/2sm-p492.png",
+      "sha256": "0bd219017428d90301fe75ccf4c1d5b0d247db6d34ef34cb0fb8b84f39681c5a",
+      "dimensoes": [
+        699,
+        1110
+      ],
+      "fonte": "022 - 2 Samuel (2Sm).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/2Sm-reino-davi-salomao-p492.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "2Sm — p. 492",
+      "referencia_contextual": null
+    },
+    {
+      "id": "1rs-p522",
+      "livro": "1Rs",
+      "pagina_impressa": 522,
+      "pagina_pdf": 24,
+      "arquivo": "materiais/graficos/1rs-p522.png",
+      "sha256": "5777ce100d8d66438b5fc5692bc861eb49950ebadb309b3c77cbf16540f2cf8a",
+      "dimensoes": [
+        792,
+        1384
+      ],
+      "fonte": "024 - 1 Reis (1Rs).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/1Rs-os-reinos-de-israel-e-juda-p522.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "1Rs — p. 522",
+      "referencia_contextual": null
+    },
+    {
+      "id": "1rs-p535",
+      "livro": "1Rs",
+      "pagina_impressa": 535,
+      "pagina_pdf": 37,
+      "arquivo": "materiais/graficos/1rs-p535.png",
+      "sha256": "21fc674cf59b244a822e46280f9438cab9cc3abe98c2700c3f48e77bb21f955c",
+      "dimensoes": [
+        1100,
+        1700
+      ],
+      "fonte": "024 - 1 Reis (1Rs).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/1Rs-elias-e-eliseu-p535.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "1Rs — p. 535",
+      "referencia_contextual": null
+    },
+    {
+      "id": "2rs-p572",
+      "livro": "2Rs",
+      "pagina_impressa": 572,
+      "pagina_pdf": 27,
+      "arquivo": "materiais/graficos/2rs-p572.png",
+      "sha256": "45fc4a120d1f5106c35e15d012a9a015b9e6c1cb0f6847bd18c1b5c7dee60249",
+      "dimensoes": [
+        920,
+        988
+      ],
+      "fonte": "026 - 2 Reis (2Rs).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/2Rs-a-queda-de-samaria-p572.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "2Rs — p. 572",
+      "referencia_contextual": null
+    },
+    {
+      "id": "2rs-p586",
+      "livro": "2Rs",
+      "pagina_impressa": 586,
+      "pagina_pdf": 41,
+      "arquivo": "materiais/graficos/2rs-p586.png",
+      "sha256": "75f2c005f0c0944970121cc78d3b5b32f87868654d5cc9daa6973fb2a4922592",
+      "dimensoes": [
+        1155,
+        1940
+      ],
+      "fonte": "026 - 2 Reis (2Rs).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/2Rs-campanhas-nabucodonosor-p586.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "2Rs — p. 586",
+      "referencia_contextual": null
+    },
+    {
+      "id": "2rs-p588",
+      "livro": "2Rs",
+      "pagina_impressa": 588,
+      "pagina_pdf": 43,
+      "arquivo": "materiais/graficos/2rs-p588.png",
+      "sha256": "978803df4c41f96186cf467373d44ff8933e25d1f4b67bdc5e80ca6a668576fe",
+      "dimensoes": [
+        1205,
+        1225
+      ],
+      "fonte": "026 - 2 Reis (2Rs).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/2Rs-judeus-exilados-babilonia-p588.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "2Rs — p. 588",
+      "referencia_contextual": null
+    },
+    {
+      "id": "mt-p1674",
+      "livro": "Mt",
+      "pagina_impressa": 1674,
+      "pagina_pdf": 3,
+      "arquivo": "materiais/graficos/mt-p1674.png",
+      "sha256": "24f0c42eea8b6890827af892226335cb4c8267208bf2b38eb4af6e27fc9664a4",
+      "dimensoes": [
+        724,
+        599
+      ],
+      "fonte": "087 - Mateus (Mt).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/Mt-p1674-nascimento-infancia.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "Mt — p. 1674",
+      "referencia_contextual": null
+    },
+    {
+      "id": "mt-p1676",
+      "livro": "Mt",
+      "pagina_impressa": 1676,
+      "pagina_pdf": 5,
+      "arquivo": "materiais/graficos/mt-p1676.png",
+      "sha256": "c80bf33941152f7a877d7b918ec437ab6e79fa3f3f103fdc8bc639682941c708",
+      "dimensoes": [
+        717,
+        750
+      ],
+      "fonte": "087 - Mateus (Mt).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/Mt-p1676-galileia.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "Mt — p. 1676",
+      "referencia_contextual": null
+    },
+    {
+      "id": "mc-p1748",
+      "livro": "Mc",
+      "pagina_impressa": 1748,
+      "pagina_pdf": 16,
+      "arquivo": "materiais/graficos/mc-p1748.png",
+      "sha256": "6fab036d68b0e79def100532d32970c9d2a555580b384202f5c23ea9823f32b1",
+      "dimensoes": [
+        766,
+        891
+      ],
+      "fonte": "089 - Marcos (Mc).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/pre-integracao-B64/reconciliacao-04/evidencias/Mc-mapa-p1748.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "Mc — p. 1748",
+      "referencia_contextual": null
+    },
+    {
+      "id": "jo-p1855",
+      "livro": "Jo",
+      "pagina_impressa": 1855,
+      "pagina_pdf": 5,
+      "arquivo": "materiais/graficos/jo-p1855.png",
+      "sha256": "6dfcfd1dad3c53965b9dc946959cf2f9a7bddbebb0b648cdd23240c50e74b6a4",
+      "dimensoes": [
+        735,
+        480
+      ],
+      "fonte": "093 - João (Jo).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/Jo-reconstrucao-jerusalem-p1855.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "Jo — p. 1855",
+      "referencia_contextual": null
+    },
+    {
+      "id": "jo-p1860",
+      "livro": "Jo",
+      "pagina_impressa": 1860,
+      "pagina_pdf": 10,
+      "arquivo": "materiais/graficos/jo-p1860.png",
+      "sha256": "52e32d3173ca6ac65721892c513d5993eb0f5f7570dd556784a6b1af7be0277d",
+      "dimensoes": [
+        645,
+        1002
+      ],
+      "fonte": "093 - João (Jo).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/Jo-viagens-galileia-judeia-p1860.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "Jo — p. 1860",
+      "referencia_contextual": null
+    },
+    {
+      "id": "jo-p1892",
+      "livro": "Jo",
+      "pagina_impressa": 1892,
+      "pagina_pdf": 42,
+      "arquivo": "materiais/graficos/jo-p1892.png",
+      "sha256": "2416882837d2720cbb99dd380c9e152bf26bc8d7ef181746c4706857c1693fc8",
+      "dimensoes": [
+        595,
+        433
+      ],
+      "fonte": "093 - João (Jo).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/pre-integracao-B64/reconciliacao-06/evidencias/Jo-quadro-17-23-p1892-CORRIGIDO.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "Jo — p. 1892",
+      "referencia_contextual": "Jo 17.23"
+    },
+    {
+      "id": "jo-p1893",
+      "livro": "Jo",
+      "pagina_impressa": 1893,
+      "pagina_pdf": 43,
+      "arquivo": "materiais/graficos/jo-p1893.png",
+      "sha256": "e2486cf80f63dac4dde87adf5d9e6db28a38b20384db5639ddd762d9e6e64ead",
+      "dimensoes": [
+        534,
+        807
+      ],
+      "fonte": "093 - João (Jo).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/Jo-mapa-semana-paixao-p1893.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "Jo — p. 1893",
+      "referencia_contextual": null
+    },
+    {
+      "id": "at-p1913",
+      "livro": "At",
+      "pagina_impressa": 1913,
+      "pagina_pdf": 4,
+      "arquivo": "materiais/graficos/at-p1913.png",
+      "sha256": "e455b2084b2aec9c2e58eef867caf14d0b4dcd732d5f942d3f7a83cc29fb7443",
+      "dimensoes": [
+        1464,
+        976
+      ],
+      "fonte": "095 - Atos (At).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/At-p1913-pentecostes-diaspora-judaica.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "At — p. 1913",
+      "referencia_contextual": null
+    },
+    {
+      "id": "at-p1927",
+      "livro": "At",
+      "pagina_impressa": 1927,
+      "pagina_pdf": 18,
+      "arquivo": "materiais/graficos/at-p1927.png",
+      "sha256": "13c1c1690bfb9307cd7e99a6894b0a04255baa459c2d198eca06b74e512e5503",
+      "dimensoes": [
+        1175,
+        1895
+      ],
+      "fonte": "095 - Atos (At).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/At-p1927-expansao-igreja-primitiva-palestina.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "At — p. 1927",
+      "referencia_contextual": null
+    },
+    {
+      "id": "at-p1929",
+      "livro": "At",
+      "pagina_impressa": 1929,
+      "pagina_pdf": 20,
+      "arquivo": "materiais/graficos/at-p1929.png",
+      "sha256": "b81e8964ed5c081196b70a38c88d2343efd49252da79057abd90b238f909582f",
+      "dimensoes": [
+        1210,
+        1790
+      ],
+      "fonte": "095 - Atos (At).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/At-p1929-conversao-paulo-inicio-ministerio.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "At — p. 1929",
+      "referencia_contextual": null
+    },
+    {
+      "id": "at-p1937",
+      "livro": "At",
+      "pagina_impressa": 1937,
+      "pagina_pdf": 28,
+      "arquivo": "materiais/graficos/at-p1937.png",
+      "sha256": "9dd435f92f47377196ef15e8565f9ddafbe6aa498848c61e8045055ad00531c1",
+      "dimensoes": [
+        865,
+        1142
+      ],
+      "fonte": "095 - Atos (At).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/At-p1937-primeira-viagem-missionaria-paulo.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "At — p. 1937",
+      "referencia_contextual": null
+    },
+    {
+      "id": "at-p1944",
+      "livro": "At",
+      "pagina_impressa": 1944,
+      "pagina_pdf": 35,
+      "arquivo": "materiais/graficos/at-p1944.png",
+      "sha256": "5d7482a05edd2463310c7ffe9ef2f5327a665e76d29e29cafa6cd255ccee15d5",
+      "dimensoes": [
+        1004,
+        956
+      ],
+      "fonte": "095 - Atos (At).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/At-p1944-segunda-viagem-missionaria-paulo.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "At — p. 1944",
+      "referencia_contextual": null
+    },
+    {
+      "id": "at-p1950",
+      "livro": "At",
+      "pagina_impressa": 1950,
+      "pagina_pdf": 41,
+      "arquivo": "materiais/graficos/at-p1950.png",
+      "sha256": "721c49a43cb2aa5821324b81605cd1752a309623212d002311ab49173d479cb7",
+      "dimensoes": [
+        996,
+        924
+      ],
+      "fonte": "095 - Atos (At).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/At-p1950-terceira-viagem-missionaria-paulo.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "At — p. 1950",
+      "referencia_contextual": null
+    },
+    {
+      "id": "at-p1966",
+      "livro": "At",
+      "pagina_impressa": 1966,
+      "pagina_pdf": 57,
+      "arquivo": "materiais/graficos/at-p1966.png",
+      "sha256": "1c6ab145941a6c2f0aeb305b4f7bcdc9db6a0f10da9db253a0aea6c3ed1434e3",
+      "dimensoes": [
+        974,
+        725
+      ],
+      "fonte": "095 - Atos (At).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/evidencias/At-p1966-viagem-paulo-roma.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": null,
+      "rotulo_provisorio": "At — p. 1966",
+      "referencia_contextual": null
+    },
+    {
+      "id": "ed-p690",
+      "livro": "Ed",
+      "pagina_impressa": 690,
+      "pagina_pdf": 1,
+      "arquivo": "materiais/graficos/ed-p690.png",
+      "sha256": "6b4371d495440bb6af17236eee260bc740d59f141a40c5abfd98c16eccc815d2",
+      "dimensoes": [
+        468,
+        518
+      ],
+      "fonte": "032 - Esdras (Ed).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/pre-integracao-B64/reconciliacao-07/evidencias/FE-REFORMADA-L08-ED-MAPA-RETORNOS.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": "Os Retornos dos Exilados Judeus para Judá",
+      "rotulo_provisorio": "Ed — p. 690",
+      "referencia_contextual": null
+    },
+    {
+      "id": "et-p738",
+      "livro": "Et",
+      "pagina_impressa": 738,
+      "pagina_pdf": 1,
+      "arquivo": "materiais/graficos/et-p738.png",
+      "sha256": "469ec16afb3f690182a6e8adf163689a98f5a0ea563be469ea786b4f4d16c7c4",
+      "dimensoes": [
+        754,
+        468
+      ],
+      "fonte": "036 - Ester (Et).pdf",
+      "evidencia": "relatorios/revisao-editorial-v1/pre-integracao-B64/reconciliacao-07/evidencias/FE-REFORMADA-L08-ET-MAPA-IMPERIO-PERSA.png",
+      "estado": "proposta_nao_ativada",
+      "titulo_impresso": "O Império Persa",
+      "rotulo_provisorio": "Et — p. 738",
+      "referencia_contextual": null
+    }
+  ],
+  "observacao": "Não é esquema de produção do leitor atual. Rótulos de trabalho não são títulos editoriais confirmados. Exibição e âncoras contextuais exigem homologação; nenhuma alteração no catálogo oficial."
+}

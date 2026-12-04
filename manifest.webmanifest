@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Bíblia de Estudo ARA",
+  "short_name": "Bíblia ARA",
+  "description": "Bíblia de Estudo ARA com notas de Genebra, referências cruzadas, introduções e anexos. Acesso offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf6ed",
+  "theme_color": "#efe6d2",
+  "lang": "pt-BR",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

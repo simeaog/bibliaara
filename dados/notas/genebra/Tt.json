@@ -1,0 +1,1607 @@
+{
+  "schema": "notas-genebra-v1",
+  "livro": "Tt",
+  "titulo": "Tito",
+  "fonte": {
+    "titulo": "Bíblia de Estudo de Genebra",
+    "arquivo": "biblia-de-estudo-genebra.pdf",
+    "paginas_pdf": [
+      1609,
+      1614
+    ],
+    "observacao": "Texto transcrito do PDF fornecido; inconsistências linguísticas da fonte não foram corrigidas por suposição."
+  },
+  "estado_editorial": "revisao_estrutural_lote_2_com_pendencias",
+  "notas": [
+    {
+      "id": "gen-tt-0001",
+      "referencia": "1:1-1:4",
+      "capitulo": 1,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "1:1-1:4",
+      "pagina_original": 1609,
+      "remissoes": [],
+      "texto": "saudação de abertura, incluindo o remetente, destinatário, e bênção.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1609,
+        "rotulo_impresso": "1:1-1:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0002",
+      "referencia": "1:1",
+      "capitulo": 1,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "1:1",
+      "pagina_original": 1609,
+      "remissoes": [],
+      "texto": ". servo de Deus ou \"servo de Deus\", aquele que é propriedade de e que serve a Deus ( Rm 1:01. ; . Fp 1:01 ). apóstolo de Jesus Cristo. Uma enviado como representante oficial de Cristo (1 Tm. 1:01 nota).por causa da fé ... piedade. Os objetivos do apostolado de Paulo. Os eleitos de Deus. Aqueles a quem Deus escolheu para crer em Cristo ( 2 Tm. 2:10 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1609,
+        "rotulo_impresso": "1:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rm 1:01",
+          "livro": "Rm",
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "texto": "Fp 1:01",
+          "livro": "Fp",
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0003",
+      "referencia": "1:2",
+      "capitulo": 1,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "1:2",
+      "pagina_original": 1609,
+      "remissoes": [],
+      "texto": ". na esperança da vida eterna As bênçãos garantidas por Cristo (1 Timóteo 1:1, 16 nota;. 2 Tm 1:01. ). que nunca se encontra. Uma afirmação da confiabilidade completa de Deus ( Num.. 23:19 ). prometeu antes dos tempos eternos. Afirmação da natureza eterna do decreto divino de redenção por meio de Cristo ( 2 Tm. 1:09 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1609,
+        "rotulo_impresso": "1:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Timóteo 1:1",
+          "livro": "1Tm",
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0004",
+      "referencia": "1:3",
+      "capitulo": 1,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "1:3",
+      "pagina_original": 1609,
+      "remissoes": [],
+      "texto": ". Deus, nosso Salvador Como autor do pacto da graça, Deus é Salvador ( 02:10 ; 03:04 ; . 1 Tm 1:01 ; 02:03 ; 04:10 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1609,
+        "rotulo_impresso": "1:3"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0005",
+      "referencia": "1:4",
+      "capitulo": 1,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "1:4",
+      "pagina_original": 1609,
+      "remissoes": [],
+      "texto": "verdadeiro filho. Lit. \"Filho legítimo\" ( 1 Tm. 1:02 ). Isso provavelmente indica que Tito foi um dos convertidos de Paulo. Graça e paz. Ver nota 1 Tm. 01:02. Cristo Jesus, nosso Salvador. Como mediador do pacto da graça, Cristo é Salvador ( 02:13 ; 03:06 ; . 2 Tm 1:10 ). Paulo usa o título de \"Salvador\" indistintamente, tanto para Deus e de Cristo em toda esta carta (v. 3 nota), refletindo, assim, a sua crença na divindade de Cristo ( 2:13 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1609,
+        "rotulo_impresso": "1:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0006",
+      "referencia": "1:5-1:9",
+      "capitulo": 1,
+      "versiculos": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "1:5-1:9",
+      "pagina_original": 1609,
+      "remissoes": [],
+      "texto": "Paul move para dentro do corpo da carta. Sua intenção é instruir Tito a respeito de como agir como representante de Paulo na ilha de Creta (Introdução: Data e ocasião). Ele começa discutindo organização da igreja.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1609,
+        "rotulo_impresso": "1:5-1:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0007",
+      "referencia": "1:5",
+      "capitulo": 1,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "1:5",
+      "pagina_original": 1609,
+      "remissoes": [],
+      "texto": "colocar o que permaneceu em ordem. Enquanto o resto do versículo deixa claro, que ainda faltava era a organização das igrejas recém-formadas. anciãos. Um grupo de indivíduos acusados de cuidados gerais de uma igreja local ( Atos 14:23 ; 20:17 ; . 1 Tm 5:17 ). Como v 7 deixa claro, Paulo usou o termo como sinônimo de \"feitor\". Paulo discute as qualificações para os superintendentes, em termos semelhantes, mas com algumas diferenças, em 1 Tm. 3:2-7 . Paulo pretende nem lista para ser completo, mas simplesmente para indicar as qualidades pessoais de quem serviria como líderes da igreja.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1609,
+        "rotulo_impresso": "1:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 14:23",
+          "livro": "At",
+          "capitulo": 14,
+          "versiculo": 23
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0008",
+      "referencia": "1:6",
+      "capitulo": 1,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "1:6",
+      "pagina_original": 1609,
+      "remissoes": [],
+      "texto": "o marido de uma mulher. Provavelmente uma referência a fidelidade conjugal, (1 Tm. 3:02 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1609,
+        "rotulo_impresso": "1:6"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0009",
+      "referencia": "1:7",
+      "capitulo": 1,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "1:7",
+      "pagina_original": 1609,
+      "remissoes": [],
+      "texto": ". Porque o superintendente mudança ocasional de Paulo de \"mais velho\" para \"supervisor\" mostra que ele entende os dois termos como referindo-se a mesma função, \"ancião\", sugerindo o caráter (espiritualmente maduro) e \"supervisor\", sugerindo uma tarefa ( Atos 20:17 , 28 ). . gananciosos Não se deve ver a liderança da igreja como uma oportunidade para ganhar dinheiro (v. 11 ; . 1 Tm 6:05 , 10 ). Paul suporta o conceito de remuneração por certos líderes da igreja ( 1 Tm. 5:17 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1609,
+        "rotulo_impresso": "1:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 20:17",
+          "livro": "At",
+          "capitulo": 20,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0010",
+      "referencia": "1:8",
+      "capitulo": 1,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "1:8",
+      "pagina_original": 1610,
+      "remissoes": [],
+      "texto": "auto-controlado. Ou, sensata. Uma grande ênfase nesta carta ( 02:02 , 4-6 , 12 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1610,
+        "rotulo_impresso": "1:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0011",
+      "referencia": "1:9",
+      "capitulo": 1,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "1:9",
+      "pagina_original": 1610,
+      "remissoes": [],
+      "texto": "a palavra confiável como ensinado. Assim como em suas cartas a Timóteo, Paulo está preocupado com a transmissão de e compromisso com a sã doutrina, de acordo com o evangelho (1 Tm. 1:10 nota). repreender os que contradizem. Duas tarefas do ancião que são especialmente relevantes em vista dos falsos mestres em Creta estão ensinando a sã doutrina e refutar o que é falso. Consulte \"Pastores e Pastoral\" em 1 Ped. 05:02 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1610,
+        "rotulo_impresso": "1:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Ped. 05:02",
+          "livro": "1Pe",
+          "capitulo": 5,
+          "versiculo": 2
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0012",
+      "referencia": "1:10-1:16",
+      "capitulo": 1,
+      "versiculos": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "1:10-1:16",
+      "pagina_original": 1610,
+      "remissoes": [],
+      "texto": "menção de Paulo sobre a necessidade de refutar o falso ensino leva a uma discussão sobre os falsos mestres e como Tito é lidar com eles.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1610,
+        "rotulo_impresso": "1:10-1:16"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0013",
+      "referencia": "1:10",
+      "capitulo": 1,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "1:10",
+      "pagina_original": 1610,
+      "remissoes": [],
+      "texto": ". os da circuncisão Aqueles que vêm de uma perspectiva estritamente judaicocristã está em vista ( Atos 15:01 , 5 ; . Gal 6:12 , 13 ). Veja Introdução: Dificuldades Interpretativo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1610,
+        "rotulo_impresso": "1:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 15:01",
+          "livro": "At",
+          "capitulo": 15,
+          "versiculo": 1
+        },
+        {
+          "texto": "Gal 6:12",
+          "livro": "Gl",
+          "capitulo": 6,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0014",
+      "referencia": "1:11",
+      "capitulo": 1,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "1:11",
+      "pagina_original": 1610,
+      "remissoes": [],
+      "texto": "perturbadoras famílias inteiras. Isto pode referir-se a atividade dos falsos mestres em igrejas domésticas locais, assim a necessidade de uma melhor organização (v. 5 ).ganho vergonhoso. Veja a nota sobre v 7. o que eles não deveriam ensinar. Seu ensinamento não estava de acordo com a \"sã doutrina\" (v. 9 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1610,
+        "rotulo_impresso": "1:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0015",
+      "referencia": "1:12",
+      "capitulo": 1,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "1:12",
+      "pagina_original": 1610,
+      "remissoes": [],
+      "texto": "um profeta do seu próprio. Paulo cita Epimenides, um sexto século AC, poeta e reformador religioso de Cnossos, em Creta, que era conhecido por suas previsões e sabedoria. Paulo não está colocando Epimenides no mesmo nível que os profetas do Antigo Testamento; ele é simplesmente apelando para a estima em que Epimênides foi realizada no mundo antigo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1610,
+        "rotulo_impresso": "1:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0016",
+      "referencia": "1:13",
+      "capitulo": 1,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "1:13",
+      "pagina_original": 1610,
+      "remissoes": [],
+      "texto": "... eles. Ele significa que os falsos mestres ( 2 Tm 2:25. , 26 ) e, provavelmente, também os seus seguidores.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1610,
+        "rotulo_impresso": "1:13"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0017",
+      "referencia": "1:14",
+      "capitulo": 1,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "1:14",
+      "pagina_original": 1610,
+      "remissoes": [],
+      "texto": "mitos judeus. Talvez uma referência ao tipo de lendas sobre figuras do Antigo Testamento que são encontrados em muitos dos escritos judaicos apócrifos ( 1 Tm 1:04. ; 04:07 ; . 2 Tm 4:04 ). comandos. Estes são provavelmente relacionadas com as falsas interpretações dos professores distintivas da lei judaica ( 03:09 ; . 1 Tm 1:07 ; 04:03 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1610,
+        "rotulo_impresso": "1:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0018",
+      "referencia": "1:15",
+      "capitulo": 1,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "1:15",
+      "pagina_original": 1610,
+      "remissoes": [],
+      "texto": "Para os puros, todas as coisas são puras. Os falsos mestres têm, aparentemente, proibiu o uso de certas coisas (1 Tm. 4:03 nota). Para a resposta de Paulo, ver 1 Tm. 4:3- 5 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1610,
+        "rotulo_impresso": "1:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0019",
+      "referencia": "1:16",
+      "capitulo": 1,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "1:16",
+      "pagina_original": 1610,
+      "remissoes": [],
+      "texto": "negam. O Novo Testamento ensina que a falta de ações consistentes com uma vida transformada torna a fé em Cristo suspeito ( Matt 7:16-20. ; Tiago 2:14-16 ; 1 João 3:17 ). pelas suas obras. Paulo condena não só a doutrina dos falsos mestres, mas também suas ações ( 2 Tm. 3:2-5 ). Tanto a doutrina e ações de acordo com uma vida transformada som são necessários para os cristãos.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1610,
+        "rotulo_impresso": "1:16"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt 7:16",
+          "livro": "Mt",
+          "capitulo": 7,
+          "versiculo": 16
+        },
+        {
+          "texto": "Tiago 2:14",
+          "livro": "Tg",
+          "capitulo": 2,
+          "versiculo": 14
+        },
+        {
+          "texto": "1 João 3:17",
+          "livro": "1Jo",
+          "capitulo": 3,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0020",
+      "referencia": "2:1-2:15",
+      "capitulo": 2,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "2:1-2:15",
+      "pagina_original": 1611,
+      "remissoes": [],
+      "texto": "Paulo agora se volta para os tipos de coisas que Tito, em contraste com os falsos mestres, devemos ensinar e conclui com uma meditação sobre a graça de Deus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1611,
+        "rotulo_impresso": "2:1-2:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0021",
+      "referencia": "2:1",
+      "capitulo": 2,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "2:1",
+      "pagina_original": 1611,
+      "remissoes": [],
+      "texto": "sã doutrina. Ver nota 01:09.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1611,
+        "rotulo_impresso": "2:1"
+      },
+      "citacoes_validadas": [],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      },
+      "links_notas": [
+        {
+          "livro": "Tt",
+          "capitulo": 1,
+          "versiculo": 9,
+          "origem_textual": "Ver nota 01:09"
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0022",
+      "referencia": "2:2-2:6",
+      "capitulo": 2,
+      "versiculos": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "2:2-2:6",
+      "pagina_original": 1611,
+      "remissoes": [],
+      "texto": "Veja 1 Tm. 05:01 , 2 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1611,
+        "rotulo_impresso": "2:2-2:6"
+      },
+      "citacoes_validadas": [],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      }
+    },
+    {
+      "id": "gen-tt-0023",
+      "referencia": "2:2",
+      "capitulo": 2,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "2:2",
+      "pagina_original": 1611,
+      "remissoes": [],
+      "texto": ". sóbrio A qualidade dos sóbrio de espírito domina o conselho de Paulo neste capítulo (vv. 4-6 , 12 ; 01:08 e nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1611,
+        "rotulo_impresso": "2:2"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0024",
+      "referencia": "2:3",
+      "capitulo": 2,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "2:3",
+      "pagina_original": 1611,
+      "remissoes": [],
+      "texto": "ensinar o que é bom. Provavelmente, como o próximo verso sugere, no sentido de sua forma em casa.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1611,
+        "rotulo_impresso": "2:3"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0025",
+      "referencia": "2:4",
+      "capitulo": 2,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "2:4",
+      "pagina_original": 1611,
+      "remissoes": [],
+      "texto": "trem. Isto é, \"trazê-los para os seus sentidos.\" Esta é uma forma verbal do adjetivo traduzido como \"sóbrio\" (v. 2 ) e \"auto-controlado\" (v. 5 ) ao longo desta seção. Paulo provavelmente tem em mente os problemas que algumas das viúvas mais novas encontradas em Éfeso ( 1 Tm. 5:11-13 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1611,
+        "rotulo_impresso": "2:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0026",
+      "referencia": "2:5",
+      "capitulo": 2,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "2:5",
+      "pagina_original": 1611,
+      "remissoes": [],
+      "texto": "auto-controlado. Lit. \"Sóbrios\" (vv. 2 , 4 , 6 , 12 ; 01:08 nota). trabalhar em casa. Ou, \"ocupado em casa.\" Contraste o comportamento de algumas das viúvas mais novas em Éfeso ( 1 Tm. 5:13 ). submisso. Ver nota 1 Tm. 02:11. que a palavra de Deus não pode ser vilipendiada. principal preocupação de Paulo ao longo desta seção é que o comportamento dos cristãos refletir positivamente sobre o evangelho (vv. 8 , 10 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1611,
+        "rotulo_impresso": "2:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0027",
+      "referencia": "2:7",
+      "capitulo": 2,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "2:7",
+      "pagina_original": 1611,
+      "remissoes": [],
+      "texto": "ser modelo. Paulo dá um conselho semelhante a Timóteo (1 Tm. 4:12 nota). boas obras. Um dos principais temas de Paulo nesta carta a partir daqui (v. 14 ; 03:01 , 8 , 14 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1611,
+        "rotulo_impresso": "2:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0028",
+      "referencia": "2:9",
+      "capitulo": 2,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "2:9",
+      "pagina_original": 1611,
+      "remissoes": [],
+      "texto": "Slaves. Paulo dá instruções aos escravos em Ef. 6:5-8 ; coronel 3:22-25 ; e 1 Tm. 06:01 , 2 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1611,
+        "rotulo_impresso": "2:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef. 6:5",
+          "livro": "Ef",
+          "capitulo": 6,
+          "versiculo": 5
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0029",
+      "referencia": "2:10",
+      "capitulo": 2,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "2:10",
+      "pagina_original": 1611,
+      "remissoes": [],
+      "texto": "ornamento da doutrina de Deus. Veja nota sobre v. 5.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1611,
+        "rotulo_impresso": "2:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0030",
+      "referencia": "2:11-2:14",
+      "capitulo": 2,
+      "versiculos": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "2:11-2:14",
+      "pagina_original": 1611,
+      "remissoes": [],
+      "texto": "Estes versículos fornecem a base teológica para as instruções práticas dadas em vv. 2-10 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1611,
+        "rotulo_impresso": "2:11-2:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0031",
+      "referencia": "2:11",
+      "capitulo": 2,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "2:11",
+      "pagina_original": 1611,
+      "remissoes": [],
+      "texto": "a graça de Deus. A compaixão imerecido de Deus.tem aparecido. Isto é, em Jesus Cristo ( 03:04 , 6 ; . 2 Tm 1:10 ).. trazendo salvação propósito de Deus em estender graça aos pecadores é a sua salvação ( 3:4-7 ; . 2 Timóteo 1:9 ). . todas as pessoas de todos os tipos de pessoas, independentemente do sexo, idade ou classe social estão à vista (vv. 2-10 ; . 1 Tm 2:1-6 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1611,
+        "rotulo_impresso": "2:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Timóteo 1:9",
+          "livro": "2Tm",
+          "capitulo": 1,
+          "versiculo": 9
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0032",
+      "referencia": "2:13",
+      "capitulo": 2,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "2:13",
+      "pagina_original": 1612,
+      "remissoes": [],
+      "texto": ". nossa ditosa esperança ea manifestação da glória A Segunda Vinda ( 1 Tm 6:14. ; 2 Tm 4:01. , 8 ). Veja a \"esperança\" em Heb. 06:18 . nosso grande Deus e Salvador Jesus Cristo. Esta é uma das afirmações mais claras do Novo Testamento da divindade de Cristo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1612,
+        "rotulo_impresso": "2:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Heb. 06:18",
+          "livro": "Hb",
+          "capitulo": 6,
+          "versiculo": 18
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0033",
+      "referencia": "2:14",
+      "capitulo": 2,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "2:14",
+      "pagina_original": 1612,
+      "remissoes": [],
+      "texto": "que se entregou por nós. Ou seja, na cruz. Paul segue com dois aspectos da obra de Cristo. . redimir-nos de toda a iniqüidade primeiro ponto de Paulo se concentra no individual: Cristo pagou o preço necessário para libertar as pessoas dos seus pecados ( Mateus 20:28. ; Marcos 10:45 ; 1 Tm 2:06. ; 1 Pe 1:18. , 19 ). . purificar para si um povo para o seu próprio posse segundo o ponto de Paulo centrase na igreja: Cristo purifica as pessoas dos seus pecados ( Heb 9:14. ; 1 João 1:7 , 9 ), para que, juntos, possam constituir um povo especial para Ele ( Ez. 37:23 ). Em Cristo purificar a igreja, ver Ef. 5:25-27 .zeloso de boas obras. Veja a nota na v. 7.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1612,
+        "rotulo_impresso": "2:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Mateus 20:28",
+          "livro": "Mt",
+          "capitulo": 20,
+          "versiculo": 28
+        },
+        {
+          "texto": "Marcos 10:45",
+          "livro": "Mc",
+          "capitulo": 10,
+          "versiculo": 45
+        },
+        {
+          "texto": "Heb 9:14",
+          "livro": "Hb",
+          "capitulo": 9,
+          "versiculo": 14
+        },
+        {
+          "texto": "1 João 1:7",
+          "livro": "1Jo",
+          "capitulo": 1,
+          "versiculo": 7
+        },
+        {
+          "texto": "Ez. 37:23",
+          "livro": "Ez",
+          "capitulo": 37,
+          "versiculo": 23
+        },
+        {
+          "texto": "Ef. 5:25",
+          "livro": "Ef",
+          "capitulo": 5,
+          "versiculo": 25
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0034",
+      "referencia": "2:15",
+      "capitulo": 2,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "2:15",
+      "pagina_original": 1612,
+      "remissoes": [],
+      "texto": "exortar e repreender. Uma soma adequada dos aspectos contrastantes da acusação de Paulo a Tito em vv. 2-10 e 1:10-16 .com toda a autoridade. Ou seja, como representante de Paulo. Que ninguém desrespeito você. Veja v 8 ; 1 Tm. 04:12 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1612,
+        "rotulo_impresso": "2:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0035",
+      "referencia": "3:1-3:8",
+      "capitulo": 3,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "3:1-3:8",
+      "pagina_original": 1612,
+      "remissoes": [],
+      "texto": "Tendo fornecido instruções para grupos específicos, Paulo agora dá Tito conselho geral, colada em torno de outra meditação sobre a graça de Deus, em incentivar as pessoas a fazer \"toda boa obra\" (v. 1 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1612,
+        "rotulo_impresso": "3:1-3:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0036",
+      "referencia": "3:1",
+      "capitulo": 3,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "3:1",
+      "pagina_original": 1612,
+      "remissoes": [],
+      "texto": "governantes e autoridades. Ao apresentar cristã a autoridades governamentais, ver Rom. 13:1-7 ; 1 Ped. 2:13-17 ; cf. 1 Tm. 02:02 . . toda boa obra O tema desta secção é fazer o bem (v. 8 ; 02:07 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1612,
+        "rotulo_impresso": "3:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 13:1",
+          "livro": "Rm",
+          "capitulo": 13,
+          "versiculo": 1
+        },
+        {
+          "texto": "1 Ped. 2:13",
+          "livro": "1Pe",
+          "capitulo": 2,
+          "versiculo": 13
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0037",
+      "referencia": "3:3",
+      "capitulo": 3,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "3:3",
+      "pagina_original": 1612,
+      "remissoes": [],
+      "texto": "Este verso apresenta uma descrição gráfica da depravação humana para além de Cristo ( Ef. 2:1-3 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1612,
+        "rotulo_impresso": "3:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef. 2:1",
+          "livro": "Ef",
+          "capitulo": 2,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0038",
+      "referencia": "3:4",
+      "capitulo": 3,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "3:4",
+      "pagina_original": 1612,
+      "remissoes": [],
+      "texto": "Mas quando a bondade ea bondade de Deus, nosso Salvador apareceu. Mantendo v 3 , a principal preocupação de Paulo aqui é com a experiência do pecador da graça de Deus, ao invés do primeiro advento de Cristo ( 2 Tm. 01:10 ). Ensinamentos de Tito ( 2:15 ) Para os Ignorar fábulas e falsos mandamentos (1:14)cretenses: Para os homens Sede sóbrios, reverentes, temperado, fiel, amoroso e mais velhos:paciente (2:2) Para as Seja reverente, ensinar coisas boas, não caluniar, nem mulheres mais beber muito vinho (2:3)velhas: Para as Seja discreto, puro, doméstica, e amar seus maridos e mulheres mais filhos (2:4, 5)jovens: Para os jovens: Seja sóbrio, fazer boas obras, e manter a doutrina correta (2:6-8) Para os servos: Seja obediente e respeitoso de mestres (2:9, 10)",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1612,
+        "rotulo_impresso": "3:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0040",
+      "referencia": "3:7",
+      "capitulo": 3,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "3:7",
+      "pagina_original": 1613,
+      "remissoes": [],
+      "texto": "justificada. declarado justo diante de Deus. pela sua graça. Esquerda para nós mesmos (vv. 3 , 4 ), podemos nunca ficar justos diante de Deus. O ponto de vv. 3-7 é que a justiça vem pela graça de Deus sozinho ( Rom. 3:2125 ). . herdeiros propósito de Deus em estender a Sua graça aos pecadores não é só para salválos do julgamento eterno, mas para torná-los parte de sua família por meio da adoção e, portanto, herdeiros de Suas promessas ( Rom 8:17. ; . Gal 3:29 ; 4 : 7 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1613,
+        "rotulo_impresso": "3:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom 8:17",
+          "livro": "Rm",
+          "capitulo": 8,
+          "versiculo": 17
+        },
+        {
+          "texto": "Gal 3:29",
+          "livro": "Gl",
+          "capitulo": 3,
+          "versiculo": 29
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0041",
+      "referencia": "3:8",
+      "capitulo": 3,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "3:8",
+      "pagina_original": 1613,
+      "remissoes": [],
+      "texto": "O ditado é confiável. Veja a nota 1 Tm. 1:15. A expressão aponta de volta para vv. 4-7 .boas obras. Veja nota sobre v 1.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1613,
+        "rotulo_impresso": "3:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0042",
+      "referencia": "3:9-3:11",
+      "capitulo": 3,
+      "versiculos": [
+        9,
+        10,
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "3:9-3:11",
+      "pagina_original": 1613,
+      "remissoes": [],
+      "texto": "Em contraste com as instruções que ele acaba de dar, Paul retorna uma última vez para o problema dos falsos mestres.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1613,
+        "rotulo_impresso": "3:9-3:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0043",
+      "referencia": "3:9",
+      "capitulo": 3,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "3:9",
+      "pagina_original": 1613,
+      "remissoes": [],
+      "texto": ". controvérsias Uma característica proeminente dos falsos mestres era a sua contenda ( 1 Tm 1:04. ; 06:04 ). sobre a lei. A lei de Moisés (1:10 nota;. cf . 1 Tm 1:07 ).inútil. Para ser contrastado com o fazer o que é bom, que é \"rentável\" (v. 8 ).03:10 disciplina da Igreja deve ser baseado em uma série de advertências ( Matt. 18:1517 ).divisão. Os falsos mestres causou divisão nas igrejas ( 1 Tm. 6:04 , 5 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1613,
+        "rotulo_impresso": "3:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0044",
+      "referencia": "3:12-3:15",
+      "capitulo": 3,
+      "versiculos": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "3:12-3:15",
+      "pagina_original": 1614,
+      "remissoes": [],
+      "texto": "Paulo encerra a carta com instruções pessoais a Tito, saudações finais, e uma bênção.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1614,
+        "rotulo_impresso": "3:12-3:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-tt-0045",
+      "referencia": "3:12",
+      "capitulo": 3,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "3:12",
+      "pagina_original": 1614,
+      "remissoes": [],
+      "texto": "Ártemas. Mencionado em nenhum outro lugar no Novo Testamento, ele é, aparentemente, um dos colegas de trabalho de Paulo. . Tíquico Um colega de trabalho de Paulo mencionado em Atos 20:04 ; Ef. 06:21 ; coronel 04:07 ; 2 Tm. 04:12 . . venha a mim o ministério de Tito em Creta está chegando ao fim (Introdução: Data e ocasião). Nicópolis. Uma cidade na costa oeste da província romana de Épiro (Albânia moderna).Eu decidi ... inverno lá. Paul é provavelmente na Macedônia.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1614,
+        "rotulo_impresso": "3:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 20:04",
+          "livro": "At",
+          "capitulo": 20,
+          "versiculo": 4
+        },
+        {
+          "texto": "Ef. 06:21",
+          "livro": "Ef",
+          "capitulo": 6,
+          "versiculo": 21
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0046",
+      "referencia": "3:13",
+      "capitulo": 3,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "3:13",
+      "pagina_original": 1614,
+      "remissoes": [],
+      "texto": "Zenas ... Apolo. Provavelmente os portadores desta carta. Zenas é mencionado em nenhum outro lugar no Novo Testamento; ele é, aparentemente, um dos colegas de trabalho de Paulo. Apolo era natural de Alexandria e conhecido por sua eloquência ( Atos 18:24-26 ). Ele é mais conhecido por seu ministério em Corinto ( Atos 18:27- 19:01 ; 1 Coríntios 1:12. ; 3:4-22 ; 16:12 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1614,
+        "rotulo_impresso": "3:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 18:24",
+          "livro": "At",
+          "capitulo": 18,
+          "versiculo": 24
+        },
+        {
+          "texto": "Atos 18:27",
+          "livro": "At",
+          "capitulo": 18,
+          "versiculo": 27
+        },
+        {
+          "texto": "1 Coríntios 1:12",
+          "livro": "1Co",
+          "capitulo": 1,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0047",
+      "referencia": "3:14",
+      "capitulo": 3,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "3:14",
+      "pagina_original": 1614,
+      "remissoes": [],
+      "texto": "boas obras. Ver nota 02:07.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1614,
+        "rotulo_impresso": "3:14"
+      },
+      "citacoes_validadas": [],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      },
+      "links_notas": [
+        {
+          "livro": "Tt",
+          "capitulo": 2,
+          "versiculo": 7,
+          "origem_textual": "Ver nota 02:07"
+        }
+      ]
+    },
+    {
+      "id": "gen-tt-0048",
+      "referencia": "3:15",
+      "capitulo": 3,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "3:15",
+      "pagina_original": 1614,
+      "remissoes": [],
+      "texto": ". todos vocês Presumivelmente Paul destina a carta para ser lida para a igreja inteira ( 1 Tm 6:21. ; . 2 Tm 4:22 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1614,
+        "rotulo_impresso": "3:15"
+      },
+      "citacoes_validadas": []
+    }
+  ],
+  "artigos": [],
+  "remissoes": []
+}

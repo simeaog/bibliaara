@@ -1,0 +1,1761 @@
+{
+  "schema": "notas-genebra-v1",
+  "livro": "Sf",
+  "titulo": "Sofonias",
+  "fonte": {
+    "titulo": "Bíblia de Estudo de Genebra",
+    "arquivo": "biblia-de-estudo-genebra.pdf",
+    "paginas_pdf": [
+      1112,
+      1117
+    ],
+    "observacao": "Texto transcrito do PDF fornecido; inconsistências linguísticas da fonte não foram corrigidas por suposição."
+  },
+  "estado_editorial": "revisao_estrutural_lote_2_com_pendencias",
+  "notas": [
+    {
+      "id": "gen-sf-0001",
+      "referencia": "1:1",
+      "capitulo": 1,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "1:1",
+      "pagina_original": 1112,
+      "remissoes": [],
+      "texto": "Superscription. Veja Introdução: Autor; Data e ocasião. palavra do SENHOR . A frase refere-se à revelação recebida do Senhor e comunicada através de um profeta.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1112,
+        "rotulo_impresso": "1:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-sf-0002",
+      "referencia": "1:2-1:6",
+      "capitulo": 1,
+      "versiculos": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "1:2-1:6",
+      "pagina_original": 1112,
+      "remissoes": [],
+      "texto": "O profeta começa com um anúncio do juízo universal (vv. 2 , 3 ), e rapidamente particulariza-lo contra Judá e Jerusalém (v. 4 ). Três pecados específicos são denunciados: idolatria (v. 4 ), o sincretismo (v. 5 ), e da indiferença religiosa (v. 6 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1112,
+        "rotulo_impresso": "1:2-1:6"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-sf-0003",
+      "referencia": "1:3",
+      "capitulo": 1,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "1:3",
+      "pagina_original": 1112,
+      "remissoes": [],
+      "texto": "varrer o homem. Veja Matt. 13:41 , 42 . O julgamento vindouro é comparada com a do dilúvio pelo uso das frases \"O Homem ea Fera\" e \"aves do céu\" (cf. Gen. 6:07 ; 07:23 ). Esta profecia será consumada no final da história ( 2 Ped. 3:3-7 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1112,
+        "rotulo_impresso": "1:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt. 13:41",
+          "livro": "Mt",
+          "capitulo": 13,
+          "versiculo": 41
+        },
+        {
+          "texto": "Gen. 6:07",
+          "livro": "Gn",
+          "capitulo": 6,
+          "versiculo": 7
+        },
+        {
+          "texto": "2 Ped. 3:3",
+          "livro": "2Pe",
+          "capitulo": 3,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0004",
+      "referencia": "1:4",
+      "capitulo": 1,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "1:4",
+      "pagina_original": 1112,
+      "remissoes": [],
+      "texto": ". estenderei a minha mão Esta frase refere-se ao poder de Deus, desencadeada contra seus antagonistas ( 02:13 ; . Ex 03:20 ; Dt 04:34. ; É 5:25. ). remanescente de Baal. Tudo o que resta do culto a Baal será destruído. Esta afirmação pode significar que uma renovação religiosa já estava em andamento e que o culto a Baal estava em declínio.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1112,
+        "rotulo_impresso": "1:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex 03:20",
+          "livro": "Ex",
+          "capitulo": 3,
+          "versiculo": 20
+        },
+        {
+          "texto": "Dt 04:34",
+          "livro": "Dt",
+          "capitulo": 4,
+          "versiculo": 34
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0005",
+      "referencia": "1:5",
+      "capitulo": 1,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "1:5",
+      "pagina_original": 1112,
+      "remissoes": [],
+      "texto": "aqueles que se curvam ... para o exército dos céus. culto a Baal ea adoração das estrelas eram pecados que haviam contribuído para o desaparecimento do reino do norte, no século oitavo AC ( 2 Kin. 17:16 ).Altares foram aparentemente erigida em cima dos telhados das casas ( 2 Kin 23:12. ; . Jer 19:13 ). . Milcom Ou, \". Moloque\" Adoração deste deus amonita, que envolveu a prática hedionda de sacrifício de crianças, era estritamente proibido (Lev. 18:21 nota; 20:2-5 ;. cf . 1 Kin 11:05 ; 2 . Kin 23:10 ; . Jer 32:35 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1112,
+        "rotulo_impresso": "1:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Kin. 17:16",
+          "livro": "2Rs",
+          "capitulo": 17,
+          "versiculo": 16
+        },
+        {
+          "texto": "2 Kin 23:12",
+          "livro": "2Rs",
+          "capitulo": 23,
+          "versiculo": 12
+        },
+        {
+          "texto": "Jer 19:13",
+          "livro": "Jr",
+          "capitulo": 19,
+          "versiculo": 13
+        },
+        {
+          "texto": "1 Kin 11:05",
+          "livro": "1Rs",
+          "capitulo": 11,
+          "versiculo": 5
+        },
+        {
+          "texto": "Jer 32:35",
+          "livro": "Jr",
+          "capitulo": 32,
+          "versiculo": 35
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0006",
+      "referencia": "1:6",
+      "capitulo": 1,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "1:6",
+      "pagina_original": 1113,
+      "remissoes": [],
+      "texto": "buscar o SENHOR . Ver 02:03 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1113,
+        "rotulo_impresso": "1:6"
+      },
+      "citacoes_validadas": [],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      }
+    },
+    {
+      "id": "gen-sf-0007",
+      "referencia": "1:7",
+      "capitulo": 1,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "1:7",
+      "pagina_original": 1113,
+      "remissoes": [],
+      "texto": "Fique em silêncio. Veja Hab. 02:20 ; Zac. 02:13 ; Salmos 46:10 . O profeta chama para apresentação de confiança com o, aliança que Deus soberano. O comando para \"ficar em silêncio\" está muitas vezes ligada a estar na presença do Deus santo ( Hab 2:20. ; . Zc 02:13 ). o dia do SENHOR .Este termo ocorre freqüentemente nos profetas do Antigo Testamento. Pode se referir a qualquer momento específico, quando o Guerreiro Divino, o Senhor dos Exércitos, é gloriosa em vitória: contra Babilônia pelos Medos ( Is 13:0114:27. ), contra o Egito através de Babilônia ( Ez 30:2 -. 4 ), ou contra Israel através Assíria ( Is. 10:05 , 6 , 20 , 24 ). Este dia da vingança do Senhor contra os ímpios também é descrito como o momento da libertação de Israel ( Is 34:2-35:10. ), quando o Senhor venceu decisivamente todos da oposição de Israel ( 02:02 , 9 ; 03:08 - 20 ; Joel 3:1416 ). É também o dia do juízo final ( Amós 5:18-20 ). Veja as notas Ez. 07:07 e Amós 5:18. o SENHOR tem preparado um sacrifício. O julgamento iminente vinda contra Judá é comparado com sacrifícios. A nação é um cordeiro sacrificial ( Is 34:6. ; . Jer 46:10 ; . Ez 39:17-19 ). consagrada seus convidados. Os convidados podem ser as nações que servem como instrumento divino de julgamento ( Is 10:5-10. ; . Hab 1:06 ). Alternativamente, os convidados (o povo da aliança) são as próprias ofertas de sacrifício. A consagração de convidados é necessário para manter a santidade do Senhor ( Ex 19:10. ; 24:9-11 ), e recorda os elementos do ritual aliança no Monte Sinai (vv. 15, 16 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1113,
+        "rotulo_impresso": "1:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Zc 02:13",
+          "livro": "Zc",
+          "capitulo": 2,
+          "versiculo": 13
+        },
+        {
+          "texto": "Ez 30:2",
+          "livro": "Ez",
+          "capitulo": 30,
+          "versiculo": 2
+        },
+        {
+          "texto": "Is. 10:05",
+          "livro": "Is",
+          "capitulo": 10,
+          "versiculo": 5
+        },
+        {
+          "texto": "Is 34:2",
+          "livro": "Is",
+          "capitulo": 34,
+          "versiculo": 2
+        },
+        {
+          "texto": "Amós 5:18",
+          "livro": "Am",
+          "capitulo": 5,
+          "versiculo": 18
+        },
+        {
+          "texto": "Ez. 07:07",
+          "livro": "Ez",
+          "capitulo": 7,
+          "versiculo": 7
+        },
+        {
+          "texto": "Amós 5:18",
+          "livro": "Am",
+          "capitulo": 5,
+          "versiculo": 18
+        },
+        {
+          "texto": "Is 34:6",
+          "livro": "Is",
+          "capitulo": 34,
+          "versiculo": 6
+        },
+        {
+          "texto": "Jer 46:10",
+          "livro": "Jr",
+          "capitulo": 46,
+          "versiculo": 10
+        },
+        {
+          "texto": "Ez 39:17",
+          "livro": "Ez",
+          "capitulo": 39,
+          "versiculo": 17
+        },
+        {
+          "texto": "Is 10:5",
+          "livro": "Is",
+          "capitulo": 10,
+          "versiculo": 5
+        },
+        {
+          "texto": "Ex 19:10",
+          "livro": "Ex",
+          "capitulo": 19,
+          "versiculo": 10
+        },
+        {
+          "texto": "Salmos 46:10",
+          "livro": "Sl",
+          "capitulo": 46,
+          "versiculo": 10
+        }
+      ],
+      "texto_fonte_original": "Fique em silêncio. Veja Hab. 02:20 ; Zac. 02:13 ; Ester. 46:10 . O profeta chama para apresentação de confiança com o, aliança que Deus soberano. O comando para \"ficar em silêncio\" está muitas vezes ligada a estar na presença do Deus santo ( Hab 2:20. ; . Zc 02:13 ). o dia do SENHOR .Este termo ocorre freqüentemente nos profetas do Antigo Testamento. Pode se referir a qualquer momento específico, quando o Guerreiro Divino, o Senhor dos Exércitos, é gloriosa em vitória: contra Babilônia pelos Medos ( Is 13:0114:27. ), contra o Egito através de Babilônia ( Ez 30:2 -. 4 ), ou contra Israel através Assíria ( Is. 10:05 , 6 , 20 , 24 ). Este dia da vingança do Senhor contra os ímpios também é descrito como o momento da libertação de Israel ( Is 34:2-35:10. ), quando o Senhor venceu decisivamente todos da oposição de Israel ( 02:02 , 9 ; 03:08 - 20 ; Joel 3:1416 ). É também o dia do juízo final ( Amós 5:18-20 ). Veja as notas Ez. 07:07 e Amós 5:18. o SENHOR tem preparado um sacrifício. O julgamento iminente vinda contra Judá é comparado com sacrifícios. A nação é um cordeiro sacrificial ( Is 34:6. ; . Jer 46:10 ; . Ez 39:17-19 ). consagrada seus convidados. Os convidados podem ser as nações que servem como instrumento divino de julgamento ( Is 10:5-10. ; . Hab 1:06 ). Alternativamente, os convidados (o povo da aliança) são as próprias ofertas de sacrifício. A consagração de convidados é necessário para manter a santidade do Senhor ( Ex 19:10. ; 24:9-11 ), e recorda os elementos do ritual aliança no Monte Sinai (vv. 15, 16 nota).",
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "nome_livro_incompativel",
+            "original": "Ester. 46:10",
+            "corrigido": "Salmos 46:10",
+            "metodo": "Ester não possui este capítulo; o versículo foi encontrado em Salmos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gen-sf-0008",
+      "referencia": "1:8",
+      "capitulo": 1,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "1:8",
+      "pagina_original": 1113,
+      "remissoes": [],
+      "texto": "os funcionários. os filhos do rei e outros funcionários reais. A sua falta de compromisso com o pacto é evidenciada pela adoção de costumes estrangeiros e vestuário, um sinal de deslealdade religiosa.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1113,
+        "rotulo_impresso": "1:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-sf-0009",
+      "referencia": "1:9",
+      "capitulo": 1,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "1:9",
+      "pagina_original": 1113,
+      "remissoes": [],
+      "texto": "limiar. no limiar de um santuário pagão. Provavelmente uma prática religiosa filisteu estava sendo imitado ( 1 Sam. 05:05 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1113,
+        "rotulo_impresso": "1:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-sf-0010",
+      "referencia": "1:11",
+      "capitulo": 1,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "1:11",
+      "pagina_original": 1113,
+      "remissoes": [],
+      "texto": "comerciantes. Gritos de angústia vêm de todas as partes da cidade, mostrando a extensão do mal e do acórdão. A classe de comerciantes ricos é apontada para suas práticas de negócios ganância e corruptos (Amós 8:4-6 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1113,
+        "rotulo_impresso": "1:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Amós 8:4",
+          "livro": "Am",
+          "capitulo": 8,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0011",
+      "referencia": "1:12",
+      "capitulo": 1,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "1:12",
+      "pagina_original": 1113,
+      "remissoes": [],
+      "texto": "eu vou procurar. Não há como escapar do escrutínio divino ( Sl 139. ; Amos 9:1- 4 ). que são complacentes. Veja nota de texto. O profeta faz uma figura de linguagem do processo de vinificação. Como o sedimento de vinho, que se instala e se complica se deixado em repouso, os cidadãos de Jerusalém tornaram-se resolvido (confirmado) em sua indiferença para com Deus. Porque eles são completamente complacente para com Deus, eles o consideram moralmente indiferente para o bem ou para o mal.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1113,
+        "rotulo_impresso": "1:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-sf-0012",
+      "referencia": "1:14-1:18",
+      "capitulo": 1,
+      "versiculos": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "1:14-1:18",
+      "pagina_original": 1113,
+      "remissoes": [],
+      "texto": "Sofonias elabora ainda mais no dia do Senhor, preparando o terreno para o seu forte apelo para arrependimento em 2:1-3 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1113,
+        "rotulo_impresso": "1:14-1:18"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-sf-0013",
+      "referencia": "1:15-1:16",
+      "capitulo": 1,
+      "versiculos": [
+        15,
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "1:15-1:16",
+      "pagina_original": 1114,
+      "remissoes": [],
+      "texto": "O dia do Senhor é apresentada em imagens assustadoras recordando a teofania, que acompanhou a criação da aliança mosaica no Monte Sinai ( Ex. 19:16 ), os termos de que Judá quebrados. Alguns sugerem que o \"dia do SENHOR \"aqui pode ser considerado como o dia da Sua aliança, quando o Senhor estabelece Sua aliança ou impõe as suas disposições.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1114,
+        "rotulo_impresso": "1:15-1:16"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex. 19:16",
+          "livro": "Ex",
+          "capitulo": 19,
+          "versiculo": 16
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0014",
+      "referencia": "1:17",
+      "capitulo": 1,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "1:17",
+      "pagina_original": 1114,
+      "remissoes": [],
+      "texto": "eles andarão como cegos. Uma das maldições da aliança encontrados em Deut. 28:28 , 29 . pecaram. A razão para o julgamento de Judá do Senhor é afirmado em termos gerais. Veja a nota 3:1-5.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1114,
+        "rotulo_impresso": "1:17"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 28:28",
+          "livro": "Dt",
+          "capitulo": 28,
+          "versiculo": 28
+        }
+      ],
+      "links_notas": [
+        {
+          "livro": "Sf",
+          "capitulo": 3,
+          "versiculo": 1,
+          "origem_textual": "Veja a nota 3:1"
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0015",
+      "referencia": "1:18",
+      "capitulo": 1,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "1:18",
+      "pagina_original": 1114,
+      "remissoes": [],
+      "texto": "Nem a sua prata nem o seu ouro. Veja Salmos 49:6- 9 ; Prov. 11:04 ; Matt. 16:26 ; Lucas 12:13-21 . ciúme. Veja Ex. 20:05 ; 34:14 ; Deut. 04:24 . O ciúme de Deus pressupõe a Sua aliança de amor. Ele redimiu um povo para torná-los sua \"propriedade peculiar\" ( Ex. 19:05 ). Aliança de amor de Deus exige a fidelidade absoluta de Seu povo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1114,
+        "rotulo_impresso": "1:18"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Prov. 11:04",
+          "livro": "Pv",
+          "capitulo": 11,
+          "versiculo": 4
+        },
+        {
+          "texto": "Matt. 16:26",
+          "livro": "Mt",
+          "capitulo": 16,
+          "versiculo": 26
+        },
+        {
+          "texto": "Lucas 12:13",
+          "livro": "Lc",
+          "capitulo": 12,
+          "versiculo": 13
+        },
+        {
+          "texto": "Ex. 20:05",
+          "livro": "Ex",
+          "capitulo": 20,
+          "versiculo": 5
+        },
+        {
+          "texto": "Deut. 04:24",
+          "livro": "Dt",
+          "capitulo": 4,
+          "versiculo": 24
+        },
+        {
+          "texto": "Ex. 19:05",
+          "livro": "Ex",
+          "capitulo": 19,
+          "versiculo": 5
+        },
+        {
+          "texto": "Salmos 49:6",
+          "livro": "Sl",
+          "capitulo": 49,
+          "versiculo": 6
+        }
+      ],
+      "texto_fonte_original": "Nem a sua prata nem o seu ouro. Veja Ester. 49:6- 9 ; Prov. 11:04 ; Matt. 16:26 ; Lucas 12:13-21 . ciúme. Veja Ex. 20:05 ; 34:14 ; Deut. 04:24 . O ciúme de Deus pressupõe a Sua aliança de amor. Ele redimiu um povo para torná-los sua \"propriedade peculiar\" ( Ex. 19:05 ). Aliança de amor de Deus exige a fidelidade absoluta de Seu povo.",
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "nome_livro_incompativel",
+            "original": "Ester. 49:6",
+            "corrigido": "Salmos 49:6",
+            "metodo": "Ester não possui este capítulo; o versículo foi encontrado em Salmos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gen-sf-0016",
+      "referencia": "2:1-2:3",
+      "capitulo": 2,
+      "versiculos": [
+        1,
+        2,
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "2:1-2:3",
+      "pagina_original": 1114,
+      "remissoes": [],
+      "texto": "Como representantes do Senhor para fazer valer o pacto, os profetas muitas vezes advertiu o povo de Deus ( Is 1:16-20. ; 55:1-6 ; 02:04 Hos. , 5 ; 04:15 ; Amos 4: 12 ; 05:05 , 6 ; . Mic 6:08 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1114,
+        "rotulo_impresso": "2:1-2:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is 1:16",
+          "livro": "Is",
+          "capitulo": 1,
+          "versiculo": 16
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0017",
+      "referencia": "2:1",
+      "capitulo": 2,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "2:1",
+      "pagina_original": 1114,
+      "remissoes": [],
+      "texto": "Reúnam-se. Eles são chamados a reunir, a fim de ouvir (cf. Is 34:1. ; . Jer 04:05 ; Joel 2:15 , 16 ; 03:11 ). A chamada para ouvir essas advertências graves é em si um ato da graça divina, para os avisos são projetados para provocar arrependimento.02:03 Buscai ao SENHOR . Consulte 01:06 e é. 55:6 , 7 . Aqui esta a busca do Senhor é ainda definido como \"buscar a justiça; buscai a mansidão. \"Um padrão similar é evidente em Amos, onde comanda o profeta:\" Buscai ao SENHOR \"e mais tarde\" Buscai o bem e não o mal \"( Amós 5:06 , 14 ). talvez você pode estar oculta. palavras preliminares do profeta aqui expressar a sua esperança de que o remanescente \"humilde\" (v. 3 ) encontrarão refúgio da ira do Senhor (cf. Is. 55:7 ), e seu pessimismo que o \"sem vergonha nação \"(v. 1 ) vai se arrepender. Cf. Amós 5:15 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1114,
+        "rotulo_impresso": "2:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is 34:1",
+          "livro": "Is",
+          "capitulo": 34,
+          "versiculo": 1
+        },
+        {
+          "texto": "Jer 04:05",
+          "livro": "Jr",
+          "capitulo": 4,
+          "versiculo": 5
+        },
+        {
+          "texto": "Joel 2:15",
+          "livro": "Jl",
+          "capitulo": 2,
+          "versiculo": 15
+        },
+        {
+          "texto": "Amós 5:06",
+          "livro": "Am",
+          "capitulo": 5,
+          "versiculo": 6
+        },
+        {
+          "texto": "Is. 55:7",
+          "livro": "Is",
+          "capitulo": 55,
+          "versiculo": 7
+        },
+        {
+          "texto": "Amós 5:15",
+          "livro": "Am",
+          "capitulo": 5,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0018",
+      "referencia": "2:4-2:15",
+      "capitulo": 2,
+      "versiculos": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "2:4-2:15",
+      "pagina_original": 1114,
+      "remissoes": [],
+      "texto": "Esta seção é composta por quatro profecias de juízo contra as nações estrangeiras. Tais mensagens eram para assegurar o próprio povo de Deus que os Seus propósitos soberanos estendidas sobre os seus inimigos ( 01:05 , 6 ), e que essas nações também eram moralmente responsáveis por suas ações ( Amós 1:03 - 2:03 ; . Mic 1:02 ) .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1114,
+        "rotulo_impresso": "2:4-2:15"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Amós 1:03",
+          "livro": "Am",
+          "capitulo": 1,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0019",
+      "referencia": "2:5",
+      "capitulo": 2,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "2:5",
+      "pagina_original": 1114,
+      "remissoes": [],
+      "texto": "Ai. A mesma palavra de condenação pronunciada sobre Jerusalém mais tarde ( 03:01 ). É muitas vezes introduz uma profecia de julgamento.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1114,
+        "rotulo_impresso": "2:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-sf-0020",
+      "referencia": "2:7",
+      "capitulo": 2,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "2:7",
+      "pagina_original": 1114,
+      "remissoes": [],
+      "texto": "O julgamento das nações será acompanhado por preservação de Deus de um remanescente de Seu povo (Deut. 32:27 nota). Outras referências em Sofonias ao remanescente ocorrer em v 9 e 3:9-12 . . restaurar suas fortunas Esta frase amplamente utilizado refere-se a salvação futura de Israel, além do julgamento ( Dt 30:3. ; . Salmos 14:07 ; 30:3 Jer. , 18 ; 32:44 ; Amós 9:14 ). Às vezes, ele se refere ao retorno físico de exilados; em outros casos, uma restauração mais geral de fortunas é indicado (por exemplo, Jó 42:10 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1114,
+        "rotulo_impresso": "2:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 32:27",
+          "livro": "Dt",
+          "capitulo": 32,
+          "versiculo": 27
+        },
+        {
+          "texto": "Dt 30:3",
+          "livro": "Dt",
+          "capitulo": 30,
+          "versiculo": 3
+        },
+        {
+          "texto": "Amós 9:14",
+          "livro": "Am",
+          "capitulo": 9,
+          "versiculo": 14
+        },
+        {
+          "texto": "Salmos 14:07",
+          "livro": "Sl",
+          "capitulo": 14,
+          "versiculo": 7
+        },
+        {
+          "texto": "Jó 42:10",
+          "livro": "Jó",
+          "capitulo": 42,
+          "versiculo": 10
+        }
+      ],
+      "texto_fonte_original": "O julgamento das nações será acompanhado por preservação de Deus de um remanescente de Seu povo (Deut. 32:27 nota). Outras referências em Sofonias ao remanescente ocorrer em v 9 e 3:9-12 . . restaurar suas fortunas Esta frase amplamente utilizado refere-se a salvação futura de Israel, além do julgamento ( Dt 30:3. ; . Ester 14:07 ; 30:3 Jer. , 18 ; 32:44 ; Amós 9:14 ). Às vezes, ele se refere ao retorno físico de exilados; em outros casos, uma restauração mais geral de fortunas é indicado (por exemplo, Jó 42:10 ).",
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "nome_livro_incompativel",
+            "original": "Ester 14:07",
+            "corrigido": "Salmos 14:07",
+            "metodo": "Ester não possui este capítulo; o versículo foi encontrado em Salmos"
+          },
+          {
+            "tipo": "alias_jo_jo",
+            "original": "Jo",
+            "corrigido": "Jó",
+            "citacao": "Jó 42:10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gen-sf-0021",
+      "referencia": "2:9",
+      "capitulo": 2,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "2:9",
+      "pagina_original": 1115,
+      "remissoes": [],
+      "texto": ". Sodoma Gomorra ... Essas cidades antigas simbolizar o pecado e servir como tipos de julgamento final de Deus sobre os pecadores (Gn 18:20 nota; Is 01:09. ; Amos 4:11 ; . Matt 10:05 ; 2 Ped. 2:06 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1115,
+        "rotulo_impresso": "2:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gn 18:20",
+          "livro": "Gn",
+          "capitulo": 18,
+          "versiculo": 20
+        },
+        {
+          "texto": "Is 01:09",
+          "livro": "Is",
+          "capitulo": 1,
+          "versiculo": 9
+        },
+        {
+          "texto": "Matt 10:05",
+          "livro": "Mt",
+          "capitulo": 10,
+          "versiculo": 5
+        },
+        {
+          "texto": "2 Ped. 2:06",
+          "livro": "2Pe",
+          "capitulo": 2,
+          "versiculo": 6
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0022",
+      "referencia": "2:11",
+      "capitulo": 2,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "2:11",
+      "pagina_original": 1115,
+      "remissoes": [],
+      "texto": ". arco baixo ... todas as terras das nações Ver 03:09 , 10 ; Salmos 72:8-11 ; É. 56:6- 7 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1115,
+        "rotulo_impresso": "2:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Salmos 72:8",
+          "livro": "Sl",
+          "capitulo": 72,
+          "versiculo": 8
+        }
+      ],
+      "texto_fonte_original": ". arco baixo ... todas as terras das nações Ver 03:09 , 10 ; Ester. 72:8-11 ; É. 56:6- 7 .",
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "nome_livro_incompativel",
+            "original": "Ester. 72:8",
+            "corrigido": "Salmos 72:8",
+            "metodo": "Ester não possui este capítulo; o versículo foi encontrado em Salmos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gen-sf-0023",
+      "referencia": "2:12",
+      "capitulo": 2,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "2:12",
+      "pagina_original": 1115,
+      "remissoes": [],
+      "texto": "minha espada. Veja Is. 10:05 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1115,
+        "rotulo_impresso": "2:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is. 10:05",
+          "livro": "Is",
+          "capitulo": 10,
+          "versiculo": 5
+        }
+      ],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      }
+    },
+    {
+      "id": "gen-sf-0024",
+      "referencia": "2:13",
+      "capitulo": 2,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "2:13",
+      "pagina_original": 1115,
+      "remissoes": [],
+      "texto": ". destruirá a Assíria Nínive, a capital da Assíria, caiu para os babilônios e medos em 612 AC Este versículo sugere que Sofonias profetizou antes dessa data (Introdução: Data e ocasião).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1115,
+        "rotulo_impresso": "2:13"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-sf-0025",
+      "referencia": "2:15",
+      "capitulo": 2,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "2:15",
+      "pagina_original": 1115,
+      "remissoes": [],
+      "texto": ". Estou ... ninguém mais Esta ostentação é formulada em linguagem semelhante ao que o Senhor soberano sozinho corretamente pode usar ( Dt 04:39. ; É 45:5. , 6 ; 47:10 ). Essa auto-deificação reúne-se com a ruína, e aqueles que se gabava objetos tornam-se de desprezo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1115,
+        "rotulo_impresso": "2:15"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Dt 04:39",
+          "livro": "Dt",
+          "capitulo": 4,
+          "versiculo": 39
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0026",
+      "referencia": "3:1-3:5",
+      "capitulo": 3,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "3:1-3:5",
+      "pagina_original": 1115,
+      "remissoes": [],
+      "texto": "As referências aqui para profetas, sacerdotes, o santuário, como a lei indica que o profeta está se dirigindo a Jerusalém. A acusação geral de 1:17 agora se torna específico. Pecados de Jerusalém eram particularmente hediondo, porque eles foram cometidos contra o Deus da aliança justos que havia graciosamente revelado a Seu povo (v. 5 ; Amós 2:04 , 10-12 ; 03:02 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1115,
+        "rotulo_impresso": "3:1-3:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Amós 2:04",
+          "livro": "Am",
+          "capitulo": 2,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0028",
+      "referencia": "3:3-3:4",
+      "capitulo": 3,
+      "versiculos": [
+        3,
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "3:3-3:4",
+      "pagina_original": 1115,
+      "remissoes": [],
+      "texto": "Veja Mic. 03:09 , 10 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1115,
+        "rotulo_impresso": "3:3-3:4"
+      },
+      "citacoes_validadas": [],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      }
+    },
+    {
+      "id": "gen-sf-0029",
+      "referencia": "3:3",
+      "capitulo": 3,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "3:3",
+      "pagina_original": 1115,
+      "remissoes": [],
+      "texto": "funcionários dentro dela. Veja nota sobre v. 5. rugindo leões. As imagens do leão imundo eo lobo aqui descrever a natureza predatória e feroz dos funcionários corruptos do governo, cujo escritório era adequada para proteger e dar estabilidade à sociedade.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1115,
+        "rotulo_impresso": "3:3"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-sf-0030",
+      "referencia": "3:4",
+      "capitulo": 3,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "3:4",
+      "pagina_original": 1115,
+      "remissoes": [],
+      "texto": "Os seus profetas ... seus sacerdotes. Para condenações semelhantes de líderes espirituais de Israel, ver Hos. 04:05 , 6 ; É. 28:7 ; Jer. 05:31 ; 06:13 ; Mic. 3:5-8 , 11 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1115,
+        "rotulo_impresso": "3:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jer. 05:31",
+          "livro": "Jr",
+          "capitulo": 5,
+          "versiculo": 31
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0031",
+      "referencia": "3:5",
+      "capitulo": 3,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "3:5",
+      "pagina_original": 1115,
+      "remissoes": [],
+      "texto": "dentro dela. Sofonias contrasta a presença do Senhor em Jerusalém justo ea presença de liderança corrupta e injusta dentro dela (v. 3 ). A essência do compromisso da aliança de Deus é a promessa de Sua presença com o seu povo (Ex. 29:42-46 nota; . Num 14:14 ; . Is 43:2 ). Aqui, a presença de Deus ameaça julgamento ( Hos. 11:09 ), mas a mesma frase em 3:17 significa salvação.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1115,
+        "rotulo_impresso": "3:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex. 29:42",
+          "livro": "Ex",
+          "capitulo": 29,
+          "versiculo": 42
+        },
+        {
+          "texto": "Num 14:14",
+          "livro": "Nm",
+          "capitulo": 14,
+          "versiculo": 14
+        },
+        {
+          "texto": "Is 43:2",
+          "livro": "Is",
+          "capitulo": 43,
+          "versiculo": 2
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0032",
+      "referencia": "3:6-3:8",
+      "capitulo": 3,
+      "versiculos": [
+        6,
+        7,
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "3:6-3:8",
+      "pagina_original": 1116,
+      "remissoes": [],
+      "texto": "atenção se desloca de Jerusalém para as nações. O profeta observa julgamento anterior de Deus das nações (v. 6 ), que deveria ter sido uma lição para Jerusalém (v. 7 ), antes de virar para o julgamento futuro que o espera (v. 8 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1116,
+        "rotulo_impresso": "3:6-3:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-sf-0033",
+      "referencia": "3:7",
+      "capitulo": 3,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "3:7",
+      "pagina_original": 1116,
+      "remissoes": [],
+      "texto": "você vai aceitar a correção. Veja v 2 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1116,
+        "rotulo_impresso": "3:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-sf-0034",
+      "referencia": "3:9-3:20",
+      "capitulo": 3,
+      "versiculos": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 18
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 19
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 20
+        }
+      ],
+      "titulo": "3:9-3:20",
+      "pagina_original": 1116,
+      "remissoes": [],
+      "texto": "A reversão dramática: Acórdão é o prelúdio para restauração e purificação tanto em Israel e entre as nações (vv. 9 , 12 , 13 ). Em um hino de encerramento de louvor ( 3:14-20 ), o profeta canta do futuro reino do Senhor, Sua vitória sobre seus inimigos, eo Seu amor e presença com o seu povo. A igreja pode cantar essa música agora em comemoração da vitória de Cristo na Cruz ( Col. 2:15 ) e na expectativa de Seu triunfo quando Ele voltar ( 2 Tes. 1:5-10 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1116,
+        "rotulo_impresso": "3:9-3:20"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Col. 2:15",
+          "livro": "Cl",
+          "capitulo": 2,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0035",
+      "referencia": "3:9",
+      "capitulo": 3,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "3:9",
+      "pagina_original": 1116,
+      "remissoes": [],
+      "texto": "mudança ... um discurso puro. Para purificar os lábios ou é para purificar do pecado em geral ( Is. 6:5 ) ou para remover os nomes de deuses estrangeiros, dos lábios de um adorador ( Hos. 2:17 ). . dos povos Os gentios também irá invocar o Seu nome ( Is 52:15. ; 65:1 ; 66:18 ). todos eles podem invocar o nome do SENHOR . Contrastando com os idólatras de 1:05 , 6 . Veja Gen. 04:26 ; 1 Kin. 18:24 ; Jer. 10:25 ; Joel 2:32 ; Atos 02:21 ;Rom. 10:12 , 13 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1116,
+        "rotulo_impresso": "3:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is. 6:5",
+          "livro": "Is",
+          "capitulo": 6,
+          "versiculo": 5
+        },
+        {
+          "texto": "Is 52:15",
+          "livro": "Is",
+          "capitulo": 52,
+          "versiculo": 15
+        },
+        {
+          "texto": "Gen. 04:26",
+          "livro": "Gn",
+          "capitulo": 4,
+          "versiculo": 26
+        },
+        {
+          "texto": "1 Kin. 18:24",
+          "livro": "1Rs",
+          "capitulo": 18,
+          "versiculo": 24
+        },
+        {
+          "texto": "Jer. 10:25",
+          "livro": "Jr",
+          "capitulo": 10,
+          "versiculo": 25
+        },
+        {
+          "texto": "Joel 2:32",
+          "livro": "Jl",
+          "capitulo": 2,
+          "versiculo": 32
+        },
+        {
+          "texto": "Atos 02:21",
+          "livro": "At",
+          "capitulo": 2,
+          "versiculo": 21
+        },
+        {
+          "texto": "Rom. 10:12",
+          "livro": "Rm",
+          "capitulo": 10,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0036",
+      "referencia": "3:11",
+      "capitulo": 3,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "3:11",
+      "pagina_original": 1116,
+      "remissoes": [],
+      "texto": "queridos orgulhosamente exultantes. Veja Is. 2:12-18 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1116,
+        "rotulo_impresso": "3:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is. 2:12",
+          "livro": "Is",
+          "capitulo": 2,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0037",
+      "referencia": "3:12",
+      "capitulo": 3,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "3:12",
+      "pagina_original": 1116,
+      "remissoes": [],
+      "texto": "humilde e humilde. Estes são contrastados com os orgulhosos e arrogantes do v 11 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1116,
+        "rotulo_impresso": "3:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-sf-0038",
+      "referencia": "3:13",
+      "capitulo": 3,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "3:13",
+      "pagina_original": 1116,
+      "remissoes": [],
+      "texto": "aqueles que são deixados. Ver nota 02:07. deve fazer nenhuma injustiça. O remanescente será como Deus. Palavras idênticas são usadas do Senhor no versículo 5 . A meta principal da salvação é sempre crescente conformidade à imagem de Deus ( Mateus 5:48. ; . 1 Pedro 1:15 , 16 ).e falam mentiras. Contrastando com os idólatras fraudulentos de 01:09 . pastar e deitar-se. Uma frase comum profética ( Is 49:9. ; . Mic 07:14 ; . Jer 50:19 ; . Ez 34:14 ) retratando a segurança que vem de confiar em Deus e reconhecer Seu reinado (v. 15 ).não haverá quem os espante. Veja Mic. 04:04 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1116,
+        "rotulo_impresso": "3:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Mateus 5:48",
+          "livro": "Mt",
+          "capitulo": 5,
+          "versiculo": 48
+        },
+        {
+          "texto": "1 Pedro 1:15",
+          "livro": "1Pe",
+          "capitulo": 1,
+          "versiculo": 15
+        },
+        {
+          "texto": "Is 49:9",
+          "livro": "Is",
+          "capitulo": 49,
+          "versiculo": 9
+        },
+        {
+          "texto": "Jer 50:19",
+          "livro": "Jr",
+          "capitulo": 50,
+          "versiculo": 19
+        },
+        {
+          "texto": "Ez 34:14",
+          "livro": "Ez",
+          "capitulo": 34,
+          "versiculo": 14
+        }
+      ],
+      "links_notas": [
+        {
+          "livro": "Sf",
+          "capitulo": 2,
+          "versiculo": 7,
+          "origem_textual": "Ver nota 02:07"
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0039",
+      "referencia": "3:14",
+      "capitulo": 3,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "3:14",
+      "pagina_original": 1116,
+      "remissoes": [],
+      "texto": "filha de Sião. Esta personificação de Jerusalém é baseada na prática entre os poetas de personificando lugares e objetos em termos de gênero gramatical. A palavra para \"cidade\" em hebraico é feminino, e o profeta fala de Sião como \"filha\".",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1116,
+        "rotulo_impresso": "3:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-sf-0040",
+      "referencia": "3:15",
+      "capitulo": 3,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "3:15",
+      "pagina_original": 1116,
+      "remissoes": [],
+      "texto": ". julgamentos ... seus inimigos A base para a alegria no v 14 é explicado: ambos os julgamentos contra o povo de Deus e os inimigos que ameaçam eles são superados. Esta profecia se cumpra final em Jesus Cristo, que satisfez o juízo de Deus contra o pecado e venceu os inimigos de Deus através da Sua morte na cruz ( Rm 3:2325. ; Col. 2:15 nota). O Rei de Israel ... no meio de vós. Veja João 1:49 . A promessa de habitação de Deus no meio do Seu povo aponta para Cristo, o Rei de Israel ( João 1:49 ) e da glória de Deus encarnado (Ex. 26 nota; João 1:14 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1116,
+        "rotulo_impresso": "3:15"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Col. 2:15",
+          "livro": "Cl",
+          "capitulo": 2,
+          "versiculo": 15
+        },
+        {
+          "texto": "João 1:49",
+          "livro": "Jo",
+          "capitulo": 1,
+          "versiculo": 49
+        },
+        {
+          "texto": "João 1:49",
+          "livro": "Jo",
+          "capitulo": 1,
+          "versiculo": 49
+        },
+        {
+          "texto": "João 1:14",
+          "livro": "Jo",
+          "capitulo": 1,
+          "versiculo": 14
+        }
+      ]
+    },
+    {
+      "id": "gen-sf-0041",
+      "referencia": "3:17",
+      "capitulo": 3,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "3:17",
+      "pagina_original": 1117,
+      "remissoes": [],
+      "texto": "ele se deleitará em ti com alegria. Este prazer é fundamentada no caráter de Deus, que \"delícias em benignidade\" ( Mic. 07:18 ). ele vai acalmar você pelo seu amor. A frase traduzida como \"calma você\" também pode ser traduzida como \"é calma\" ou \"descansa.\" No contexto mais amplo de Deus foi revelado como o Guerreiro \"poderoso para salvar.\" O primeiro grito de guerra ( 01:14 ) é agora acalmou com a vitória eo relacionamento amoroso entre Deus eo Seu povo. Purga e transformar o trabalho do Senhor da graça cria um povo renovadas que reconhecem seu governo e confiança em Seu nome (v. 12 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1117,
+        "rotulo_impresso": "3:17"
+      },
+      "citacoes_validadas": []
+    }
+  ],
+  "artigos": [],
+  "remissoes": []
+}

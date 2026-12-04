@@ -1,0 +1,1685 @@
+{
+  "schema": "notas-genebra-v1",
+  "livro": "Rt",
+  "titulo": "Rute",
+  "fonte": {
+    "titulo": "Bíblia de Estudo de Genebra",
+    "arquivo": "biblia-de-estudo-genebra.pdf",
+    "paginas_pdf": [
+      314,
+      320
+    ],
+    "observacao": "Texto transcrito do PDF fornecido; inconsistências linguísticas da fonte não foram corrigidas por suposição."
+  },
+  "estado_editorial": "revisao_estrutural_lote_2_com_pendencias",
+  "notas": [
+    {
+      "id": "gen-rt-0001",
+      "referencia": "1:1-1:5",
+      "capitulo": 1,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "1:1-1:5",
+      "pagina_original": 314,
+      "remissoes": [],
+      "texto": "O prefácio se move rapidamente através do fundo necessário (tempo, lugar e fonte de conflito), preparando o palco para as cenas que se seguem.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 314,
+        "rotulo_impresso": "1:1-1:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0002",
+      "referencia": "1:1",
+      "capitulo": 1,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "1:1",
+      "pagina_original": 314,
+      "remissoes": [],
+      "texto": "Nos dias. Em hebraico esta é uma fórmula padrão para a abertura de um livro histórico. O período dos juízes em Israel era famoso como um momento de instabilidade e apostasia. uma fome. Eventos no Livro de Rute ligar a maldição de fome, e sua reversão correspondente em bênção. As fomes eram às vezes um sinal de desagrado divino ( 1 Kin. 17:01 ). Naomi ( 01:21 ) amargamente reconhece mão soberana de Deus em suas circunstâncias, e, em qualquer caso, os eventos nunca estão fora de seu decreto. país de Moabe. Lit. \"campos de Moabe\". moabitas, que estavam relacionadas com Israel através de Lot ( Gn 19:37 ), partes ocupadas da região central da Transjordânia em vários momentos. Embora Deus protegeu-os em primeiro lugar dos invasores israelitas ( Deut. 02:09 ), os moabitas foram subjugados por Saul ( 1 Sam. 14:47 ) e depois por David ( 2 Sam. 08:02 ). Veja também Deut. 23:03 . Houve alguns períodos de relações amistosas, com intercâmbio cultural e econômico considerável, como mostrado pela colocação de David de seus pais com o rei de Moabe, enquanto ele era um fugitivo ( 1 Sam. 22:03 ). Permanência de Elimelech em Moab tem lugar durante um desses períodos.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 314,
+        "rotulo_impresso": "1:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Kin. 17:01",
+          "livro": "1Rs",
+          "capitulo": 17,
+          "versiculo": 1
+        },
+        {
+          "texto": "Gn 19:37",
+          "livro": "Gn",
+          "capitulo": 19,
+          "versiculo": 37
+        },
+        {
+          "texto": "Deut. 02:09",
+          "livro": "Dt",
+          "capitulo": 2,
+          "versiculo": 9
+        },
+        {
+          "texto": "Deut. 23:03",
+          "livro": "Dt",
+          "capitulo": 23,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-rt-0003",
+      "referencia": "1:2",
+      "capitulo": 1,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "1:2",
+      "pagina_original": 314,
+      "remissoes": [],
+      "texto": "Elimelech. Embora a história poderia ter culminou com a prestação de um herdeiro imediato para o Elimelech falecido de Deus, o drama enfatiza o papel das mulheres na família ( 04:14 , 16 ) e do significado que passa de Elimelech como um controle remoto ancestral de Davi ( 4:17-22 ). Naomi. Lit. \"Agradável\" (vv. 20-21 ). A história de Naomi é contada pela primeira vez.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 314,
+        "rotulo_impresso": "1:2"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0004",
+      "referencia": "1:4",
+      "capitulo": 1,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "1:4",
+      "pagina_original": 314,
+      "remissoes": [],
+      "texto": "esposas moabitas. Essa ação não foi proibido, embora Deut. 23:3-6 proibiria o acesso descendentes do sexo masculino para o templo. A ironia é que um herdeiro, e um ancestral do grande rei Davi, viria através de um desses estrangeiros.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 314,
+        "rotulo_impresso": "1:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 23:3",
+          "livro": "Dt",
+          "capitulo": 23,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-rt-0005",
+      "referencia": "1:5",
+      "capitulo": 1,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "1:5",
+      "pagina_original": 314,
+      "remissoes": [],
+      "texto": "a mulher ficou sem. Naomi era um velho, mulher estéril, em um país estrangeiro, com dois alienígenas e sem filhos filhas-de-lei. Ela parece uma perspectiva improvável para qualquer papel na história da aliança do Senhor da redenção.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 314,
+        "rotulo_impresso": "1:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0006",
+      "referencia": "1:6-1:7",
+      "capitulo": 1,
+      "versiculos": [
+        6,
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "1:6-1:7",
+      "pagina_original": 314,
+      "remissoes": [],
+      "texto": "Estes versos definir o cenário para vv. 8-18 . As mulheres devem decidir quais os fatores que vão determinar seus caminhos: encontrar um marido e ter filhos, vivendo em seu próprio país, estar perto de sua família, ou, finalmente, por Rute, confiando no Senhor, como Deus soberano. O amor de Naomi para suas filhas-de-lei, e sua reação a experiências amargas na mão de Deus, dominam a cena. A decisão de Rute e seu voto irrevogável de fidelidade ao povo de Noemi e seu Deus, diz muito sobre o impacto de caráter e fé de Naomi em sua filha-de-lei.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 314,
+        "rotulo_impresso": "1:6-1:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0007",
+      "referencia": "1:6",
+      "capitulo": 1,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "1:6",
+      "pagina_original": 314,
+      "remissoes": [],
+      "texto": "o SENHOR havia visitado o seu povo. Uma nota de esperança é soado. A história de Rute nunca perde de vista de Deus, cujo amor fiel determina história.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 314,
+        "rotulo_impresso": "1:6"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0008",
+      "referencia": "1:9-1:10",
+      "capitulo": 1,
+      "versiculos": [
+        9,
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "1:9-1:10",
+      "pagina_original": 314,
+      "remissoes": [],
+      "texto": "voltaremos com você. Esta declaração inicial de ambas as filhas aumenta a tensão dramática.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 314,
+        "rotulo_impresso": "1:9-1:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0009",
+      "referencia": "1:11",
+      "capitulo": 1,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "1:11",
+      "pagina_original": 315,
+      "remissoes": [],
+      "texto": "Tenho eu ainda filhos. palestra de Naomi de levantar filhos para substituir os maridos ausentes apenas exagera sua perda. A idéia em si pode referir-se a lei do casamento levirato. De acordo com esta lei, se um homem morreu deixando uma viúva, seu irmão era obrigado a casar com a viúva, tomando seu lugar e preservando as linhas da família ( Deut. 25:5 , 6 ). Houve também um costume que quando alguém morria um parente próximo (ou \"redentor\") era para comprar (ou \"redimir\") espólio do falecido. Apenas como esses costumes funcionava na história de Rute e Boaz é uma questão de debate contínuo (02:20 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 315,
+        "rotulo_impresso": "1:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 25:5",
+          "livro": "Dt",
+          "capitulo": 25,
+          "versiculo": 5
+        }
+      ]
+    },
+    {
+      "id": "gen-rt-0010",
+      "referencia": "1:15",
+      "capitulo": 1,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "1:15",
+      "pagina_original": 315,
+      "remissoes": [],
+      "texto": "seus deuses. Um novo elemento é introduzido. Até agora, ela poderia ter sido assumido que as filhas haviam se tornado adoradores do Senhor. Agora torna-se claro que a escolha da pátria é uma escolha a favor ou contra o verdadeiro Deus. No contexto da escolha de Orfa, a coragem ea beleza da declaração de Rute (vv. 16-17 ) é ainda mais evidente. De Outsider a real ancestral. Elimelech, efrateu de Belém de Judá, levou sua esposa Naomi e seus dois filhos de Moabe. Ambos os filhos se casaram com mulheres moabitas, mas depois de Elimelech e os filhos tinham morrido, Naomi decidiu voltar para Judá. Sua moabita filha-de-lei Rute retruned a Belém com ela. Rute conheceu e casou com parente Boaz de Naomi, tornando-se a bisavó de Davi, rei de Israel.1:19-21 Naomi ... vazio. questão das mulheres (v. 19 ) expressa seu espanto que esta mulher, cujas circunstâncias refletiram uma vez que seu nome (\"agradável\"), já deve ter caído A imagem não pode ser exibida. Talvez o computador não tenha memória suficiente para abrir a imagem ou talvez ela esteja corrompida. Reinicie o computador e abra o arquivo novamente. Se ainda assim aparecer o x vermelho, poderá ser necessário excluir a imagem e inseri-la novamente. sobre esses tempos difíceis. Que Naomi não hesita em dizer que foi obra do Senhor. Ela não dá uma razão, e que o narrador não sugere nada, sobre por que ela estava sofrendo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 315,
+        "rotulo_impresso": "1:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0011",
+      "referencia": "1:22",
+      "capitulo": 1,
+      "versiculos": [
+        22
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 22
+        }
+      ],
+      "titulo": "1:22",
+      "pagina_original": 316,
+      "remissoes": [],
+      "texto": "Rute, a moabita. Ela não é qualquer Rute. Para a história, é fundamental que ela seja lembrado como o estrangeiro ( 01:04 ; 02:02 , 6 , 21 , 04:05 , 10 ; especialmente 2:10). Além disso, o leitor pode ser solicitado a pensar ancestral de Rute, a filha de Ló, e os começos incestuosas da nação moabita ( Gênesis 19:30-38 ). Em ambos os casos, o problema é a esterilidade ou a falta de um filho homem. colheita da cevada. calendários cedo, como o calendário Gezer do século X AC , meses associados com o ciclo agrícola. Cevada foi o primeiro dos cereais a ser colhida, em abril; trigo foi o último. Na tradição mais tarde, as de cevada e do trigo passou a ser identificada com as festas de Páscoa e Pentecostes. A época de colheita foi um momento de celebração, regozijando-se juntos diante de Deus, e lembrar-se dos pobres. O desenvolvimento da narrativa está ligada a este regime. As mulheres voltam para casa no momento da colheita da cevada, um tempo do favor de Deus eo início da restauração frutífero para Naomi.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 316,
+        "rotulo_impresso": "1:22"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 19:30",
+          "livro": "Gn",
+          "capitulo": 19,
+          "versiculo": 30
+        }
+      ]
+    },
+    {
+      "id": "gen-rt-0012",
+      "referencia": "2:1-2:23",
+      "capitulo": 2,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 18
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 19
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 20
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 21
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 22
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 23
+        }
+      ],
+      "titulo": "2:1-2:23",
+      "pagina_original": 316,
+      "remissoes": [],
+      "texto": "O capítulo dois introduz o último personagem principal, Boaz, eo tema principal, o do parente próximo, ou redentor, que tem certas responsabilidades para a família e propriedade de um parente que morre (02:20 nota). O narrador, que já sabe o que está à frente, dá apenas uma dica com a descrição de Boaz como \"parente\" em v 1 . Somente após a bondade natural de Boaz, ea cativante natural de Rute, tomaram seu curso, não Naomi revelar a chave de toda a história: Boaz é um \"parente próximo\" ( 02:20 ). Mesmo assim, não houve reivindicações são feitas; não há apelo ao costume. Eventos devem esperar sua vez, enquanto esquemas de Noemi, Rute serve tranquilamente, e Boaz termina a colheita. No entanto, Deus já tinha fornecido uma resposta através da lei ( Lv. 25 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 316,
+        "rotulo_impresso": "2:1-2:23"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0013",
+      "referencia": "2:1",
+      "capitulo": 2,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "2:1",
+      "pagina_original": 316,
+      "remissoes": [],
+      "texto": "relativo. Ou \"amigo\". O texto hebraico deixa o estado técnico de Boaz clara, mas a história se desenrola como se ele fosse o \"redentor mais próximo\", descrito em Lev. 25:25 , cuja responsabilidade se refere principalmente, mas não exclusivamente para a propriedade de um parente pobre ( 1:11 ; 2:20 e notas). Mais tarde (por exemplo, 02:20 ; 03:09 ) Boaz será identificado como tal \"parente próximo\", mas neste momento ele é apresentado a preparar o leitor para a ocorrência que coloca Rute em seu campo. digno. O hebraico significa geralmente um lutador excelente, mas aqui isso significa alguém poderoso e importante na sociedade.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 316,
+        "rotulo_impresso": "2:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0014",
+      "referencia": "2:2",
+      "capitulo": 2,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "2:2",
+      "pagina_original": 316,
+      "remissoes": [],
+      "texto": "Deixa-me ir ao campo. iniciativa de Rute, na superfície, é simplesmente para manter-se vivo e Naomi, de acordo com um costume codificado em Levítico ( 19:910 ; 23:22 ) e Deuteronômio ( 24:19 ). Como as pessoas pobres, Rute e Naomi receberia alguma ajuda, mas muito mais está para vir a caminho. A dica desta disposição é dada em pedido lamentoso de Rute que ela possa recolher \"depois daquele a cujos olhos eu achar graça.\"",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 316,
+        "rotulo_impresso": "2:2"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0015",
+      "referencia": "2:3",
+      "capitulo": 2,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "2:3",
+      "pagina_original": 316,
+      "remissoes": [],
+      "texto": "ela passou a vir. Parece que ela veio para o campo de seu parente, por coincidência, mas Deus está causando o evento.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 316,
+        "rotulo_impresso": "2:3"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0016",
+      "referencia": "2:4",
+      "capitulo": 2,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "2:4",
+      "pagina_original": 316,
+      "remissoes": [],
+      "texto": "eis. chegada de Boaz satisfaz as expectativas criadas em vv. 1-3 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 316,
+        "rotulo_impresso": "2:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0017",
+      "referencia": "2:6-2:7",
+      "capitulo": 2,
+      "versiculos": [
+        6,
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "2:6-2:7",
+      "pagina_original": 316,
+      "remissoes": [],
+      "texto": "A resposta do servo estabelece personagem de Rute. Ela é fiel, tendo chegado ainda na sua juventude a um país estrangeiro para o bem de seu parente. Ela é modesta, pedindo permissão para o que poderia ter sido considerado um direito. Ela é trabalhadora, tendo sido ocupado desde a manhã.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 316,
+        "rotulo_impresso": "2:6-2:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0018",
+      "referencia": "2:7",
+      "capitulo": 2,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "2:7",
+      "pagina_original": 317,
+      "remissoes": [],
+      "texto": "entre os molhos. pedido de Rute parece não ir além do que era seu direito como uma viúva ( 24:19-21 Deut. ). Mas a resposta de Boaz provará vão muito além da exigência legal (v. 15 ). continuou. Isso geralmente é levado para significar que ela estava trabalhando toda a manhã, mas isso poderia significar que ela estava esperando por seu pedido a ser concedido pelo proprietário do campo. É mais provável que ele se refere ao trabalho, desde que ela interrompeu a manhã com um descanso.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 317,
+        "rotulo_impresso": "2:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0019",
+      "referencia": "2:8-2:12",
+      "capitulo": 2,
+      "versiculos": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "2:8-2:12",
+      "pagina_original": 317,
+      "remissoes": [],
+      "texto": "Eventos desdobrar rapidamente Boaz aceder ao pedido e oferece sua proteção e provisão (vv. 8-9 ). Rute reconhece seu favor a ela, um \"estrangeiro\" indignos (v. 10 ). Só então (vv. 11-12 ) é que a narrativa dar alguma idéia do trabalho providencial de Deus. Boaz conheceu já que Rute é nenhum estrangeiro comum. Ela tomou \"refúgio\" de acordo com as \"asas\" do Senhor, e ela receberá \"uma plena recompensa\" Dele (v. 12 ).Apesar de ser um estrangeiro, a lealdade de Rute a Deus se tornará um elementochave no grande plano de redenção de Deus. O plano será elaborado por meio de Davi, o rei aliança, e por meio de Cristo, de David maior Filho. A recompensa da fé de Rute longe transcende o tempo e as circunstâncias locais.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 317,
+        "rotulo_impresso": "2:8-2:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0020",
+      "referencia": "2:14-2:16",
+      "capitulo": 2,
+      "versiculos": [
+        14,
+        15,
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "2:14-2:16",
+      "pagina_original": 317,
+      "remissoes": [],
+      "texto": "permissão de Boaz é claramente extraordinário.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 317,
+        "rotulo_impresso": "2:14-2:16"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0021",
+      "referencia": "2:14",
+      "capitulo": 2,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "2:14",
+      "pagina_original": 317,
+      "remissoes": [],
+      "texto": "vinho. Esta era uma bebida de leite, mas refrescante ou mergulho (cf. Num.. 06:03 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 317,
+        "rotulo_impresso": "2:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0022",
+      "referencia": "2:17",
+      "capitulo": 2,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "2:17",
+      "pagina_original": 317,
+      "remissoes": [],
+      "texto": "bateu para fora ... quase um efa. batendo o grão, ou trilha continuamente, separados os grãos de casca de sementes, palha e talos. Um efa era cerca de meio alqueire, uma grande quantidade de ter recolhido.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 317,
+        "rotulo_impresso": "2:17"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0023",
+      "referencia": "2:18",
+      "capitulo": 2,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "2:18",
+      "pagina_original": 317,
+      "remissoes": [],
+      "texto": "o que o alimento que ela tinha de sobra. Isso seria o que ela tinha reservado de sua refeição do meio-dia (v. 14 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 317,
+        "rotulo_impresso": "2:18"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0025",
+      "referencia": "2:23",
+      "capitulo": 2,
+      "versiculos": [
+        23
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 23
+        }
+      ],
+      "titulo": "2:23",
+      "pagina_original": 317,
+      "remissoes": [],
+      "texto": "até o final de ... safras. O atraso de dois meses se prepara para o incidente eira (cap. 3 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 317,
+        "rotulo_impresso": "2:23"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0026",
+      "referencia": "3:1-3:18",
+      "capitulo": 3,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "3:1-3:18",
+      "pagina_original": 318,
+      "remissoes": [],
+      "texto": "Agora, a narrativa se move em direção a resolução. Em uma visita à meia-noite, Rute realiza e se expande o plano de Naomi, colocando sua própria reputação e todas as suas expectativas em risco. Ela afirma que a proteção de Boaz como um \"redentor\" (v. 9 ). Sua confiança em seu caráter é justificada, e ela está ileso. Atividade de Deus nos bastidores continua sem interrupção. Mas, mesmo neste momento, a contratação deve ser adiada; há um parente mais próximo ( 03:12 ), e Boaz, um homem de grande honra, não vai descansar até que esse obstáculo é removido.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 318,
+        "rotulo_impresso": "3:1-3:18"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0027",
+      "referencia": "3:1",
+      "capitulo": 3,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "3:1",
+      "pagina_original": 318,
+      "remissoes": [],
+      "texto": "As duas filhas de como Ló ( Gênesis 19:31-32 ), Noemi e Rute tinha perdido seus maridos e filhos. Mais uma vez, Naomi agiu para preservar a sua linhagem familiar, mas de forma bastante diferente de filhas de Ló. descanso para você. Isso significa que Rute deveria se casar, uma necessidade que Naomi tinha tomado a peito ( 01:09 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 318,
+        "rotulo_impresso": "3:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 19:31",
+          "livro": "Gn",
+          "capitulo": 19,
+          "versiculo": 31
+        }
+      ]
+    },
+    {
+      "id": "gen-rt-0028",
+      "referencia": "3:3-3:4",
+      "capitulo": 3,
+      "versiculos": [
+        3,
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "3:3-3:4",
+      "pagina_original": 318,
+      "remissoes": [],
+      "texto": "As instruções, apresentadas para Rute tão precisamente, tem forte conotação de intriga. eira. Esta foi uma área desmatada em grão foi esmagado ou rasgado para separar o joio, palha e grãos. A colheita foi então peneirada, ou jogado para o ar para que o vento soprar a palha e deixar os grãos caem diretamente no chão. Tudo isso aconteceu na primavera, no momento dos festivais de colheita. O profeta Oséias refere-se à eira como um local comum de imoralidade sexual ( Hos. 09:01 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 318,
+        "rotulo_impresso": "3:3-3:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0029",
+      "referencia": "3:4",
+      "capitulo": 3,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "3:4",
+      "pagina_original": 318,
+      "remissoes": [],
+      "texto": "descobrir seus pés. Uma comparação entre esta cena com a história das filhas de Ló ( Gênesis 19:30-38 ) é instrutiva. Por sugestão de Naomi, Rute estava se aproximando Boaz com alguma ousadia. Mas seu objetivo era tornar-se engajados. Sua resposta (v. 9 ), mostra que ela não estava pensando em engravidar fora do casamento. deitar-se. Rute fica pacientemente aos pés de Boaz, até que ele acorda (vv. 8-9 ); nada impróprio acontece entre eles durante a noite (v. 11 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 318,
+        "rotulo_impresso": "3:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 19:30",
+          "livro": "Gn",
+          "capitulo": 19,
+          "versiculo": 30
+        }
+      ]
+    },
+    {
+      "id": "gen-rt-0030",
+      "referencia": "3:7",
+      "capitulo": 3,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "3:7",
+      "pagina_original": 318,
+      "remissoes": [],
+      "texto": "alegre. Boaz tinha bebido, mas não era bêbado. Depois de todo o trabalho e festividade do dia, Boaz foi para \"o fim de um monte de grãos\", um lugar onde Rute foi capaz de encontrá-lo em privado. A providência de Deus estava abrindo um caminho para ela.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 318,
+        "rotulo_impresso": "3:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0031",
+      "referencia": "3:9",
+      "capitulo": 3,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "3:9",
+      "pagina_original": 318,
+      "remissoes": [],
+      "texto": "Abra suas asas sobre o seu servo. Veja nota de texto. Ez. 16:08 explica o idioma. Rute pede diretamente para o favor do casamento, embora as instruções de Naomi não eram tão ousado (v. 4 ). redentor. A lei não especifica o casamento como a responsabilidade de tal pessoa, embora uma extensão de Lev. 25 pode facilmente ser imaginado. Nome e propriedade de Malom será preservada ( 04:10 ), o que sugere que o casamento levirato, mas é difícil ver como Deut. 25:5-6 poderia ser rigorosamente aplicada. Veja Introdução: Dificuldades Interpretativo e nota sobre 02:20. Mais uma vez, Rute vai muito além do plano especificado de Naomi.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 318,
+        "rotulo_impresso": "3:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ez. 16:08",
+          "livro": "Ez",
+          "capitulo": 16,
+          "versiculo": 8
+        },
+        {
+          "texto": "Deut. 25:5",
+          "livro": "Dt",
+          "capitulo": 25,
+          "versiculo": 5
+        }
+      ]
+    },
+    {
+      "id": "gen-rt-0032",
+      "referencia": "3:10",
+      "capitulo": 3,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "3:10",
+      "pagina_original": 318,
+      "remissoes": [],
+      "texto": "bondade. Lit. \"Aliança de amor.\" Ao longo do livro, seu amor da aliança de Deus ( 1:08 ; 02:20 ) é espelhado pelo de Rute ( 1:08 , 16-17 ). Agora, sua fidelidade é provado como (a) ela invoca os deveres de um parente próximo, e (b), ela se recusou a seguir qualquer um dos homens jovens. A \"bondade\" Boaz se refere é, evidentemente, a proposta de Rute a seguir o costume que daria um herdeiro para Naomi.o primeiro. Ou seja, quando ela escolheu para acompanhar Naomi.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 318,
+        "rotulo_impresso": "3:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0033",
+      "referencia": "3:11",
+      "capitulo": 3,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "3:11",
+      "pagina_original": 319,
+      "remissoes": [],
+      "texto": "uma mulher digna. Isso é o equivalente feminino da frase hebraica em 02:01 . Rute passou de ser um moabita e servo para se tornar atraente para Boaz como um possível parceiro de casamento.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 319,
+        "rotulo_impresso": "3:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0034",
+      "referencia": "3:12",
+      "capitulo": 3,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "3:12",
+      "pagina_original": 319,
+      "remissoes": [],
+      "texto": "um mais perto do que eu redentor Boaz repente menciona um fator complicador. Se Naomi estava pensando de um parente, por que este parente mais próximo não apresentou mais cedo? O costume de redenção parece estar levando a uma solução, mas agora ele cria um problema ao longo do caminho. O engajamento deve ser adiada.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 319,
+        "rotulo_impresso": "3:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0035",
+      "referencia": "3:15",
+      "capitulo": 3,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "3:15",
+      "pagina_original": 319,
+      "remissoes": [],
+      "texto": "de seis medidas de cevada. Este dom de cevada mostra magnanimidade de Boaz para Rute (v. 17 ), e é um símbolo de mudança de propriedade de Naomi ( 01:21 ). Rute recebe grão de Boaz como emblema de seu futuro fecundidade.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 319,
+        "rotulo_impresso": "3:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0036",
+      "referencia": "3:16",
+      "capitulo": 3,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "3:16",
+      "pagina_original": 319,
+      "remissoes": [],
+      "texto": "Como você se saiu. As mesmas palavras hebraicas são traduzidas \"Quem é você?\" no v 9 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 319,
+        "rotulo_impresso": "3:16"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0037",
+      "referencia": "3:18",
+      "capitulo": 3,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "3:18",
+      "pagina_original": 319,
+      "remissoes": [],
+      "texto": "Espera. Este é um toque irônico, pois o tempo de espera será muito curto. Que Naomi não espere uma conclusão a demorar muito a chegar.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 319,
+        "rotulo_impresso": "3:18"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0038",
+      "referencia": "4:1-4:17",
+      "capitulo": 4,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "4:1-4:17",
+      "pagina_original": 319,
+      "remissoes": [],
+      "texto": "O quarto capítulo traz o propósito divino por trás da decisão original de Rute para acompanhar Naomi e Deus de Noemi. As disposições necessárias parecem transformar em uma combinação de levirato ( Deut. 25:5-10 ) e as leis para um parente redentor ( Lev. 25 ). Rute é tida como uma mulher, e as bênçãos antigos para fecundidade são invocados. A amargura de Naomi se transforma em alegria, e seu neto é tornar-se o avô do rei Davi. Nestes eventos providência oculta do Senhor é revelado.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 319,
+        "rotulo_impresso": "4:1-4:17"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 25:5",
+          "livro": "Dt",
+          "capitulo": 25,
+          "versiculo": 5
+        }
+      ]
+    },
+    {
+      "id": "gen-rt-0039",
+      "referencia": "4:1",
+      "capitulo": 4,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "4:1",
+      "pagina_original": 319,
+      "remissoes": [],
+      "texto": "o portão. O saguão de uma cidade era um local habitual de negócios jurídicos e comerciais. amigo. Boaz devia saber o nome do homem. O narrador cita Boaz com uma frase indefinida, algo como a expressão Inglês \"fulano de tal.\" Talvez ele não queria para lembrar uma pessoa egoísta em sua história.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 319,
+        "rotulo_impresso": "4:1"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0040",
+      "referencia": "4:2",
+      "capitulo": 4,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "4:2",
+      "pagina_original": 319,
+      "remissoes": [],
+      "texto": "tomou dez homens. Não há nenhuma exigência legal gravadas para um determinado número de homens. A tradição judaica mais tarde por que dez homens compõem um quorum para a adoração pode derivar este incidente. Em uma cultura rural, onde o uso da escrita é limitado, é importante para um contrato a ser feita com um número de testemunhas oficiais.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 319,
+        "rotulo_impresso": "4:2"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0041",
+      "referencia": "4:3",
+      "capitulo": 4,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "4:3",
+      "pagina_original": 319,
+      "remissoes": [],
+      "texto": "vender o pedaço de terra. Esta venda é um novo elemento surpreendente, nenhum indício de que foi dado até agora. Detalhes sobre a venda não são necessários para a história e são omitidos.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 319,
+        "rotulo_impresso": "4:3"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0042",
+      "referencia": "4:5",
+      "capitulo": 4,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "4:5",
+      "pagina_original": 319,
+      "remissoes": [],
+      "texto": "você também adquirir Rute. Esta associação de Rute e Naomi sob as leis sobre a propriedade e família de um parente falecido é uma aplicação incomum das leis. Mas uma compreensão destes detalhes não é essencial para a finalidade da narrativa.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 319,
+        "rotulo_impresso": "4:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0043",
+      "referencia": "4:7",
+      "capitulo": 4,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "4:7",
+      "pagina_original": 319,
+      "remissoes": [],
+      "texto": "descalçou a sandália. Pouco se sabe sobre o simbolismo deste costume. Seu ponto era claramente para confirmar a transação de forma legal. Veja Deut. 25:9-10 (uma configuração diferente) e Amós 8:06 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 319,
+        "rotulo_impresso": "4:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 25:9",
+          "livro": "Dt",
+          "capitulo": 25,
+          "versiculo": 9
+        },
+        {
+          "texto": "Amós 8:06",
+          "livro": "Am",
+          "capitulo": 8,
+          "versiculo": 6
+        }
+      ]
+    },
+    {
+      "id": "gen-rt-0044",
+      "referencia": "4:10",
+      "capitulo": 4,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "4:10",
+      "pagina_original": 320,
+      "remissoes": [],
+      "texto": ". perpetuar o nome do falecido O desaparecimento de um nome era considerado uma desgraça extrema ( 1 Sam 24:21. ; 2 Sam 14:07. ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 320,
+        "rotulo_impresso": "4:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0045",
+      "referencia": "4:11",
+      "capitulo": 4,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "4:11",
+      "pagina_original": 320,
+      "remissoes": [],
+      "texto": "como Raquel e Lia. Estas são as duas esposas de Jacob (Israel), que eram as mães, seja naturalmente ou por meio de suas empregadas domésticas Zilpa e Bila, de todos os filhos de Israel, os chefes das doze tribos. Efrata ... Belém. Assim como em 1:1-2 , esses nomes de lugares, associados com David, é dado especial destaque.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 320,
+        "rotulo_impresso": "4:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0046",
+      "referencia": "4:12",
+      "capitulo": 4,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "4:12",
+      "pagina_original": 320,
+      "remissoes": [],
+      "texto": "ser como ... Perez. Numa época muito mais cedo, Judá tornou-se o pai de Perez porque Onan se recusou a cumprir a sua obrigação, como um parente próximo ( Gênesis 38:29 ). Perez se tornou um símbolo da prole frutífera. Agora, da mesma forma Boaz torna-se o pai de Obede (v. 21 ), porque a outra pessoa se recusou a cumprir a obrigação de levirato. Apesar de falhas humanas, a linha messiânica foi preservada ( Matt. 01:03 , 5 , 16 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 320,
+        "rotulo_impresso": "4:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 38:29",
+          "livro": "Gn",
+          "capitulo": 38,
+          "versiculo": 29
+        },
+        {
+          "texto": "Matt. 01:03",
+          "livro": "Mt",
+          "capitulo": 1,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-rt-0047",
+      "referencia": "4:14-4:17",
+      "capitulo": 4,
+      "versiculos": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "4:14-4:17",
+      "pagina_original": 320,
+      "remissoes": [],
+      "texto": "elogios das mulheres celebrar o cumprimento da aliança de amor de Deus para Naomi. Sua filha-de-lei Rute é mais para ela do que sete filhos seria (v. 15 ). Além disso, a Naomi de fato tem um filho de seu neto Obede (v. 17 ). Ele se tornará o avô de David.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 320,
+        "rotulo_impresso": "4:14-4:17"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-rt-0048",
+      "referencia": "4:16",
+      "capitulo": 4,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "4:16",
+      "pagina_original": 320,
+      "remissoes": [],
+      "texto": "Naomi levou a criança. Possivelmente, isso significa que houve um processo formal de adoção. Seja qual for o caso, esta cena final é o fim do que é verdadeiramente \"História de Naomi.\" A viúva triste que pensou que ela havia retornado vazio (happy 1:21 ) foi preenchido além das expectativas ( Salmos 126:5 , 6 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 320,
+        "rotulo_impresso": "4:16"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Salmos 126:5",
+          "livro": "Sl",
+          "capitulo": 126,
+          "versiculo": 5
+        }
+      ],
+      "texto_fonte_original": "Naomi levou a criança. Possivelmente, isso significa que houve um processo formal de adoção. Seja qual for o caso, esta cena final é o fim do que é verdadeiramente \"História de Naomi.\" A viúva triste que pensou que ela havia retornado vazio (happy 1:21 ) foi preenchido além das expectativas ( Ester. 126:5 , 6 ).",
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "nome_livro_incompativel",
+            "original": "Ester. 126:5",
+            "corrigido": "Salmos 126:5",
+            "metodo": "Ester não possui este capítulo; o versículo foi encontrado em Salmos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gen-rt-0049",
+      "referencia": "4:18-4:22",
+      "capitulo": 4,
+      "versiculos": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 18
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 19
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 20
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 21
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 22
+        }
+      ],
+      "titulo": "4:18-4:22",
+      "pagina_original": 320,
+      "remissoes": [],
+      "texto": "A genealogia de fechamento (Introdução: Características e temas) muda o foco de Naomi volta para Boaz, e cumpre um propósito maior da narrativa. A genealogia começa com Perez, alguém que poderia \"quebrar\" ( Gênesis 38:29 , nota de texto), e com quem as mulheres da sua bênção lembrado como o filho vigoroso do Tamar (v. 12 ). Como Rute, Tamar se tornou um ancestral de Davi de uma forma inesperada. Para os leitores do Novo Testamento, David não é o fim de provisões de Deus para o povo de Sua escolha, sua noiva aliança. Mas, para seu próprio tempo, a jornada de Rute tinha atingido o seu objetivo por Deus. A linha real de Cristo ( 04:22 ) O PRIMEIRO LIVRO DE",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 320,
+        "rotulo_impresso": "4:18-4:22"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 38:29",
+          "livro": "Gn",
+          "capitulo": 38,
+          "versiculo": 29
+        }
+      ]
+    }
+  ],
+  "artigos": [],
+  "remissoes": []
+}

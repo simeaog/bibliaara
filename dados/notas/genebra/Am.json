@@ -1,0 +1,5703 @@
+{
+  "schema": "notas-genebra-v1",
+  "livro": "Am",
+  "titulo": "Amós",
+  "fonte": {
+    "titulo": "Bíblia de Estudo de Genebra",
+    "arquivo": "biblia-de-estudo-genebra.pdf",
+    "paginas_pdf": [
+      1056,
+      1076
+    ],
+    "observacao": "Texto transcrito do PDF fornecido; inconsistências linguísticas da fonte não foram corrigidas por suposição."
+  },
+  "estado_editorial": "revisao_estrutural_lote_2_com_pendencias",
+  "notas": [
+    {
+      "id": "gen-am-0001",
+      "referencia": "1:1",
+      "capitulo": 1,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "1:1",
+      "pagina_original": 1056,
+      "remissoes": [],
+      "texto": "Amos se apresenta e sua profecia, especificando o tempo em que a palavra de Deus veio a ele. As palavras de Amós. mensagens do profeta são introduzidas com esta fórmula (cf. Jer. 01:01 ). A frase tem um fundo aliança ( Deut. 1:01 : \"Estas são as palavras que Moisés falou.\"). Especificamente, o profeta Amós é mensageiro processo da aliança de Deus, trazendo terno de Deus contra o desobediente Israel. pastores. O termo hebraico, provavelmente, refere-se aos detentores de um tipo particular de ovelha conhecida por sua invulgarmente lã fina. O rei de Moab, é identificado como um possuir tais ovelhas ( 2 Kin. 03:04 ). Tekoa. Esta aldeia era de cinco quilômetros ao sul de Belém. Devido à sua boa pastagem apoiou muitos pastores com os seus rebanhos. o terremoto. Uma vez que este foi um evento memorável em uma região propensa a terremotos, que teria sido lembrado como um ato de julgamento divino, como em Zacarias. 14:05 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1056,
+        "rotulo_impresso": "1:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jer. 01:01",
+          "livro": "Jr",
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "texto": "Deut. 1:01",
+          "livro": "Dt",
+          "capitulo": 1,
+          "versiculo": 1
+        },
+        {
+          "texto": "2 Kin. 03:04",
+          "livro": "2Rs",
+          "capitulo": 3,
+          "versiculo": 4
+        },
+        {
+          "texto": "Zacarias. 14:05",
+          "livro": "Zc",
+          "capitulo": 14,
+          "versiculo": 5
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0002",
+      "referencia": "1:2",
+      "capitulo": 1,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "1:2",
+      "pagina_original": 1057,
+      "remissoes": [],
+      "texto": "O SENHOR . Consultar as notas Ex. 3:15. rugidos. , ou \"vai rugir\", já que a ação é futuro. Como um pastor, Amós poderia ter conhecido bem o rugido aterrador de um leão no ataque ( 1 Sam. 17:34-37 ). O próprio Senhor ruge de Sião para anunciar seu julgamento ( Jer 25:30. ; Joel 3:16 ). Estas palavras de juízo de abertura deu o tom para o que se segue. . pastagens ... cernelha julgamento do Senhor irá afetar toda a terra, desde os pastos ao topo floresta de Carmel, rica em pomares e vinhas ( Lev 26:19. ; . Dt 28:23 , 24 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1057,
+        "rotulo_impresso": "1:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex. 3:15",
+          "livro": "Ex",
+          "capitulo": 3,
+          "versiculo": 15
+        },
+        {
+          "texto": "Jer 25:30",
+          "livro": "Jr",
+          "capitulo": 25,
+          "versiculo": 30
+        },
+        {
+          "texto": "Joel 3:16",
+          "livro": "Jl",
+          "capitulo": 3,
+          "versiculo": 16
+        },
+        {
+          "texto": "Dt 28:23",
+          "livro": "Dt",
+          "capitulo": 28,
+          "versiculo": 23
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0003",
+      "referencia": "1:3-2:16",
+      "capitulo": 1,
+      "versiculos": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 1,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "1:3-2:16",
+      "pagina_original": 1057,
+      "remissoes": [],
+      "texto": "Esta série de profecias começa com seis gentios nações: Síria, Filístia, Fenícia, Edom, Amom e Moabe. Em seguida, os oráculos transformar radicalmente contra Judá ( 2:4-5 ) e Israel ( 2:6-16 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1057,
+        "rotulo_impresso": "1:3-2:16"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0004",
+      "referencia": "1:3",
+      "capitulo": 1,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "1:3",
+      "pagina_original": 1057,
+      "remissoes": [],
+      "texto": ". ... Por três transgressões de quatro Este refrão, repetido a cada profecia, é um exemplo de paralelismo usando números ascendentes para dar ênfase (cf. Sl 62:11. ; . Mic 5:05 ). Este dispositivo padrão na poesia antiga do Oriente Médio não se destina literalmente, mas significa \"para muitas transgressões\". Damasco. David derrotado e guarnecido esta cidade real da Síria ( 2 Sam. 08:06 ). Durante o reinado de Salomão Damasco libertou-se, com Rezon como rei ( 1 Kin. 11:23-25 ). trenós de ferro. debulha O trenó era uma placa de madeira com dentes de ferro ou de basalto fixos na parte de baixo. Um boi que puxa o trenó sobre o grão, enquanto o condutor estava sobre ele. Os sírios são acusados de terem tratado com extrema crueldade Gilead ( 2 Kin. 13:07 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1057,
+        "rotulo_impresso": "1:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Sl 62:11",
+          "livro": "Sl",
+          "capitulo": 62,
+          "versiculo": 11
+        },
+        {
+          "texto": "1 Kin. 11:23",
+          "livro": "1Rs",
+          "capitulo": 11,
+          "versiculo": 23
+        },
+        {
+          "texto": "2 Kin. 13:07",
+          "livro": "2Rs",
+          "capitulo": 13,
+          "versiculo": 7
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0005",
+      "referencia": "1:4",
+      "capitulo": 1,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "1:4",
+      "pagina_original": 1057,
+      "remissoes": [],
+      "texto": ". vou enviar um fogo Este refrão em cada uma das mensagens também é encontrada em Oséias ( 8:14) e Jeremias ( 17:27 ; 21:14 ; 29:27 ; 50:32 ). Fogo foi amplamente entendido no antigo Oriente Próximo a ser um instrumento de juízo divino. Ele foi muitas vezes utilizado na guerra, e foi considerado uma maneira que um deus purgado um povo rebelde. Esse entendimento pagão também reflete uma verdade revelada nas Escrituras: o verdadeiro Deus vai de fato juiz pelo fogo (2 Pe 3:07 nota.). Hazael. O rei da Síria (c. 841-801 AC ), cujo reinado foi predito pelo profeta Eliseu ( 2 Rs. 8:13 ). fortalezas. Estes parecem ter sido fortificada cidadela-palácios da nobreza. Ben-Hadade. Este é um nome trono, como \"Faraó\", no Egito. Provavelmente, o terceiro rei com esse nome se entende. A primeira assistida de Judá o rei Asa, contra Baasa de Israel ( 1 Rs. 15:18-20 ). O segundo, Ben-Hadade II, foi assassinado pelo usurpador Hazael ( 2 Kin. 08:14 , 15 ). O filho de Hazael, Ben-Hadade III, foi contemporâneo de Jeoacaz de Israel ( 2 Kin. 13:25 ). Foi ele quem fez o exército de Israel \"como o pó de debulha\" ( 2 Kin. 13:07 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1057,
+        "rotulo_impresso": "1:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Kin. 08:14",
+          "livro": "2Rs",
+          "capitulo": 8,
+          "versiculo": 14
+        },
+        {
+          "texto": "2 Kin. 13:25",
+          "livro": "2Rs",
+          "capitulo": 13,
+          "versiculo": 25
+        },
+        {
+          "texto": "2 Kin. 13:07",
+          "livro": "2Rs",
+          "capitulo": 13,
+          "versiculo": 7
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0006",
+      "referencia": "1:5",
+      "capitulo": 1,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "1:5",
+      "pagina_original": 1057,
+      "remissoes": [],
+      "texto": "cortado. O verbo é usado frequentemente para indicar aniquilação pela guerra ( Js 23:04. ; . Is 10:07 ). os habitantes. Lit. \"Aquele que se senta\", provavelmente o rei. A palavra hebraica é usada de Deus sentado ou entronizado como rei emEster. 02:04 ; 22:03 (\"entronizado\"); 29:10 . Vale do Aven. Lit. \"Vale de maldade.\" Possivelmente ele se refere a antiga Heliópolis sírio, agora chamado de Baalbek, no Vale do Bekaa no Líbano. Era, aparentemente, um centro para a adoração do sol. Bete-Éden. Este foi, provavelmente, um distrito a cerca de 200 km a nordeste de Damasco (que não deve ser confundido com o Jardim do Éden, o general 2:08 nota), e governado por um rei vassalo sírio. O ponto de o paralelismo entre o Vale de Aven e Bete-Éden é para indicar que não só Damasco, mas os seus territórios, bem como, será desfeito. Síria ... a Kir. A casa original dos sírios ( 09:07 ), Kir se tornará seu local de exílio.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1057,
+        "rotulo_impresso": "1:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Js 23:04",
+          "livro": "Js",
+          "capitulo": 23,
+          "versiculo": 4
+        },
+        {
+          "texto": "Is 10:07",
+          "livro": "Is",
+          "capitulo": 10,
+          "versiculo": 7
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0007",
+      "referencia": "1:6",
+      "capitulo": 1,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "1:6",
+      "pagina_original": 1058,
+      "remissoes": [],
+      "texto": "Gaza. a mais meridional das cinco cidades reais dos filisteus, Ashkelon, Ashdod, Ekron, Gath e Gaza. Localizado entre o Egito e Canaã, Gaza foi um centro natural para o comércio. povo inteiro. Ou seja, todo um grupo de exilados (também v 9 ). O comércio filisteu incluído escravos. Os prisioneiros de guerra geralmente se tornaram escravos, mas aqui a população inteira foi vendido como escravo.A aparente referência é a captura e venda de israelitas durante o reinado de Jorão ( 2 Cr 21:16. , 17 ; Joel 3:03 , 6 ). para Edom. Este irmão antiga de Israel ( Gênesis 25:30 ) recebeu israelitas como escravos dos filisteus. Por seu papel neste pecado pouco fraternas Gaza, que está para Filístia como um todo, está agora condenado.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1058,
+        "rotulo_impresso": "1:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Joel 3:03",
+          "livro": "Jl",
+          "capitulo": 3,
+          "versiculo": 3
+        },
+        {
+          "texto": "Gênesis 25:30",
+          "livro": "Gn",
+          "capitulo": 25,
+          "versiculo": 30
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0008",
+      "referencia": "1:8",
+      "capitulo": 1,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "1:8",
+      "pagina_original": 1058,
+      "remissoes": [],
+      "texto": "Ashdod. Uma cidade filistéia forte e próspera, situada 18 milhas a nordeste de Gaza. Ashkelon. Esta terceira cidade real estava a meio caminho entre Gaza e Ashdod, na costa do Mediterrâneo. . Ekron A localização exacta desta cidade real filisteu é incerto; Foram sugeridos vários locais a nordeste de Ashdod. Gath, a quinta cidade real, não é mencionado porque ele já havia sido derrotado por Hazael ( 2 Kin. 12:17 ), e novamente por Sargão II (722705 AC ). Assíria foi o principal instrumento de julgamento contra todas estas cidades, e todos os quatro são posteriormente mencionado em anais assírios como vassalos de Esarhaddon (681-669) e Assurbanipal (668-627).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1058,
+        "rotulo_impresso": "1:8"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Kin. 12:17",
+          "livro": "2Rs",
+          "capitulo": 12,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0009",
+      "referencia": "1:9",
+      "capitulo": 1,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "1:9",
+      "pagina_original": 1058,
+      "remissoes": [],
+      "texto": "Tiro. Uma das duas principais cidades fenícias (o outro é Sidon) mencionados nas cartas de Amarna cananeu (século 14 AC ). O próprio nome significa \"pedra\". Tiro foi construída sobre uma grande rocha no mar e foi considerado praticamente inexpugnável até o século IV AC , quando Alexandre, o Grande, conquistou a cidade com a construção de uma ponte para a cidade. entregou todo um povo. Veja as notas em v 6. . não se lembraram da aliança Esta frase denota a manutenção de obrigações do pacto e é uma frase padrão em pactos internacionais antigos ou tratados (cf. Gen. 9:15 ; . Ex 02:24 ; . Lev 26:42 ). Tiro não manter seus tratados com Israel. . de fraternidade No antigo Oriente Próximo, os reis que entram em tratados estilo próprios \"irmãos\". Então, Hiram de Tiro, chamado de Salomão \"meu irmão\" ( 1 Rs 09:13. ;. cf . 1 Kin 05:12 ), num contexto das relações convencionais com David ( 2 Sam. 05:11 ). Mais tarde, Acabe continuou a estreita relação com Phoenicia ao se casar com Jezabel, filha de Etbaal, rei de Sidon ( 1 Kin. 16:31 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1058,
+        "rotulo_impresso": "1:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gen. 9:15",
+          "livro": "Gn",
+          "capitulo": 9,
+          "versiculo": 15
+        },
+        {
+          "texto": "Ex 02:24",
+          "livro": "Ex",
+          "capitulo": 2,
+          "versiculo": 24
+        },
+        {
+          "texto": "1 Kin 05:12",
+          "livro": "1Rs",
+          "capitulo": 5,
+          "versiculo": 12
+        },
+        {
+          "texto": "1 Kin. 16:31",
+          "livro": "1Rs",
+          "capitulo": 16,
+          "versiculo": 31
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0010",
+      "referencia": "1:11",
+      "capitulo": 1,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "1:11",
+      "pagina_original": 1059,
+      "remissoes": [],
+      "texto": "perseguiu a seu irmão à espada. Veja a nota sobre v 6. Estes acontecimentos do reinado de Jorão incluem a revolta de Edom e de conluio com os filisteus e os árabes, que atacou Judá e entrou em Jerusalém, saqueando o palácio e deportação da família real ( 2 Cr 21:16. , 17 ; . Obad 10-14 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1059,
+        "rotulo_impresso": "1:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0011",
+      "referencia": "1:12",
+      "capitulo": 1,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "1:12",
+      "pagina_original": 1059,
+      "remissoes": [],
+      "texto": "Temã. Temã era neto de Esaú ( Gênesis 36:11 , 15 ). Seu clã descendente aparentemente deu seu nome a uma região no sul de Edom, e até uma aldeia cerca de quinze quilômetros de Petra. Aqui, a região se entende. Temã era famoso por sabedoria ( Jó 02:11 ; . Jer 49:7 ). Bozra. edomita A cidade mais ao norte, cerca de 35 quilômetros ao norte de Petra. Ao mencionar as regiões mais setentrionais e meridionais, Amós condena todos Edom para a destruição.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1059,
+        "rotulo_impresso": "1:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 36:11",
+          "livro": "Gn",
+          "capitulo": 36,
+          "versiculo": 11
+        },
+        {
+          "texto": "Jó 02:11",
+          "livro": "Jó",
+          "capitulo": 2,
+          "versiculo": 11
+        },
+        {
+          "texto": "Jer 49:7",
+          "livro": "Jr",
+          "capitulo": 49,
+          "versiculo": 7
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0012",
+      "referencia": "1:13",
+      "capitulo": 1,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "1:13",
+      "pagina_original": 1059,
+      "remissoes": [],
+      "texto": "os amonitas. os amonitas descendiam de Ben-Ami, que foi fruto da trapaça e incesto de filha mais nova de Ló ( Gênesis 19:34-38 ). Viviam entre Aram e Moab. rasgou mulheres grávidas. Esta atrocidade particular foi praticado por outros, incluindo Hazael da Síria ( 2 Kin. 08:12 ), Menahem de Israel ( 2 Kin. 15:16 ) e Assíria ( Hos. 13:16 ). O objetivo aparente era eliminar descendentes que podem tentar recuperar a terra. ampliar a sua fronteira. reis do Antigo Oriente Próximo normalmente se gabou de que eles estenderam as fronteiras de sua terra. Ao fazê-lo eles imaginava que realizou o desejo de seus deuses.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1059,
+        "rotulo_impresso": "1:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 19:34",
+          "livro": "Gn",
+          "capitulo": 19,
+          "versiculo": 34
+        },
+        {
+          "texto": "2 Kin. 08:12",
+          "livro": "2Rs",
+          "capitulo": 8,
+          "versiculo": 12
+        },
+        {
+          "texto": "2 Kin. 15:16",
+          "livro": "2Rs",
+          "capitulo": 15,
+          "versiculo": 16
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0013",
+      "referencia": "1:14",
+      "capitulo": 1,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "1:14",
+      "pagina_original": 1059,
+      "remissoes": [],
+      "texto": ". Rabá A forma abreviada de referência mais completa \", Rabá dos amonitas\" ( Dt 03:11. ; 2 Sam 12:26. ). Este local é o moderno Amã, na Jordânia. . tempestade ... turbilhão Na Escritura, a figura de uma tempestade violenta e destrutiva é usado frequentemente para o tumulto da batalha, bem como para a ira de Deus, ou mesmo para ambos ao mesmo tempo ( Sl 83:15. ; é 5.: 28 ; 17:13 ; 29:6 ; 66:15 ; . Jer 04:13 ; 23:19 ; 25:32 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1059,
+        "rotulo_impresso": "1:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Dt 03:11",
+          "livro": "Dt",
+          "capitulo": 3,
+          "versiculo": 11
+        },
+        {
+          "texto": "Sl 83:15",
+          "livro": "Sl",
+          "capitulo": 83,
+          "versiculo": 15
+        },
+        {
+          "texto": "Jer 04:13",
+          "livro": "Jr",
+          "capitulo": 4,
+          "versiculo": 13
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0014",
+      "referencia": "1:15",
+      "capitulo": 1,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "1:15",
+      "pagina_original": 1059,
+      "remissoes": [],
+      "texto": "ele e os seus príncipes juntamente. acordo com a prática assírio regular, um rei conquistado, sua família, e seus funcionários seriam levados juntos para o exílio. Sob Salmanasar III (858-824 AC ), a Assíria conquistou Ammon, tornando-se um vassalo assírio.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1059,
+        "rotulo_impresso": "1:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0015",
+      "referencia": "2:1",
+      "capitulo": 2,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "2:1",
+      "pagina_original": 1059,
+      "remissoes": [],
+      "texto": "queimou a cal os ossos do rei de Edom. Segundo a tradição hebraica, estes são os ossos do rei moabita Messa. Essa queima indicado desprezo especial, e foi pensado para privar os mortos da paz na vida após a morte. Josias queimou os ossos dos falsos sacerdotes sobre o altar em Betel ( 2 Kin. 23:15 , 16 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1059,
+        "rotulo_impresso": "2:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Kin. 23:15",
+          "livro": "2Rs",
+          "capitulo": 23,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0016",
+      "referencia": "2:2",
+      "capitulo": 2,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "2:2",
+      "pagina_original": 1059,
+      "remissoes": [],
+      "texto": "Queriot. Provavelmente, o nome de uma grande cidade moabita e centro religioso ( Jer. 48:41 ). O local exato é incerto. Alternativamente, poderia ser tomada a palavra hebraica para significar \"cidades\", como os tradutores da Septuaginta (Antigo Testamento grego) entenderam. trombeta. Este é o chifre de carneiro (em hebraico shophar ), o chifre sinal de guerra antiga.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1059,
+        "rotulo_impresso": "2:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jer. 48:41",
+          "livro": "Jr",
+          "capitulo": 48,
+          "versiculo": 41
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0017",
+      "referencia": "2:3",
+      "capitulo": 2,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "2:3",
+      "pagina_original": 1060,
+      "remissoes": [],
+      "texto": "eu vou cortar. Ver nota de 1:5.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1060,
+        "rotulo_impresso": "2:3"
+      },
+      "citacoes_validadas": [],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      }
+    },
+    {
+      "id": "gen-am-0018",
+      "referencia": "2:4",
+      "capitulo": 2,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "2:4",
+      "pagina_original": 1060,
+      "remissoes": [],
+      "texto": "Judá. Os cinco oráculos contra as nações pagãs são concluídos, eo reino do sul de Judá, é agora abordada. Divinos movimentos julgamento cada vez mais perto do reino do norte de Israel, onde o próprio Amós profetizou (v. 6 ). rejeitaram a lei ... estatutos. Para rejeitar a lei da aliança de Deus revelada, e assim o próprio Deus, eles eram particularmente digno de julgamento ( Ex 15:26. ; . Dt 04:39 , 40 ). Privilégios da aliança de Judá implicava uma maior responsabilidade (cf. Lucas 12:48 ). depois do que andaram seus pais. A antiga linguagem do Oriente Próximo \"para andar depois de\" destina-se a seguir em obediência como vassalo ou servo. Judá estava seguindo mentiras, e servindo como vassalo dos falsos deuses ou demônios ( Dt 32:17. ; . Rom 6:16 ; 1 Co 10:20. ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1060,
+        "rotulo_impresso": "2:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex 15:26",
+          "livro": "Ex",
+          "capitulo": 15,
+          "versiculo": 26
+        },
+        {
+          "texto": "Dt 04:39",
+          "livro": "Dt",
+          "capitulo": 4,
+          "versiculo": 39
+        },
+        {
+          "texto": "Lucas 12:48",
+          "livro": "Lc",
+          "capitulo": 12,
+          "versiculo": 48
+        },
+        {
+          "texto": "Dt 32:17",
+          "livro": "Dt",
+          "capitulo": 32,
+          "versiculo": 17
+        },
+        {
+          "texto": "Rom 6:16",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 16
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0020",
+      "referencia": "2:6",
+      "capitulo": 2,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "2:6",
+      "pagina_original": 1060,
+      "remissoes": [],
+      "texto": "Israel. A acusação do reino do norte começa-Israel é culpado de injustiça social, a imoralidade sexual, e os abusos religiosos (vv. 6-8 ). vendem o justo por prata. Uma referência para o sistema judicial corrupto. Os juízes estavam dispostos a condenar os inocentes mediante o pagamento de um suborno. . os necessitados O Senhor tinha uma preocupação especial que os seus direitos sejam protegidos ( Ex 23:06. ; . Jer 05:28 ), mas eles estavam sendo vendidos como escravos ainda por dívidas insignificantes (aqui simbolizados por um par de sandálias). Indigentes escravidão em Israel era legal, mas foi cuidadosamente limitado pela lei de Moisés ( Ex 21:02. ; . Dt 15:12 ; . 1 Pedro 2:18 e notas).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1060,
+        "rotulo_impresso": "2:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex 23:06",
+          "livro": "Ex",
+          "capitulo": 23,
+          "versiculo": 6
+        },
+        {
+          "texto": "Jer 05:28",
+          "livro": "Jr",
+          "capitulo": 5,
+          "versiculo": 28
+        },
+        {
+          "texto": "Ex 21:02",
+          "livro": "Ex",
+          "capitulo": 21,
+          "versiculo": 2
+        },
+        {
+          "texto": "Dt 15:12",
+          "livro": "Dt",
+          "capitulo": 15,
+          "versiculo": 12
+        },
+        {
+          "texto": "1 Pedro 2:18",
+          "livro": "1Pe",
+          "capitulo": 2,
+          "versiculo": 18
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0022",
+      "referencia": "2:8",
+      "capitulo": 2,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "2:8",
+      "pagina_original": 1060,
+      "remissoes": [],
+      "texto": "deitam ... em peças de vestuário. Eles se engajaram em fertilidade culto prostituição ao lado dos altares, profanando ainda mais o nome do Senhor. Havia muitos altares em Israel, incluindo aqueles em Betel (03:14 ), Dan ( 08:14 ), e Gilgal ( Hos. 12:11 ). Seus pecados de licença sexual e idolatria foram agravados em que eles dormiam na roupa tomados como garantias de empréstimos para os pobres. Essas roupas não estavam a ser mantido durante a noite ( Ex 22:26. ; . Dt 24:12 , 13 ). vinho dos que foram multados. Wine retirado do pobre como pagamento de multas impostas injustamente. Talvez a beber acompanhado a indulgência sexual acabei de mencionar.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1060,
+        "rotulo_impresso": "2:8"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex 22:26",
+          "livro": "Ex",
+          "capitulo": 22,
+          "versiculo": 26
+        },
+        {
+          "texto": "Dt 24:12",
+          "livro": "Dt",
+          "capitulo": 24,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0023",
+      "referencia": "2:9",
+      "capitulo": 2,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "2:9",
+      "pagina_original": 1061,
+      "remissoes": [],
+      "texto": "eu ... destruiu os amorreus. fiel às suas promessas de aliança ( Gn 15:16-21 ), o Senhor tinha expulsado os cananeus (chamados simplesmente de \"os amorreus\" aqui) da Terra Prometida. Veja a nota Gen. 10:16. como ... os cedros. A descrição lembra o relatório dos doze espiões ( Num.. 13:32 , 33 ), mas também a ira de Deus contra tudo o que é nobre e orgulhoso ( É. 2:12-18 ).frutas acima ... raízes abaixo. uma expressão poética para a destruição completa.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1061,
+        "rotulo_impresso": "2:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gn 15:16",
+          "livro": "Gn",
+          "capitulo": 15,
+          "versiculo": 16
+        },
+        {
+          "texto": "Gen. 10:16",
+          "livro": "Gn",
+          "capitulo": 10,
+          "versiculo": 16
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0024",
+      "referencia": "2:10",
+      "capitulo": 2,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "2:10",
+      "pagina_original": 1061,
+      "remissoes": [],
+      "texto": "fora da terra do Egito. , lembrando-os de Sua fidelidade à aliança (cf. Gn 50:24 ; . Ex 03:08 ), o Senhor pressiona seu caso contra a infidelidade de Israel.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1061,
+        "rotulo_impresso": "2:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gn 50:24",
+          "livro": "Gn",
+          "capitulo": 50,
+          "versiculo": 24
+        },
+        {
+          "texto": "Ex 03:08",
+          "livro": "Ex",
+          "capitulo": 3,
+          "versiculo": 8
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0025",
+      "referencia": "2:11",
+      "capitulo": 2,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "2:11",
+      "pagina_original": 1061,
+      "remissoes": [],
+      "texto": "eu levantei ... profetas. O Senhor soberanamente levantou profetas ( Deut. 18:1522 ), juízes ( Jz. 2:18 ), sacerdotes ( 1 Sam. 02:35 ) e reis ( 2 Sam. 7:12 ). Os profetas serviram como mensageiros processo da aliança, enviados para recordar as pessoas à obediência. Nazireus. Vide nota Num. 6:1-21. O Antigo Testamento menciona pelo nome Sansão como nazireu ( Jz. 13:04 , 5 ). Samuel foi, provavelmente, um Nazireu, bem como (1 Sam. 01:11 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1061,
+        "rotulo_impresso": "2:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jz. 2:18",
+          "livro": "Jz",
+          "capitulo": 2,
+          "versiculo": 18
+        },
+        {
+          "texto": "Num. 6:1",
+          "livro": "Nm",
+          "capitulo": 6,
+          "versiculo": 1
+        },
+        {
+          "texto": "Jz. 13:04",
+          "livro": "Jz",
+          "capitulo": 13,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0026",
+      "referencia": "2:12",
+      "capitulo": 2,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "2:12",
+      "pagina_original": 1061,
+      "remissoes": [],
+      "texto": "Mas você. Contrastando com fidelidade do Senhor, Israel tentou derrotar os propósitos de Deus ordenando Seus mensageiros não profetizar, e fazendo com que os nazireus beber vinho (em violação do seu voto).Eles mostraram desprezo, tanto para o Senhor e Sua lei.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1061,
+        "rotulo_impresso": "2:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0027",
+      "referencia": "2:13",
+      "capitulo": 2,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "2:13",
+      "pagina_original": 1061,
+      "remissoes": [],
+      "texto": "eu vou pressioná-lo para baixo. Assim como um carrinho descamba para a partir da pressão do seu conteúdo e assim torna-se imóvel, por isso Israel não será capaz de fugir (v. 14 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1061,
+        "rotulo_impresso": "2:13"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0028",
+      "referencia": "2:14",
+      "capitulo": 2,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "2:14",
+      "pagina_original": 1061,
+      "remissoes": [],
+      "texto": ". o rápido ... o forte Um retrato vívido de impotência: a frota de pé não vai escapar eo forte não ficam no seu terreno.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1061,
+        "rotulo_impresso": "2:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0029",
+      "referencia": "2:15",
+      "capitulo": 2,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "2:15",
+      "pagina_original": 1061,
+      "remissoes": [],
+      "texto": "arco ... pé ... cavalo. Todas as unidades do exército irá falhar antes de a ira de Deus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1061,
+        "rotulo_impresso": "2:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0030",
+      "referencia": "2:16",
+      "capitulo": 2,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "2:16",
+      "pagina_original": 1061,
+      "remissoes": [],
+      "texto": "fugirá nu. Mesmo os mais bravos guerreiros não só lançou fora, armaduras e armas, mas também todos os impedimentos, incluindo roupas, no pânico da fuga inútil. Esse vôo nu é uma humilhação. naquele dia. Esta frase muitas vezes indica o dia do Senhor do juízo (Sofonias 1:07 nota). Aqui se refere ao dia que se aproxima da conquista assíria.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1061,
+        "rotulo_impresso": "2:16"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Sofonias 1:07",
+          "livro": "Sf",
+          "capitulo": 1,
+          "versiculo": 7
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0031",
+      "referencia": "3:1-3:15",
+      "capitulo": 3,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "3:1-3:15",
+      "pagina_original": 1061,
+      "remissoes": [],
+      "texto": "Deus julga uma ação contra Israel por meio de Seu servo Amos.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1061,
+        "rotulo_impresso": "3:1-3:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0032",
+      "referencia": "3:1",
+      "capitulo": 3,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "3:1",
+      "pagina_original": 1061,
+      "remissoes": [],
+      "texto": ". Ouvi esta palavra Este comando solene ocorre novamente em 04:01 e 05:01 , e ecoa comandos para ouvir e obedecer ao Senhor nos documentos pactuais originais ( Dt 04:01. ; 05:01 ; 06:03 ) . Ela ocorre regularmente em material de processo da aliança ( Jr 02:04. ; . Hos 4:01 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1061,
+        "rotulo_impresso": "3:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Dt 04:01",
+          "livro": "Dt",
+          "capitulo": 4,
+          "versiculo": 1
+        },
+        {
+          "texto": "Jr 02:04",
+          "livro": "Jr",
+          "capitulo": 2,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0033",
+      "referencia": "3:2",
+      "capitulo": 3,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "3:2",
+      "pagina_original": 1062,
+      "remissoes": [],
+      "texto": "Você só tenho conhecido. Além de cognição ( Gênesis 4:09 ), a palavra hebraica para \"conhecer\" tem uma vasta gama de significados, incluindo relações sexuais ( Gn 4:01 ). Aqui, o termo denota a escolha de Deus soberano, ou eleição, de Israel como o objeto de seu interesse amoroso ( Gênesis 18:19 ;. cf Dt 07:07. , 8 ). portanto.graças aliança do Senhor incluir punição pelos pecados justamente porque Ele ama o seu povo demais para permitir-lhes o pecado sem disciplina ( Prov. 03:11 , 12 ).3:3-6 Amós apresenta uma série de perguntas, para que a resposta em todos os casos é bastante clara. Seu objetivo é enfatizar que a mensagem de Amos vem do Senhor.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1062,
+        "rotulo_impresso": "3:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 4:09",
+          "livro": "Gn",
+          "capitulo": 4,
+          "versiculo": 9
+        },
+        {
+          "texto": "Gn 4:01",
+          "livro": "Gn",
+          "capitulo": 4,
+          "versiculo": 1
+        },
+        {
+          "texto": "Gênesis 18:19",
+          "livro": "Gn",
+          "capitulo": 18,
+          "versiculo": 19
+        },
+        {
+          "texto": "Dt 07:07",
+          "livro": "Dt",
+          "capitulo": 7,
+          "versiculo": 7
+        },
+        {
+          "texto": "Prov. 03:11",
+          "livro": "Pv",
+          "capitulo": 3,
+          "versiculo": 11
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0034",
+      "referencia": "3:3",
+      "capitulo": 3,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "3:3",
+      "pagina_original": 1062,
+      "remissoes": [],
+      "texto": "caminhada. Para \"caminhar juntos\" com alguém, aqui, significa concordar com seu destino e rota. Implicitamente, o profeta \"caminha\" com o Senhor.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1062,
+        "rotulo_impresso": "3:3"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0035",
+      "referencia": "3:4",
+      "capitulo": 3,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "3:4",
+      "pagina_original": 1062,
+      "remissoes": [],
+      "texto": "rugido. Um caçador silencioso, o leão ruge somente após o destino de sua vítima está selado. Assim como não há razão para o rugido do leão, assim também deve haver uma causa por trás de enunciação do profeta.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1062,
+        "rotulo_impresso": "3:4"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0036",
+      "referencia": "3:5",
+      "capitulo": 3,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "3:5",
+      "pagina_original": 1062,
+      "remissoes": [],
+      "texto": "armadilha. Nenhum pássaro seria pego em uma armadilha aquelas sem o volátil.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1062,
+        "rotulo_impresso": "3:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0037",
+      "referencia": "3:6",
+      "capitulo": 3,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "3:6",
+      "pagina_original": 1062,
+      "remissoes": [],
+      "texto": "trompete. Ver nota 02:02. Siege era uma perspectiva temível no mundo antigo, pois muitas vezes resultaram em fome da população, seguido por todos os horrores da conquista: estupros, pilhagens, abate e queima. desastre. Lit. \"O mal.\" O Velho Testamento ensina que o Senhor é o Criador de paz e de calamidade ( Is. 45:7 ). Isso não quer dizer que Deus é o autor do mal, mas sim que Ele soberanamente traz desastre ou adversidade nos indivíduos e nações como justo castigo. As maldições pronunciadas em Gênesis 3:14-19 mostram que o Senhor traz como punição.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1062,
+        "rotulo_impresso": "3:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is. 45:7",
+          "livro": "Is",
+          "capitulo": 45,
+          "versiculo": 7
+        },
+        {
+          "texto": "Gênesis 3:14",
+          "livro": "Gn",
+          "capitulo": 3,
+          "versiculo": 14
+        }
+      ],
+      "links_notas": [
+        {
+          "livro": "Am",
+          "capitulo": 2,
+          "versiculo": 2,
+          "origem_textual": "Ver nota 02:02"
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0038",
+      "referencia": "3:7",
+      "capitulo": 3,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "3:7",
+      "pagina_original": 1062,
+      "remissoes": [],
+      "texto": "DEUS não faz nada sem revelar. O Deus que age também revela e interpreta suas ações e por meio dos profetas. Deus revelou Seus planos para Sodoma e Gomorra a Abraão, o primeiro \"profeta\" assim designado nas Escrituras ( Gênesis 18:17 ; 20:07 ). seus servos, os profetas. Moisés, o profeta do Antigo Testamento supremo, foi chamado de \"servo do SENHOR \"( Deut. 34:5 ). Profetas subseqüentes foram caracterizados pela frase similar \", meus servos, os profetas\" ( Jer 07:25. ; . Ez 38:17 ;. cf . Dan 9:10 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1062,
+        "rotulo_impresso": "3:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 18:17",
+          "livro": "Gn",
+          "capitulo": 18,
+          "versiculo": 17
+        },
+        {
+          "texto": "Deut. 34:5",
+          "livro": "Dt",
+          "capitulo": 34,
+          "versiculo": 5
+        },
+        {
+          "texto": "Jer 07:25",
+          "livro": "Jr",
+          "capitulo": 7,
+          "versiculo": 25
+        },
+        {
+          "texto": "Ez 38:17",
+          "livro": "Ez",
+          "capitulo": 38,
+          "versiculo": 17
+        },
+        {
+          "texto": "Dan 9:10",
+          "livro": "Dn",
+          "capitulo": 9,
+          "versiculo": 10
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0039",
+      "referencia": "3:8",
+      "capitulo": 3,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "3:8",
+      "pagina_original": 1062,
+      "remissoes": [],
+      "texto": "quem não profetizará. Assim como a voz de um leão evoca medo, de modo que a voz do Senhor, obriga os profetas para proclamar a Sua palavra ( Dt 18:18. ;. cf . 1Cor 9,16 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1062,
+        "rotulo_impresso": "3:8"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Dt 18:18",
+          "livro": "Dt",
+          "capitulo": 18,
+          "versiculo": 18
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0040",
+      "referencia": "3:9",
+      "capitulo": 3,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "3:9",
+      "pagina_original": 1062,
+      "remissoes": [],
+      "texto": "proclamam. O comando está no plural, e é aparentemente dirigida a servos do Senhor, os profetas. Ashdod ... Egito. Amos poeticamente convoca a nobreza pagão a olhar para a injustiça que reina em Samaria. Israel (o reino do norte) deveria ter sido mais justo, nem menos, do que seus vizinhos pagãos; é irônico que esses pagãos devem ser chamados como testemunhas de mau comportamento de Israel. montanhas de Samaria. Samaria foi cercada por montanhas, a partir do qual os espectadores são convidados a vê-la. tumultos. , ou \"distúrbios\", como a palavra é traduzida em 2 Cr. 15:05 . Essas condições resultam do pecado e são o oposto de \"paz\" (hebraico shalom ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1062,
+        "rotulo_impresso": "3:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0041",
+      "referencia": "3:10",
+      "capitulo": 3,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "3:10",
+      "pagina_original": 1063,
+      "remissoes": [],
+      "texto": "violência e roubo. Os ganhos ilícitos de seu comportamento violento e roubos. Os ricos saquearam e pilharam os pobres.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1063,
+        "rotulo_impresso": "3:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0042",
+      "referencia": "3:11",
+      "capitulo": 3,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "3:11",
+      "pagina_original": 1063,
+      "remissoes": [],
+      "texto": "adversário. Assíria. O pensamento deste verso ecoa a substância da maldição do pacto por desobediência ( Deut. 28:52 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1063,
+        "rotulo_impresso": "3:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 28:52",
+          "livro": "Dt",
+          "capitulo": 28,
+          "versiculo": 52
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0043",
+      "referencia": "3:12",
+      "capitulo": 3,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "3:12",
+      "pagina_original": 1063,
+      "remissoes": [],
+      "texto": "o pastor livra ... uma peça. acordo com as leis antigas, os pastores estavam a demonstrar o seu empenho por resgatar uma parte de uma ovelha feita pelo feras (cf. Gênesis 31:39 e nota). As ovelhas de Israel só serão salvos em uma condição da mutilado fato, a nação seria destruída. com o canto de um sofá. Os ricos reclinado preguiçosamente em sofás (como os romanos mais tarde fez em seus banquetes), desfrutando do luxo que extorquido os pobres ( 6:04).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1063,
+        "rotulo_impresso": "3:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 31:39",
+          "livro": "Gn",
+          "capitulo": 31,
+          "versiculo": 39
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0044",
+      "referencia": "3:13",
+      "capitulo": 3,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "3:13",
+      "pagina_original": 1063,
+      "remissoes": [],
+      "texto": "Ouvi, e testemunhar. O comando aqui (no plural) pode ser para os pagãos que foram convocados como testemunhas, ou para os mensageiros do Senhor, que foi mandado para convocar as testemunhas pagãs (v. 9 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1063,
+        "rotulo_impresso": "3:13"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0045",
+      "referencia": "3:14",
+      "capitulo": 3,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "3:14",
+      "pagina_original": 1063,
+      "remissoes": [],
+      "texto": "no dia ... por suas transgressões. O fraseado aqui recorda os documentos originais do pacto ( Ex. 32:34 ). altares de Betel. Jeroboão eu tinha feito um bezerro de ouro para Israel a adorar em Betel, no norte, como uma alternativa para adorar em Jerusalém, no sul, e tinha instalado ali um altar ( 1 Kin. 12:25-33 ). Ambos altar e do santuário foram posteriormente destruído por Josias ( 2 Kin. 23:15 ). pontas do altar. Um fugitivo poderia ganhar asilo, segurando as pontas do altar ( 1 Kin. 1:49-51 ), embora este privilégio não foi sempre observada ( 1 Kin. 2:28-35 ). Mesmo este último recurso para pecaminoso Israel será cortado.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1063,
+        "rotulo_impresso": "3:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex. 32:34",
+          "livro": "Ex",
+          "capitulo": 32,
+          "versiculo": 34
+        },
+        {
+          "texto": "1 Kin. 12:25",
+          "livro": "1Rs",
+          "capitulo": 12,
+          "versiculo": 25
+        },
+        {
+          "texto": "2 Kin. 23:15",
+          "livro": "2Rs",
+          "capitulo": 23,
+          "versiculo": 15
+        },
+        {
+          "texto": "1 Kin. 1:49",
+          "livro": "1Rs",
+          "capitulo": 1,
+          "versiculo": 49
+        },
+        {
+          "texto": "1 Kin. 2:28",
+          "livro": "1Rs",
+          "capitulo": 2,
+          "versiculo": 28
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0046",
+      "referencia": "3:15",
+      "capitulo": 3,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "3:15",
+      "pagina_original": 1063,
+      "remissoes": [],
+      "texto": "casa de inverno ... casa de verão. A posse de ambos um verão e um inverno casa era um grande luxo, acessível apenas por reis e os muito ricos. O Senhor iria destruir essas múltiplas casas e mansões decoradas.Assíria, o instrumento de Deus do juízo ( Is. 10:05 , 6 ), era especialista em tal destruição e pilhagem, como a vasta riqueza de Nínive amplamente testemunhado ( Nah. 02:09 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1063,
+        "rotulo_impresso": "3:15"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is. 10:05",
+          "livro": "Is",
+          "capitulo": 10,
+          "versiculo": 5
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0047",
+      "referencia": "4:1-4:13",
+      "capitulo": 4,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "4:1-4:13",
+      "pagina_original": 1063,
+      "remissoes": [],
+      "texto": "Por meio de Seu servo Amos, Deus julga uma segunda ação judicial pacto contra Israel.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1063,
+        "rotulo_impresso": "4:1-4:13"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0048",
+      "referencia": "4:1",
+      "capitulo": 4,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "4:1",
+      "pagina_original": 1063,
+      "remissoes": [],
+      "texto": "Ouvi esta palavra. Consulte 03:01 e nota. vacas de Basã. As mulheres ricas de Samaria, que tinham sido levantados e tratados como gado primos de Basã, uma área fértil leste do rio Jordão (Deut. 03:01 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1063,
+        "rotulo_impresso": "4:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 03:01",
+          "livro": "Dt",
+          "capitulo": 3,
+          "versiculo": 1
+        }
+      ],
+      "links_notas": [
+        {
+          "livro": "Am",
+          "capitulo": 3,
+          "versiculo": 1,
+          "origem_textual": "Consulte 03:01 e nota"
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0049",
+      "referencia": "4:2",
+      "capitulo": 4,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "4:2",
+      "pagina_original": 1063,
+      "remissoes": [],
+      "texto": "jurado por sua santidade. A mesma frase ocorre uma vez em outro lugar, em Salmos 89:35 . Nenhum juramento pode ser maior ou mais final ( Heb. 06:13 , 14 ). anzóis. Os assírios levou frequentemente presos por cordas ligadas a anéis ou ganchos em seus narizes ou lábios.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1063,
+        "rotulo_impresso": "4:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Heb. 06:13",
+          "livro": "Hb",
+          "capitulo": 6,
+          "versiculo": 13
+        },
+        {
+          "texto": "Salmos 89:35",
+          "livro": "Sl",
+          "capitulo": 89,
+          "versiculo": 35
+        }
+      ],
+      "texto_fonte_original": "jurado por sua santidade. A mesma frase ocorre uma vez em outro lugar, em Ester. 89:35 . Nenhum juramento pode ser maior ou mais final ( Heb. 06:13 , 14 ). anzóis. Os assírios levou frequentemente presos por cordas ligadas a anéis ou ganchos em seus narizes ou lábios.",
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "nome_livro_incompativel",
+            "original": "Ester. 89:35",
+            "corrigido": "Salmos 89:35",
+            "metodo": "Ester não possui este capítulo; o versículo foi encontrado em Salmos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gen-am-0050",
+      "referencia": "4:3",
+      "capitulo": 4,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "4:3",
+      "pagina_original": 1063,
+      "remissoes": [],
+      "texto": "lançados nas Harmon. Esta localização é agora desconhecida.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1063,
+        "rotulo_impresso": "4:3"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0051",
+      "referencia": "4:4",
+      "capitulo": 4,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "4:4",
+      "pagina_original": 1064,
+      "remissoes": [],
+      "texto": "Betel ... Gilgal. Eram locais importantes na história anterior do Israel; Betel era um santuário durante o período dos juízes, e Samuel julgou tanto lá quanto em Gilgal ( 1 Sam. 07:16 ). Eles também foram centros de culto sincrético, durante o período do reino dividido ( 5:05 ). a cada três dias. Embora a palavra hebraica para \"dia\" pode ficar por um ano ou mais para um período não especificado (Gn 01:05 nota), três dias literais parecem ser destinado aqui. Observâncias religiosas de Israel ir ainda além do que a lei exige. Embora entusiasmado com ritual, eles não tinham relação viva com Deus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1064,
+        "rotulo_impresso": "4:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gn 01:05",
+          "livro": "Gn",
+          "capitulo": 1,
+          "versiculo": 5
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0052",
+      "referencia": "4:5",
+      "capitulo": 4,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "4:5",
+      "pagina_original": 1064,
+      "remissoes": [],
+      "texto": ". sacrifício ... levedado o pacto da Lei deixou claro que eles não estavam a queimar pão fermentado como um sacrifício ( Lev. 02:11. ; 06:17 ; 07:12 ). Amos exorta-os sarcasticamente para continuar em sua desobediência. por tanto que você ama. No antigo Oriente Próximo, o prazo para o amor tinha um significado especial em convênios: \"amor\" do vassalo para o soberano implicava obediência ( Dt 06:05. , cf. João 14:15 ).Desobediência da nação tornou evidente que Israel amava rituais e idolatria ao invés do Senhor.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1064,
+        "rotulo_impresso": "4:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Dt 06:05",
+          "livro": "Dt",
+          "capitulo": 6,
+          "versiculo": 5
+        },
+        {
+          "texto": "João 14:15",
+          "livro": "Jo",
+          "capitulo": 14,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0053",
+      "referencia": "4:6-4:11",
+      "capitulo": 4,
+      "versiculos": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "4:6-4:11",
+      "pagina_original": 1064,
+      "remissoes": [],
+      "texto": "Esta seção analisa o que o Senhor fez em punição para avisar o Seu povo e chamar a sua atenção de volta para ele. A frase enfática \"Eu também\" indica a mudança de assunto. Todos os desastres mencionados foram ameaçados na aliança ( 28 Deut. ). Israel deveria ter entendido isso e se arrependeu. Mas, como se repete refrão: \"você não voltará para mim\" ( 04:06 , 8 , 9 , 10 , 11 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1064,
+        "rotulo_impresso": "4:6-4:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0054",
+      "referencia": "4:6",
+      "capitulo": 4,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "4:6",
+      "pagina_original": 1064,
+      "remissoes": [],
+      "texto": "limpeza de dentes. Seus dentes estavam limpos, porque eles não tinham nada para comer. A aliança tinha ameaçado fome e quer, como pena de desobediência ( Deut. 28:47 , 48 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1064,
+        "rotulo_impresso": "4:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 28:47",
+          "livro": "Dt",
+          "capitulo": 28,
+          "versiculo": 47
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0055",
+      "referencia": "4:7-4:8",
+      "capitulo": 4,
+      "versiculos": [
+        7,
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 4,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "4:7-4:8",
+      "pagina_original": 1064,
+      "remissoes": [],
+      "texto": "de chuva. As chuvas de inverno, de outubro a fevereiro foram essenciais para as culturas para começar o seu crescimento. A mola ou \"últimos\" chuvas de março e abril daria para o crescimento maduro ( Jer. 05:24 ). O Senhor havia prometido estas chuvas, se Israel iria obedecer aos Seus mandamentos ( Lev 26:3. , 4 ), mas também advertiu que iria reter-lhes se eles desobedeceram ( Lev 26:18. , 19 ; . Dt 28:23 , 24 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1064,
+        "rotulo_impresso": "4:7-4:8"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jer. 05:24",
+          "livro": "Jr",
+          "capitulo": 5,
+          "versiculo": 24
+        },
+        {
+          "texto": "Dt 28:23",
+          "livro": "Dt",
+          "capitulo": 28,
+          "versiculo": 23
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0056",
+      "referencia": "4:9",
+      "capitulo": 4,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "4:9",
+      "pagina_original": 1064,
+      "remissoes": [],
+      "texto": ". ferrugem e bolor O Senhor ameaçou estes na lei da aliança ( Dt 28:22. ;. cf . Ag 02:17 ). . gafanhoto A palavra hebraica para este inseto destrutivo provavelmente deriva do verbo que significa \"cortar\" (cf. Joel 1:04 ; 02:25 ). Ironicamente, a punição aqui descrito é exatamente o que o Senhor tinha infligido em Egito ( Salmos 105:34-35 ), cujo Faraó se rebelou contra Deus. Rebelde Israel recebeu a mesma punição, e como o Faraó não se arrependeu.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1064,
+        "rotulo_impresso": "4:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Dt 28:22",
+          "livro": "Dt",
+          "capitulo": 28,
+          "versiculo": 22
+        },
+        {
+          "texto": "Ag 02:17",
+          "livro": "Ag",
+          "capitulo": 2,
+          "versiculo": 17
+        },
+        {
+          "texto": "Joel 1:04",
+          "livro": "Jl",
+          "capitulo": 1,
+          "versiculo": 4
+        },
+        {
+          "texto": "Salmos 105:34",
+          "livro": "Sl",
+          "capitulo": 105,
+          "versiculo": 34
+        }
+      ],
+      "texto_fonte_original": ". ferrugem e bolor O Senhor ameaçou estes na lei da aliança ( Dt 28:22. ;. cf . Ag 02:17 ). . gafanhoto A palavra hebraica para este inseto destrutivo provavelmente deriva do verbo que significa \"cortar\" (cf. Joel 1:04 ; 02:25 ). Ironicamente, a punição aqui descrito é exatamente o que o Senhor tinha infligido em Egito ( Ester. 105:34-35 ), cujo Faraó se rebelou contra Deus. Rebelde Israel recebeu a mesma punição, e como o Faraó não se arrependeu.",
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "nome_livro_incompativel",
+            "original": "Ester. 105:34",
+            "corrigido": "Salmos 105:34",
+            "metodo": "Ester não possui este capítulo; o versículo foi encontrado em Salmos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gen-am-0057",
+      "referencia": "4:10",
+      "capitulo": 4,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "4:10",
+      "pagina_original": 1064,
+      "remissoes": [],
+      "texto": "peste ... Egito. O Senhor havia ameaçado uma praga em sua aliança com Israel ( Deut. 28:21 ), juntamente com todos os males do Egito ( Deut. 28:21 , 60 , 61 ). mortos. Ainda outra maldição do pacto cumprido ( Ex. 22:24 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1064,
+        "rotulo_impresso": "4:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 28:21",
+          "livro": "Dt",
+          "capitulo": 28,
+          "versiculo": 21
+        },
+        {
+          "texto": "Deut. 28:21",
+          "livro": "Dt",
+          "capitulo": 28,
+          "versiculo": 21
+        },
+        {
+          "texto": "Ex. 22:24",
+          "livro": "Ex",
+          "capitulo": 22,
+          "versiculo": 24
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0058",
+      "referencia": "4:11",
+      "capitulo": 4,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "4:11",
+      "pagina_original": 1064,
+      "remissoes": [],
+      "texto": ". subverteu a Sodoma e Gomorra Frases semelhantes ou idênticos são usados em profecias contra Babilônia ( Is 13:19. ; . Jer 50:40 ) e Edom ( Jer 49:18. ). A devastação de Sodoma e Gomorra, desde um símbolo do juízo de Deus contra o pecado ( Gênesis 19:24 , 25 ; Dt 29:23 nota.); aqui Deus promete derrubar Israel com igual rigor. um tição tirado do fogo. Apesar misericórdia de Deus repetiu a Seu povo (por exemplo, 2 Kin 13:3-5. ;. cf . Zc 03:02 ), permaneceram ingrato e impenitente.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1064,
+        "rotulo_impresso": "4:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is 13:19",
+          "livro": "Is",
+          "capitulo": 13,
+          "versiculo": 19
+        },
+        {
+          "texto": "Jer 50:40",
+          "livro": "Jr",
+          "capitulo": 50,
+          "versiculo": 40
+        },
+        {
+          "texto": "Jer 49:18",
+          "livro": "Jr",
+          "capitulo": 49,
+          "versiculo": 18
+        },
+        {
+          "texto": "Gênesis 19:24",
+          "livro": "Gn",
+          "capitulo": 19,
+          "versiculo": 24
+        },
+        {
+          "texto": "Dt 29:23",
+          "livro": "Dt",
+          "capitulo": 29,
+          "versiculo": 23
+        },
+        {
+          "texto": "2 Kin 13:3",
+          "livro": "2Rs",
+          "capitulo": 13,
+          "versiculo": 3
+        },
+        {
+          "texto": "Zc 03:02",
+          "livro": "Zc",
+          "capitulo": 3,
+          "versiculo": 2
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0059",
+      "referencia": "4:12",
+      "capitulo": 4,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "4:12",
+      "pagina_original": 1065,
+      "remissoes": [],
+      "texto": "assim eu vou fazer com você. Ou, \"porque é isso que eu fiz para você.\" O hebraico é ambíguo. Ele quer alerta sobre o futuro, ou cita o passado como uma razão para temer. preparar ... Deus. A frase vem de Ex. 19:15-17 , onde, após três dias de santificação, o povo encontrou o Senhor no Sinai. Em seguida, eles se encontraram um Deus que foi graciosamente forjar uma aliança com eles.Agora eles se encontrariam um Deus que estava vindo para julgar sua desobediência aliança.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1065,
+        "rotulo_impresso": "4:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex. 19:15",
+          "livro": "Ex",
+          "capitulo": 19,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0060",
+      "referencia": "4:13",
+      "capitulo": 4,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 4,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "4:13",
+      "pagina_original": 1065,
+      "remissoes": [],
+      "texto": ". que forma ... declara ... faz ... pisa Este verso é em forma de um antigo Oriente Próximo título divino ou real: uma série de títulos ou epítetos usados para descrever os atos ou poderes de um deus ou rei. Aqui eles descrevem o grande Rei, que é abundantemente capaz de realizar as maldições Ele originalmente ameaçadas na aliança (cf. Is. 44:24-28 ).o SENHOR , o Deus dos Exércitos. Vide nota Zech. 01:03.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1065,
+        "rotulo_impresso": "4:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is. 44:24",
+          "livro": "Is",
+          "capitulo": 44,
+          "versiculo": 24
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0061",
+      "referencia": "5:1",
+      "capitulo": 5,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "5:1",
+      "pagina_original": 1065,
+      "remissoes": [],
+      "texto": "Ouvi esta palavra. Consulte 03:01 e nota. lamentação. Como se de luto pelos mortos, Amos derrama um lamento de Israel. Este dispositivo literário é freqüentemente usada em profecia do Antigo Testamento (por exemplo, Jeremias 07:29. ; . Ez 19:01 ; 26:17 ;27:2 ; 32:2 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1065,
+        "rotulo_impresso": "5:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jeremias 07:29",
+          "livro": "Jr",
+          "capitulo": 7,
+          "versiculo": 29
+        },
+        {
+          "texto": "Ez 19:01",
+          "livro": "Ez",
+          "capitulo": 19,
+          "versiculo": 1
+        }
+      ],
+      "links_notas": [
+        {
+          "livro": "Am",
+          "capitulo": 3,
+          "versiculo": 1,
+          "origem_textual": "Consulte 03:01 e nota"
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0062",
+      "referencia": "5:2",
+      "capitulo": 5,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "5:2",
+      "pagina_original": 1065,
+      "remissoes": [],
+      "texto": "Fallen. Este termo é usado em outros lamentos (por exemplo, 2 Samuel 1:19. , 25 , 27 ; 03:34 ; . Lam 2:21 ). . virgem Israel Esse tipo de personificação é usado de Israel (cf. Jer 18:13. ; . 2 Kin 19:21 ) e de outras nações, como Babilônia ( Is 47:1. ) e Egito ( Jeremias 46:11. ) .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1065,
+        "rotulo_impresso": "5:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Samuel 1:19",
+          "livro": "2Sm",
+          "capitulo": 1,
+          "versiculo": 19
+        },
+        {
+          "texto": "Jer 18:13",
+          "livro": "Jr",
+          "capitulo": 18,
+          "versiculo": 13
+        },
+        {
+          "texto": "2 Kin 19:21",
+          "livro": "2Rs",
+          "capitulo": 19,
+          "versiculo": 21
+        },
+        {
+          "texto": "Is 47:1",
+          "livro": "Is",
+          "capitulo": 47,
+          "versiculo": 1
+        },
+        {
+          "texto": "Jeremias 46:11",
+          "livro": "Jr",
+          "capitulo": 46,
+          "versiculo": 11
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0063",
+      "referencia": "5:3",
+      "capitulo": 5,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "5:3",
+      "pagina_original": 1065,
+      "remissoes": [],
+      "texto": "mil ... dez. As reversões militares drásticas descritas aqui talvez ecoam a profecia de tais desastres no pacto que o Senhor advertiu viria por causa da idolatria ( Deut. 32:1518 , 28-30 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1065,
+        "rotulo_impresso": "5:3"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0064",
+      "referencia": "5:4",
+      "capitulo": 5,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "5:4",
+      "pagina_original": 1065,
+      "remissoes": [],
+      "texto": "Buscai-me e viver. O Senhor havia prometido para atender aqueles que o buscam, mesmo no exílio ( Dt 04:29. ;. cf . Lam 3:25 ). Tragicamente, o povo do Senhor, muitas vezes não buscam ( Is 09:13. ; . Jer 10:21 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1065,
+        "rotulo_impresso": "5:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Dt 04:29",
+          "livro": "Dt",
+          "capitulo": 4,
+          "versiculo": 29
+        },
+        {
+          "texto": "Is 09:13",
+          "livro": "Is",
+          "capitulo": 9,
+          "versiculo": 13
+        },
+        {
+          "texto": "Jer 10:21",
+          "livro": "Jr",
+          "capitulo": 10,
+          "versiculo": 21
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0065",
+      "referencia": "5:5",
+      "capitulo": 5,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "5:5",
+      "pagina_original": 1065,
+      "remissoes": [],
+      "texto": "Betel ... Gilgal. Ver nota 04:04. Beersheba. Este antigo lugar sagrado ( Gen. 21:31-33 ; 26:23-25 ; 46:1-5 ), foi localizado a 50 quilômetros ao sul-sudoeste de Jerusalém. As pessoas do norte, evidentemente, fui lá em peregrinação ( 08:14 ). No século VII AC , Josias destruiu os lugares altos \"desde Geba até Berseba\" durante a sua reforma ( 2 Kin. 23:08 ). Gilgal ... exílio. As palavras formam um jogo de palavras em hebraico alliterative.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1065,
+        "rotulo_impresso": "5:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gen. 21:31",
+          "livro": "Gn",
+          "capitulo": 21,
+          "versiculo": 31
+        },
+        {
+          "texto": "2 Kin. 23:08",
+          "livro": "2Rs",
+          "capitulo": 23,
+          "versiculo": 8
+        }
+      ],
+      "links_notas": [
+        {
+          "livro": "Am",
+          "capitulo": 4,
+          "versiculo": 4,
+          "origem_textual": "Ver nota 04:04"
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0066",
+      "referencia": "5:6",
+      "capitulo": 5,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "5:6",
+      "pagina_original": 1065,
+      "remissoes": [],
+      "texto": "fogo. Ver nota de 1:4. casa de Joseph. Efraim e Manassés, as tribos descendentes de Joseph (Gn 48:15 nota), cujas áreas tribal contido Betel (Efraim) e Gilgal (Manassés). Estes santuários do norte seria destruída. Beersheba, no sul, seria escapar do fogo do juízo que varreu o reino do norte. . nenhum para apagá-la julgamento fogo do Senhor não pode ser extinto ( é 01:31. ; . Jer 04:04 ; . Matt 3:12 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1065,
+        "rotulo_impresso": "5:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gn 48:15",
+          "livro": "Gn",
+          "capitulo": 48,
+          "versiculo": 15
+        },
+        {
+          "texto": "Jer 04:04",
+          "livro": "Jr",
+          "capitulo": 4,
+          "versiculo": 4
+        },
+        {
+          "texto": "Matt 3:12",
+          "livro": "Mt",
+          "capitulo": 3,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0067",
+      "referencia": "5:7",
+      "capitulo": 5,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "5:7",
+      "pagina_original": 1066,
+      "remissoes": [],
+      "texto": ". justiça ... justiça Estes, muitas vezes ocorrem juntos no Antigo Testamento como qualidades de vida que o Senhor deseja (v. 24 ; É 5:07. ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1066,
+        "rotulo_impresso": "5:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0068",
+      "referencia": "5:8",
+      "capitulo": 5,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "5:8",
+      "pagina_original": 1066,
+      "remissoes": [],
+      "texto": "feito ... se transforma ... derrama. Veja a nota 04:13. Esta descrição majestosa do Senhor contrasta com o verso anterior. Plêiades. um aglomerado de estrelas na constelação de Touro, com seis ou sete estrelas proeminentes visíveis a olho nu. . Orion Na mitologia clássica, a constelação de Orion é \"o caçador.\" Em Jó também, as Plêiades e Orion são nomeados em conjunto como evidências do poder incomparável de Deus e sabedoria ( Jó 09:09 ; 38:31 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1066,
+        "rotulo_impresso": "5:8"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jó 09:09",
+          "livro": "Jó",
+          "capitulo": 9,
+          "versiculo": 9
+        }
+      ],
+      "links_notas": [
+        {
+          "livro": "Am",
+          "capitulo": 4,
+          "versiculo": 13,
+          "origem_textual": "Veja a nota 04:13"
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0069",
+      "referencia": "5:10",
+      "capitulo": 5,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "5:10",
+      "pagina_original": 1066,
+      "remissoes": [],
+      "texto": "Eles odeiam ... abominam. Este versículo contrasta com vv. 11 , 12 , que estão na segunda pessoa. Essas mudanças de pessoa são comuns em antigos escritos do Oriente Próximo de todos os tipos, e não houve diferença significativa de tom parece destinado aqui. que reprova ... quem fala a verdade.Uma referência para aqueles que reprovar falsidade no tribunal e dar verdadeiro testemunho lá. Israel tinha chegado a odeio esses homens, presumivelmente porque eles ameaçaram as práticas de corrupção e ganância ( 2:06 e nota). no portão. Grande parte do negócio jurídico de uma cidade foi transacionado em sua porta, um grande corredor com salas adjacentes.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1066,
+        "rotulo_impresso": "5:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0070",
+      "referencia": "5:11",
+      "capitulo": 5,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "5:11",
+      "pagina_original": 1066,
+      "remissoes": [],
+      "texto": "casas de pedras lavradas. Eram caro para construir, em contraste com as casas de tijolos de barro em que a maioria das pessoas viviam (cf. Is. 09:10 ). você não morará ... você não deve beber. A maldição de futilidade (não aproveitar o fruto do próprio trabalho) tinha caído sobre os cananeus como Israel despossuídos-los de suas cidades ( Deut. 06:10 , 11 ). Agora Israel vai sofrer o mesmo destino, de acordo com as palavras de Deut. 25:19 (cf. Is 65:21-23. ; 1 Co 15:58. ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1066,
+        "rotulo_impresso": "5:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is. 09:10",
+          "livro": "Is",
+          "capitulo": 9,
+          "versiculo": 10
+        },
+        {
+          "texto": "Deut. 06:10",
+          "livro": "Dt",
+          "capitulo": 6,
+          "versiculo": 10
+        },
+        {
+          "texto": "Deut. 25:19",
+          "livro": "Dt",
+          "capitulo": 25,
+          "versiculo": 19
+        },
+        {
+          "texto": "Is 65:21",
+          "livro": "Is",
+          "capitulo": 65,
+          "versiculo": 21
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0071",
+      "referencia": "5:12",
+      "capitulo": 5,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "5:12",
+      "pagina_original": 1066,
+      "remissoes": [],
+      "texto": "Pois eu bem sei. Israel deve perceber que o Senhor sabe o que eles talvez imaginar Ele não sabe (cf. Sl 73:11. ; Jó 22:13 , 14 ). subornar. O termo hebraico pode se referir a um suborno comum ( 1 Sam. 12:03 ) ou para um resgate para a perda de vida ( Ex. 21:30 ). Em vista aqui pode ser a tomada de um resgate para a vida de um assassino, que era contra a lei ( Num.. 35:31 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1066,
+        "rotulo_impresso": "5:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Sl 73:11",
+          "livro": "Sl",
+          "capitulo": 73,
+          "versiculo": 11
+        },
+        {
+          "texto": "Ex. 21:30",
+          "livro": "Ex",
+          "capitulo": 21,
+          "versiculo": 30
+        },
+        {
+          "texto": "Jó 22:13",
+          "livro": "Jó",
+          "capitulo": 22,
+          "versiculo": 13
+        }
+      ],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "alias_jo_jo",
+            "original": "Jo",
+            "corrigido": "Jó",
+            "citacao": "Jó 22:13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gen-am-0072",
+      "referencia": "5:13",
+      "capitulo": 5,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "5:13",
+      "pagina_original": 1066,
+      "remissoes": [],
+      "texto": ". tempo será mau Esta frase explica por que o prudente será silenciosa: os tempos vai ser tão ruim que a verdade não será tolerado.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1066,
+        "rotulo_impresso": "5:13"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0073",
+      "referencia": "5:14",
+      "capitulo": 5,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "5:14",
+      "pagina_original": 1066,
+      "remissoes": [],
+      "texto": "Buscai o bem e não o mal. Para este pensamento de arrependimento eficaz, ver Is. 1:16-17 . Em 5:04 eles foram ordenados a \"Buscai-me\"; somente Deus é bom ( Matt. 19:17 ). que você pode viver. obediência ao Senhor lhes traria segurança e prosperidade ( Dt 28:1-14. ); mas os pontos versículo para uma verdade mais profunda, que conhecer a Deus é a própria vida ( João 17:3 ). . Deus ... com você Esta é a necessidade mais profunda do povo de Deus, expressa profeticamente em nome Emanuel (\"Deus está conosco\", é 07:14. ;. cf . Matt 1:23 ). como você disse. complacentemente Israel alegou que o Senhor estava com eles, apesar de sua rebeldia, simplesmente porque Ele tinha feito uma aliança com eles (cf. Matt. 03:09 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1066,
+        "rotulo_impresso": "5:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is. 1:16",
+          "livro": "Is",
+          "capitulo": 1,
+          "versiculo": 16
+        },
+        {
+          "texto": "Matt. 19:17",
+          "livro": "Mt",
+          "capitulo": 19,
+          "versiculo": 17
+        },
+        {
+          "texto": "Dt 28:1",
+          "livro": "Dt",
+          "capitulo": 28,
+          "versiculo": 1
+        },
+        {
+          "texto": "João 17:3",
+          "livro": "Jo",
+          "capitulo": 17,
+          "versiculo": 3
+        },
+        {
+          "texto": "Matt 1:23",
+          "livro": "Mt",
+          "capitulo": 1,
+          "versiculo": 23
+        },
+        {
+          "texto": "Matt. 03:09",
+          "livro": "Mt",
+          "capitulo": 3,
+          "versiculo": 9
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0074",
+      "referencia": "5:15",
+      "capitulo": 5,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "5:15",
+      "pagina_original": 1067,
+      "remissoes": [],
+      "texto": "o juízo na porta. Veja nota sobre v 10. remanescente de Joseph. reino do norte de Israel foi dominado pela tribo de Efraim, descendentes de um dos filhos de José (Deut. 33:17 nota). Embora Israel foi relativamente próspera e forte, a frase antecipa o futuro, após o julgamento de Deus, quando Ele graciosamente restaurar um remanescente do povo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1067,
+        "rotulo_impresso": "5:15"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 33:17",
+          "livro": "Dt",
+          "capitulo": 33,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0075",
+      "referencia": "5:17",
+      "capitulo": 5,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "5:17",
+      "pagina_original": 1067,
+      "remissoes": [],
+      "texto": "todas as vinhas. os lamentos sobre Israel serão ocupados em todas as partes da terra, uma vez que todas as partes serão punidos. Eu vou passar. O mesmo verbo aparece em Ex. 12:12 , onde o Senhor fala de Seu julgamento iminente sobre o Egito. Ironicamente, porque Israel tornou-se tão pagão como o Egito, Ele deve agora \"passar\" Israel em juízo, bem como (07:02 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1067,
+        "rotulo_impresso": "5:17"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex. 12:12",
+          "livro": "Ex",
+          "capitulo": 12,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0076",
+      "referencia": "5:18-5:27",
+      "capitulo": 5,
+      "versiculos": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 18
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 19
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 20
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 21
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 22
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 23
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 24
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 25
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 26
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 27
+        }
+      ],
+      "titulo": "5:18-5:27",
+      "pagina_original": 1067,
+      "remissoes": [],
+      "texto": "Esta segunda parte do cap. 5 trata do dia do Senhor e Sua rejeição de Israel.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1067,
+        "rotulo_impresso": "5:18-5:27"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0077",
+      "referencia": "5:18",
+      "capitulo": 5,
+      "versiculos": [
+        18
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 18
+        }
+      ],
+      "titulo": "5:18",
+      "pagina_original": 1067,
+      "remissoes": [],
+      "texto": "o dia do SENHOR . Em última análise, esta é a grande e terrível \"dia do SENHOR \", quando Ele vier em juízo (cf. Is 2:12. ; 13:6-13 ; 15 Obad. ; . Zeph 1 : 7 , 14 ). Todo julgamento Antigo Testamento também era um \"dia do SENHOR \", e antecipou que dia final. Joel descreveu-o como um dia de terrível juízo e destruição ( Joel 1:15-20 ; 02:11 ), embora também seria acompanhada de uma manifestação redentora do Espírito de Deus ( Joel 2:28-32 ). trevas e não luz. Só o Senhor tem o poder de fazer o dia tão escuro como a noite, literal e figurativamente, no julgamento (v. 8 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1067,
+        "rotulo_impresso": "5:18"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is 2:12",
+          "livro": "Is",
+          "capitulo": 2,
+          "versiculo": 12
+        },
+        {
+          "texto": "Joel 1:15",
+          "livro": "Jl",
+          "capitulo": 1,
+          "versiculo": 15
+        },
+        {
+          "texto": "Joel 2:28",
+          "livro": "Jl",
+          "capitulo": 2,
+          "versiculo": 28
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0078",
+      "referencia": "5:19",
+      "capitulo": 5,
+      "versiculos": [
+        19
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 19
+        }
+      ],
+      "titulo": "5:19",
+      "pagina_original": 1067,
+      "remissoes": [],
+      "texto": "leão ... urso. Amos vividamente retrata a futilidade de tentar escapar do julgamento do Senhor ( Is. 24:17 , 18 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1067,
+        "rotulo_impresso": "5:19"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is. 24:17",
+          "livro": "Is",
+          "capitulo": 24,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0079",
+      "referencia": "5:20",
+      "capitulo": 5,
+      "versiculos": [
+        20
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 20
+        }
+      ],
+      "titulo": "5:20",
+      "pagina_original": 1067,
+      "remissoes": [],
+      "texto": ". brilho Além denotando luz física, a palavra hebraica para \"brilho\" está associada com o Senhor ( Sl 18:12. ; É 4:05. ) e com os justos ( 4:18 Prov. , 19 ; É 60:3. ; 62:1 ). Não haverá luz da justiça na terra, e nenhum brilho do rosto favorável do Senhor. Julgamento será preto total e, engolindo toda a terra.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1067,
+        "rotulo_impresso": "5:20"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Sl 18:12",
+          "livro": "Sl",
+          "capitulo": 18,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0080",
+      "referencia": "5:21-5:24",
+      "capitulo": 5,
+      "versiculos": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 21
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 22
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 23
+        },
+        {
+          "capitulo": 5,
+          "versiculo": 24
+        }
+      ],
+      "titulo": "5:21-5:24",
+      "pagina_original": 1067,
+      "remissoes": [],
+      "texto": "Para uma condenação semelhante de ritual vazio e sacrifício, sem arrependimento, consulte Mic. 6:6-8 (cf. Matt 05:23. , 24 ; . 1 Coríntios 13:03 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1067,
+        "rotulo_impresso": "5:21-5:24"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt 05:23",
+          "livro": "Mt",
+          "capitulo": 5,
+          "versiculo": 23
+        },
+        {
+          "texto": "1 Coríntios 13:03",
+          "livro": "1Co",
+          "capitulo": 13,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0081",
+      "referencia": "5:21",
+      "capitulo": 5,
+      "versiculos": [
+        21
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 21
+        }
+      ],
+      "titulo": "5:21",
+      "pagina_original": 1067,
+      "remissoes": [],
+      "texto": "eu odeio, eu desprezo. Duas palavras hebraicas aqui se combinam para expressar a atitude mais força do que qualquer um poderia por si só. O resultado pode ser traduzido, \"Eu rejeito com ódio absoluto.\" Eu não assumimos qualquer prazer. A linguagem se refere a holocaustos. Na aliança mosaica, o Senhor declara que, se o seu povo foram desobedientes, Ele \"não cheira\" a fragrância de suas ofertas ( Lv. 26:31 ).05:24 justiça ... justiça. Veja a nota sobre v 7. sempre fluxo corrente. Os fluxos, ou barrancos, do Oriente Médio são os cursos de água rochosos através do qual torrents apressam na estação chuvosa, mas que são secos em outros momentos. O Senhor deseja que a justiça que é como o seu próprio, confiável e forte.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1067,
+        "rotulo_impresso": "5:21"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Lv. 26:31",
+          "livro": "Lv",
+          "capitulo": 26,
+          "versiculo": 31
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0082",
+      "referencia": "5:25",
+      "capitulo": 5,
+      "versiculos": [
+        25
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 25
+        }
+      ],
+      "titulo": "5:25",
+      "pagina_original": 1068,
+      "remissoes": [],
+      "texto": "Você trouxe. Offerings tinha sido trazido para o Senhor durante os peregrinação no deserto ( Ex 18:12. ; . Lev 9:8-24 ). A questão enfatiza que tais ofertas não eram de fundamental importância para o Senhor.Pelo contrário, Ele quer que a adoração em espírito e em verdade acompanhado por verdadeiro arrependimento.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1068,
+        "rotulo_impresso": "5:25"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex 18:12",
+          "livro": "Ex",
+          "capitulo": 18,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0083",
+      "referencia": "5:26",
+      "capitulo": 5,
+      "versiculos": [
+        26
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 26
+        }
+      ],
+      "titulo": "5:26",
+      "pagina_original": 1068,
+      "remissoes": [],
+      "texto": "assumir Sikkuth ... Kiyyun. Sikkuth (ou Sakkuth) era uma divindade assírio associado com o planeta Saturno. Kiyyun (ou Kaiwan) era um termo babilônico para Saturno. Amos aqui se refere aos ídolos associados divindades astrais que foram realizadas nas procissões de culto. A Septuaginta (Antigo Testamento grego) traduziu a palavra hebraica para \"Sikkuth seu rei\", como \"tabernáculo de Moloque\" (as letras hebraicas são semelhantes), uma leitura citado por Estevão em Atos 7:43 . . que você fez para si mesmos ataques do Antigo Testamento contra a idolatria, muitas vezes se concentrar na natureza meramente feitas pelo homem dos ídolos ( Is 44:9-20. ; . Jeremias 10:1-5 ; . Mic 5:13 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1068,
+        "rotulo_impresso": "5:26"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Atos 7:43",
+          "livro": "At",
+          "capitulo": 7,
+          "versiculo": 43
+        },
+        {
+          "texto": "Is 44:9",
+          "livro": "Is",
+          "capitulo": 44,
+          "versiculo": 9
+        },
+        {
+          "texto": "Jeremias 10:1",
+          "livro": "Jr",
+          "capitulo": 10,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0084",
+      "referencia": "5:27",
+      "capitulo": 5,
+      "versiculos": [
+        27
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 5,
+          "versiculo": 27
+        }
+      ],
+      "titulo": "5:27",
+      "pagina_original": 1068,
+      "remissoes": [],
+      "texto": "além de Damasco. Banimento para além de Damasco, na Síria implícita exílio para a Assíria, como audiência do profeta bem compreendida. Exile longe de casa foi uma das maldições da aliança originais ( Deut. 28:36 , 64 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1068,
+        "rotulo_impresso": "5:27"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 28:36",
+          "livro": "Dt",
+          "capitulo": 28,
+          "versiculo": 36
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0085",
+      "referencia": "6:1",
+      "capitulo": 6,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "6:1",
+      "pagina_original": 1068,
+      "remissoes": [],
+      "texto": "Sião ... monte de Samaria. Sião (Jerusalém) e Samaria foram as capitais de Judá e Israel, respectivamente. Como seus contemporâneos Oséias, Isaías e Miquéias, Amós foi dado profecias que abordaram ambos os reinos do sul e do norte ( Hos 6:4-11. ; . Mic 1:05 ). primeira das nações. ocorre também na mesma frase em hebraico irônico Num. 24:20 (referindo-se a Amaleque). Israel tornou-se poderosa e próspera sob Jeroboão II, e pode-se gosta de o primeiro entre as nações.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1068,
+        "rotulo_impresso": "6:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Num. 24:20",
+          "livro": "Nm",
+          "capitulo": 24,
+          "versiculo": 20
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0086",
+      "referencia": "6:2",
+      "capitulo": 6,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "6:2",
+      "pagina_original": 1068,
+      "remissoes": [],
+      "texto": "Calné. A identidade desta cidade é incerta, mas pode ser o Calno mencionado em Is. 10:09 , que foi conquistado por Sargão II da Assíria em 710 AC Hamate grande. Situado a norte de Dan no rio Orontes, na Síria, foi restaurado para o controle israelita por Jeroboão II ( 2 Kin. 14:23-25 ). . Gate Uma das cinco principais cidades dos filisteus (01:06 nota), Uzias de Judá tinham recapturado Gath de controle da Síria ( 2 Kin 12:17. ; . 2 Crônicas 26:6 ). Você está melhor ... é o seu território maior. O contexto histórico preciso e significado deste verso é debatido. Alguns sugerem que Calné, Hamate, e Gate tinha sido conquistada, e que Israel não deve, portanto, esperar para escapar conquista qualquer um. Outros afirmam que Amos menciona outras capitais florescentes da região para mostrar que Israel era tão grande como eles, talvez o que implica que o território de Israel não é tão pequena que os agressores irão ignorá-lo e atacar essas outras cidades em seu lugar.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1068,
+        "rotulo_impresso": "6:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is. 10:09",
+          "livro": "Is",
+          "capitulo": 10,
+          "versiculo": 9
+        },
+        {
+          "texto": "2 Kin. 14:23",
+          "livro": "2Rs",
+          "capitulo": 14,
+          "versiculo": 23
+        },
+        {
+          "texto": "2 Kin 12:17",
+          "livro": "2Rs",
+          "capitulo": 12,
+          "versiculo": 17
+        },
+        {
+          "texto": "2 Crônicas 26:6",
+          "livro": "2Cr",
+          "capitulo": 26,
+          "versiculo": 6
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0087",
+      "referencia": "6:3",
+      "capitulo": 6,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "6:3",
+      "pagina_original": 1068,
+      "remissoes": [],
+      "texto": "assento da violência. Israel tem violência entronizado, como extorsão e abuso dos pobres, como um modo de vida, ao mesmo tempo, negar que o dia do juízo está chegando.06:04 marfim. Um símbolo de riqueza e luxo ( 03:15 ; 1 Kin 10:22. ). bezerros ... tenda. bezerros escolha foram mantidos em baias e engordados para ocasiões especiais. Essa foi a tarifa normal para os ricos de Samaria.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1068,
+        "rotulo_impresso": "6:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Kin 10:22",
+          "livro": "1Rs",
+          "capitulo": 10,
+          "versiculo": 22
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0088",
+      "referencia": "6:5",
+      "capitulo": 6,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "6:5",
+      "pagina_original": 1069,
+      "remissoes": [],
+      "texto": "como David. Uma comparação irônica com interesses musicais de David. Ao contrário de seus esforços fúteis, Davi compôs muitos salmos para a glória do Senhor ( 2 Sam. 23:01 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1069,
+        "rotulo_impresso": "6:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0089",
+      "referencia": "6:6",
+      "capitulo": 6,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "6:6",
+      "pagina_original": 1069,
+      "remissoes": [],
+      "texto": "em taças. Ou seja, a partir de grandes bacias ou bacias. A mesma palavra hebraica é usada para as grandes bacias diante do altar no templo ( Num. 07:13. ; . Zc 14:20 ). Hipérbole do profeta retrata vividamente os excessos da cidade. Joseph. Ver nota 05:06.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1069,
+        "rotulo_impresso": "6:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Num. 07:13",
+          "livro": "Nm",
+          "capitulo": 7,
+          "versiculo": 13
+        },
+        {
+          "texto": "Zc 14:20",
+          "livro": "Zc",
+          "capitulo": 14,
+          "versiculo": 20
+        }
+      ],
+      "links_notas": [
+        {
+          "livro": "Am",
+          "capitulo": 5,
+          "versiculo": 6,
+          "origem_textual": "Ver nota 05:06"
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0090",
+      "referencia": "6:7",
+      "capitulo": 6,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "6:7",
+      "pagina_original": 1069,
+      "remissoes": [],
+      "texto": "primeiro daqueles que vão para o exílio. Esta frase é um jogo de palavras em hebraico na frase anterior \", primeira das nações\" (v. 1 ). Israel imaginava-se o primeiro entre as nações, mas podem encontrar-se líder dos exilados.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1069,
+        "rotulo_impresso": "6:7"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0091",
+      "referencia": "6:8-6:14",
+      "capitulo": 6,
+      "versiculos": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 6,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "6:8-6:14",
+      "pagina_original": 1069,
+      "remissoes": [],
+      "texto": "Uma série de pronunciamentos de julgamento segue as acusações de vv. 1-7 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1069,
+        "rotulo_impresso": "6:8-6:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0092",
+      "referencia": "6:8",
+      "capitulo": 6,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "6:8",
+      "pagina_original": 1069,
+      "remissoes": [],
+      "texto": "jurado por si mesmo. Semelhante ao juramentos em Gênesis 22:16 ; Ex. 32:13 ; É. 45:23 , aqui o que indica que a sentença judicial é inalterável (Hb 6:13 nota). orgulho de Jacob. Isso se refere tanto ao orgulho de Israel e aquele em que se orgulhavasua força militar. A palavra traduzida como \"fortalezas\" tem o sentido de \"palácio fortificado\" ou \"cidadela\".",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1069,
+        "rotulo_impresso": "6:8"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 22:16",
+          "livro": "Gn",
+          "capitulo": 22,
+          "versiculo": 16
+        },
+        {
+          "texto": "Ex. 32:13",
+          "livro": "Ex",
+          "capitulo": 32,
+          "versiculo": 13
+        },
+        {
+          "texto": "Hb 6:13",
+          "livro": "Hb",
+          "capitulo": 6,
+          "versiculo": 13
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0093",
+      "referencia": "6:9",
+      "capitulo": 6,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "6:9",
+      "pagina_original": 1069,
+      "remissoes": [],
+      "texto": "dez homens ... uma casa. O significado parece ser que pequenos fragmentos na esperança de escapar será encontrado e morto.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1069,
+        "rotulo_impresso": "6:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0094",
+      "referencia": "6:10",
+      "capitulo": 6,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "6:10",
+      "pagina_original": 1069,
+      "remissoes": [],
+      "texto": "parente ... aquele que unge. Lit. \"Parente de um homem e seu gravador\", provavelmente uma ea mesma pessoa. Medo de epidemia pode ter exigido a cremação, em vez de sepultamento. Ou a queima pode ser um fogo em honra dos mortos ( Jer. 34:5 ). não deve mencionar o nome do SENHOR . Anteriormente, pode-se mencionar ou invocar o nome do Senhor por ajuda, uma vez que Ele era o Deus da aliança de Israel. Mas no dia do julgamento não se pode fazer isso, porque o Deus da aliança está vindo em julgamento (cf. Is. 48:1 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1069,
+        "rotulo_impresso": "6:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jer. 34:5",
+          "livro": "Jr",
+          "capitulo": 34,
+          "versiculo": 5
+        },
+        {
+          "texto": "Is. 48:1",
+          "livro": "Is",
+          "capitulo": 48,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0095",
+      "referencia": "6:11",
+      "capitulo": 6,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "6:11",
+      "pagina_original": 1069,
+      "remissoes": [],
+      "texto": "comandos. O Senhor está despertando Assíria, seu instrumento de julgamento, para vir contra Israel (cf. Is. 10:05 , 6 ). grande casa ... casinha. Ambas as grandes casas dos ricos e as pequenas casas dos pobres será esmagado pelo juízo vindouro. Aqui, todas as vezes em hebraico, a palavra para \"casa\" também pode significar \"casa\" ou \"família\".",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1069,
+        "rotulo_impresso": "6:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is. 10:05",
+          "livro": "Is",
+          "capitulo": 10,
+          "versiculo": 5
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0096",
+      "referencia": "6:12",
+      "capitulo": 6,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "6:12",
+      "pagina_original": 1069,
+      "remissoes": [],
+      "texto": "fazer cavalos correm em rochas. Obviamente que não; ninguém corre um cavalo em tal fundamento traiçoeiro. Nem seria um arado em rochas. Mas a injustiça de Israel é tão absurda. Uma leitura sugerida da segunda questão: \"Será que um arado ali com bois,\" exige uma divisão palavra diferente no hebraico e é atestado por nenhuma versão antiga. É melhor tomar \"pedras\" como é entendida, embora não explicitamente declarado, na segunda consulta.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1069,
+        "rotulo_impresso": "6:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0097",
+      "referencia": "6:13",
+      "capitulo": 6,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "6:13",
+      "pagina_original": 1069,
+      "remissoes": [],
+      "texto": "Lo-Debar ... Carnaim. Lo-Debar era uma cidade de fronteira, em Gileade, Carnaim uma cidade na planície de Basã no caminho para Damasco. Ambos foram aparentemente retomados a partir de Hazael por Jeoás ( 2 Kin 10:32. , 33 ; 13:25 ), mas mais tarde conquistada pela Assíria ( 2 Kin 15:29. ). Os nomes respectivamente significa \"nada\" e \"chifres\". Um jogo de palavras destina-se, pelo qual Amos diz que Israel se alegra com a conquista de nada (a conquista de Lo-Debar, que em breve será feita pelo Assíria, foi de curta duração), e se orgulha de ter levado \"chifres\" (símbolo da força militar no antigo Oriente Médio) por sua própria força.Suas conquistas equivale a nada, e sua força vai derreter antes do julgamento do Senhor.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1069,
+        "rotulo_impresso": "6:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Kin 10:32",
+          "livro": "2Rs",
+          "capitulo": 10,
+          "versiculo": 32
+        },
+        {
+          "texto": "2 Kin 15:29",
+          "livro": "2Rs",
+          "capitulo": 15,
+          "versiculo": 29
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0098",
+      "referencia": "6:14",
+      "capitulo": 6,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 6,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "6:14",
+      "pagina_original": 1070,
+      "remissoes": [],
+      "texto": "uma nação. Assíria. Entrada de Hamate ... Brook da Arabá. As fronteiras norte e sul do reino como restaurados por Jeroboão II ( 2 Kin. 14:25 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1070,
+        "rotulo_impresso": "6:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Kin. 14:25",
+          "livro": "2Rs",
+          "capitulo": 14,
+          "versiculo": 25
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0099",
+      "referencia": "7:1-8:3",
+      "capitulo": 7,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 17
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "7:1-8:3",
+      "pagina_original": 1070,
+      "remissoes": [],
+      "texto": "Esta longa seção contém quatro visões ( 7:1-3 ; 7:4-6 ; 7:7-9 ; 8:1-3 ) e uma secção autobiográfica relacionada com a terceira visão ( 7: 10-17 ). As duas primeiras visões têm a estrutura: (a) o Senhor dá a visão; (B) Amos intercede; (C) o Senhor se arrepende. Conversa entre o Senhor e Seu profeta é uma parte integrante da experiência visionária.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1070,
+        "rotulo_impresso": "7:1-8:3"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0100",
+      "referencia": "7:1",
+      "capitulo": 7,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "7:1",
+      "pagina_original": 1070,
+      "remissoes": [],
+      "texto": "gafanhotos. Esta palavra hebraica, que ocorre apenas aqui e em Nah. 03:17 , denota swarming gafanhotos apenas nascidos. . serôdia ... mowings rei Este versículo parece indicar que a primeira colheita (os \"mowings do Rei\") representou a parte do rei (cf. 05:11 ; . 1 Kin 12:04 ), enquanto que o agricultor e sua família dependia da segunda safra para a sobrevivência. Destruição desta segunda colheita por gafanhotos colocou a população em risco de fome.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1070,
+        "rotulo_impresso": "7:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Kin 12:04",
+          "livro": "1Rs",
+          "capitulo": 12,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0101",
+      "referencia": "7:2",
+      "capitulo": 7,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "7:2",
+      "pagina_original": 1070,
+      "remissoes": [],
+      "texto": ". comer a erva da terra A palavra hebraica para \"grama\" é geral; toda a vegetação foi destruída, e não apenas as culturas. Em hebraico, a frase inteira ecoa a descrição da praga de gafanhotos em Ex. 10:12 , 15(\"cada planta na terra\"). O Senhor puniria Israel exatamente como Ele puniu o Egito antes do Êxodo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1070,
+        "rotulo_impresso": "7:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex. 10:12",
+          "livro": "Ex",
+          "capitulo": 10,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0102",
+      "referencia": "7:3",
+      "capitulo": 7,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "7:3",
+      "pagina_original": 1070,
+      "remissoes": [],
+      "texto": "cedeu. Movido pelo apelo de intercessão, o Senhor está disposto a mudar sua mente, ou ceder, a respeito de uma punição pretendida (cf. Ex 32:12. , 14 ; Joel 2:13 ; 03:10 Jon. ; Jer. 18:08 ). Veja a nota Gen. 6:06.07:04 . julgamento pelo fogo Ver nota 1:4; É. 66:15-16. grande abismo ... terra. A \"grande abismo\" poderia ser o Mar Mediterrâneo, embora a mesma frase também é usado das águas subterrâneas caóticos (Gênesis 7:11 nota), e do Mar Vermelho a travessia de Israel ( Is 51.: 10 ). A perspectiva de um fogo que devorará o mar ea terra ecoa a advertência julgamento aliança em Deut. 32:22 . A linguagem ultrapassa o que aconteceu no Antigo Testamento, mas antecipa o Juízo Final (cf. 2 Pe 3:10. ; Ap 21:1 ), de que todos os julgamentos anteriores, mas são tipos.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1070,
+        "rotulo_impresso": "7:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex 32:12",
+          "livro": "Ex",
+          "capitulo": 32,
+          "versiculo": 12
+        },
+        {
+          "texto": "Joel 2:13",
+          "livro": "Jl",
+          "capitulo": 2,
+          "versiculo": 13
+        },
+        {
+          "texto": "Jer. 18:08",
+          "livro": "Jr",
+          "capitulo": 18,
+          "versiculo": 8
+        },
+        {
+          "texto": "Gen. 6:06",
+          "livro": "Gn",
+          "capitulo": 6,
+          "versiculo": 6
+        },
+        {
+          "texto": "Gênesis 7:11",
+          "livro": "Gn",
+          "capitulo": 7,
+          "versiculo": 11
+        },
+        {
+          "texto": "Deut. 32:22",
+          "livro": "Dt",
+          "capitulo": 32,
+          "versiculo": 22
+        },
+        {
+          "texto": "Ap 21:1",
+          "livro": "Ap",
+          "capitulo": 21,
+          "versiculo": 1
+        }
+      ],
+      "links_notas": [
+        {
+          "livro": "Am",
+          "capitulo": 1,
+          "versiculo": 4,
+          "origem_textual": "Ver nota 1:4"
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0103",
+      "referencia": "7:7",
+      "capitulo": 7,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "7:7",
+      "pagina_original": 1070,
+      "remissoes": [],
+      "texto": ". ele me mostrou Esta ea quarta visão ( 8:1-3 ) têm a mesma estrutura: (a) o Senhor dá a visão; (B) o Senhor questiona Amos; (C) Amos responde; (D) o Senhor explica e juízes. Experiências visionárias de estrutura semelhante são registrados pelo Jer. 01:11 , 12 , 13-16 . uma parede construída com um fio de prumo. maioria interpretar esta imagem para retratar Israel ser julgado para ver se eles medido até o padrão de Deus. Outro, seguindo uma outra análise das palavras (a palavra traduzida por \"prumo\" se assemelha a palavra Accadian para \"lata\"), tornam este \"um muro de estanho.\" O mesmo simbolismo \"parede\" na literatura egípcia significa capacidade militar (cf. \"muro de bronze\", Jer 15:20. , e \"muro de ferro\", Ez 4:3. ). O uso de uma palavra Accadian (assírio) para o metal indica a fonte do poder militar que o Senhor usará para julgar Israel. com um fio de prumo na mão. Veja a nota acima. Muitos interpretam esta frase como uma referência a lei da aliança de Deus, Seu padrão de julgamento. Outros tornar esta frase \"com lata na mão\", uma provável referência ao poder assírio, prevendo que ele vai colocar \"tin\" (ou seja, o poder assírio) no meio do Seu povo (v. 8 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1070,
+        "rotulo_impresso": "7:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jer. 01:11",
+          "livro": "Jr",
+          "capitulo": 1,
+          "versiculo": 11
+        },
+        {
+          "texto": "Jer 15:20",
+          "livro": "Jr",
+          "capitulo": 15,
+          "versiculo": 20
+        },
+        {
+          "texto": "Ez 4:3",
+          "livro": "Ez",
+          "capitulo": 4,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0104",
+      "referencia": "7:8",
+      "capitulo": 7,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "7:8",
+      "pagina_original": 1071,
+      "remissoes": [],
+      "texto": "nunca mais passarei por ele. Já não o Senhor passar suas transgressões ( Mic. 07:18 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1071,
+        "rotulo_impresso": "7:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0105",
+      "referencia": "7:9",
+      "capitulo": 7,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "7:9",
+      "pagina_original": 1071,
+      "remissoes": [],
+      "texto": ". lugares altos ... santuários Esses lugares altos eram locais tradicionais de adoração idólatra cananéia ( Dt 12:02. ; . 2 Kin 17:10-12 ). Os santuários eram para adoração idólatra ou sincrética. casa de Jeroboão ... espada. Jeroboão se pode não morrer pela espada, mas a sua casa ou a família seria afetada. Embora Jeroboão aparentemente morreu de morte natural ( 2 Kin. 14:29 ), seu filho Zacarias foi assassinado ( 2 Kin. 15:10 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1071,
+        "rotulo_impresso": "7:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Dt 12:02",
+          "livro": "Dt",
+          "capitulo": 12,
+          "versiculo": 2
+        },
+        {
+          "texto": "2 Kin 17:10",
+          "livro": "2Rs",
+          "capitulo": 17,
+          "versiculo": 10
+        },
+        {
+          "texto": "2 Kin. 14:29",
+          "livro": "2Rs",
+          "capitulo": 14,
+          "versiculo": 29
+        },
+        {
+          "texto": "2 Kin. 15:10",
+          "livro": "2Rs",
+          "capitulo": 15,
+          "versiculo": 10
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0106",
+      "referencia": "7:10-7:17",
+      "capitulo": 7,
+      "versiculos": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 15
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 16
+        },
+        {
+          "capitulo": 7,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "7:10-7:17",
+      "pagina_original": 1071,
+      "remissoes": [],
+      "texto": "Esta secção autobiográfica, aparentemente relaciona-se com a terceira visão, contando a reação de Amazias com as profecias de Amos.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1071,
+        "rotulo_impresso": "7:10-7:17"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0107",
+      "referencia": "7:10",
+      "capitulo": 7,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "7:10",
+      "pagina_original": 1071,
+      "remissoes": [],
+      "texto": "o sacerdote de Betel. Amazias foi provavelmente o sumo sacerdote no santuário de Betel. Amós tem conspirado. As implicações políticas da pregação do profeta são aparentes. Jeremias também foi erroneamente considerado um traidor por causa de suas profecias contra Judá ( Jr 26:11. ; 37:11-13 ; 38:1-6).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1071,
+        "rotulo_impresso": "7:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jr 26:11",
+          "livro": "Jr",
+          "capitulo": 26,
+          "versiculo": 11
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0108",
+      "referencia": "7:11",
+      "capitulo": 7,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "7:11",
+      "pagina_original": 1071,
+      "remissoes": [],
+      "texto": "Jeroboão morrerá pela espada. Provavelmente uma alusão à profecia no versículo 9 . Amazias cita erroneamente Amos, de modo a torná-Jeroboão se sentir mais pessoalmente ameaçados.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1071,
+        "rotulo_impresso": "7:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0109",
+      "referencia": "7:12",
+      "capitulo": 7,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "7:12",
+      "pagina_original": 1071,
+      "remissoes": [],
+      "texto": ". comer pão lá ... profetizar Provavelmente isso significa \"ganhar a vida por lá profetizar em Judá\". Apesar de ter sido apropriado para um profeta a ser pago por seu trabalho ( 1 Sm 9:6-8. , mas cf. Mic 03:05. ,11 ), Amazias acusa Amos de ser apenas um profeta para aluguer. Mandamentos de Amazias aqui são um exemplo do pecado de comandar os profetas não profetizar ( 02:12 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1071,
+        "rotulo_impresso": "7:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0110",
+      "referencia": "7:13",
+      "capitulo": 7,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "7:13",
+      "pagina_original": 1071,
+      "remissoes": [],
+      "texto": "santuário do rei ... templo do reino. Desde o momento em que Jeroboão I estabeleceu a idolatria em Betel (03:14 nota) dos reis de Israel teve uma grande influência sobre o culto. Amazias está em causa para o santuário do seu rei terreno, em vez de para o santuário do grande Rei, o Senhor. Ironicamente, Amazias é o oficial religiosa preocupados em proteger os interesses dos terrenos muito a carga que trazia contra Amos (v.12 ). A futura geração de sacerdotes também teria levado à morte de Jesus, o maior dos profetas, de uma preocupação errada para proteger o seu próprio reino e templo ( João 11:48 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1071,
+        "rotulo_impresso": "7:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "João 11:48",
+          "livro": "Jo",
+          "capitulo": 11,
+          "versiculo": 48
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0111",
+      "referencia": "7:14",
+      "capitulo": 7,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "7:14",
+      "pagina_original": 1071,
+      "remissoes": [],
+      "texto": "nenhum profeta ... O filho de profeta. Amos não era originalmente um profeta, nem um dos chamados \"filhos dos profetas\" (ou seja, discípulos dos profetas; . 1 Kin 20:35 ; . 2 Kin 02:03 , 5 , 7 , 15 ). Ele não era um profeta profissional remunerada.pastor. Ver nota de 1:1. cômoda de figos plátanos. Aquele que tratou o fruto de corte adequada para garantir doçura superiores uma vez que o fruto estava maduro. Amos era hábil em mais de um comércio (1:1 nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1071,
+        "rotulo_impresso": "7:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Kin 20:35",
+          "livro": "1Rs",
+          "capitulo": 20,
+          "versiculo": 35
+        },
+        {
+          "texto": "2 Kin 02:03",
+          "livro": "2Rs",
+          "capitulo": 2,
+          "versiculo": 3
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0112",
+      "referencia": "7:15",
+      "capitulo": 7,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "7:15",
+      "pagina_original": 1072,
+      "remissoes": [],
+      "texto": "o SENHOR levou-me ... o meu povo Israel. Amos rejeita categoricamente a acusação de Amazias ( 07:12 ), e salienta a sua chamada divina para profetizar. A mesma frase é usada para a escolha do Senhor de Davi como rei ( 2 Sam. 07:08 ). Alusão do profeta ao chamado de David indica que o Senhor tem o direito soberano de escolher os dois reis e profetas-e que Seus profetas têm todo o direito a profetizar no \"templo do reino\" (v. 13 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1072,
+        "rotulo_impresso": "7:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0113",
+      "referencia": "7:16",
+      "capitulo": 7,
+      "versiculos": [
+        16
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 16
+        }
+      ],
+      "titulo": "7:16",
+      "pagina_original": 1072,
+      "remissoes": [],
+      "texto": "Não profetizar. Consulte 02:12 e observe; 07:12 , 13 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1072,
+        "rotulo_impresso": "7:16"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0114",
+      "referencia": "7:17",
+      "capitulo": 7,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 7,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "7:17",
+      "pagina_original": 1072,
+      "remissoes": [],
+      "texto": "mulher será uma prostituta. Ou por ser violada com a queda da cidade, ou de desespero após a perda da família e da riqueza (cf. Deut. 28:30 ). . vossos filhos e vossas filhas filhos e filhas eram muitas vezes castigado, juntamente com os pais para transgressões aliança ( Dt 28:32., 53 ; . Jer 05:17 ; . Ez 24:21 ); morte violenta foi um castigo pacto típico ( Is 03:25. ; . Jer 39:18 ). morrer em uma terra imunda. Exile seria especialmente desagradável para o sacerdote Amazias: por viver em uma terra pagã, ele se tornaria impuro. Veja a nota Lev. 11-16. Israel ... terra. Amos sarcasticamente cita as próprias palavras de Amazias de v 11 de volta para ele.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1072,
+        "rotulo_impresso": "7:17"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 28:30",
+          "livro": "Dt",
+          "capitulo": 28,
+          "versiculo": 30
+        },
+        {
+          "texto": "Dt 28:32",
+          "livro": "Dt",
+          "capitulo": 28,
+          "versiculo": 32
+        },
+        {
+          "texto": "Jer 05:17",
+          "livro": "Jr",
+          "capitulo": 5,
+          "versiculo": 17
+        },
+        {
+          "texto": "Ez 24:21",
+          "livro": "Ez",
+          "capitulo": 24,
+          "versiculo": 21
+        },
+        {
+          "texto": "Is 03:25",
+          "livro": "Is",
+          "capitulo": 3,
+          "versiculo": 25
+        },
+        {
+          "texto": "Jer 39:18",
+          "livro": "Jr",
+          "capitulo": 39,
+          "versiculo": 18
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0115",
+      "referencia": "8:2",
+      "capitulo": 8,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "8:2",
+      "pagina_original": 1072,
+      "remissoes": [],
+      "texto": "frutos do verão. As palavras hebraicas para \"fruto de verão\" e \"fim\" são semelhantes, e são habilmente reunidos aqui para o efeito. A visão de frutos do verão indica que o \"fim chegou\" para Israel.nunca mais passarei por ele. Ver nota 07:08.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1072,
+        "rotulo_impresso": "8:2"
+      },
+      "citacoes_validadas": [],
+      "links_notas": [
+        {
+          "livro": "Am",
+          "capitulo": 7,
+          "versiculo": 8,
+          "origem_textual": "Ver nota 07:08"
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0116",
+      "referencia": "8:3",
+      "capitulo": 8,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "8:3",
+      "pagina_original": 1072,
+      "remissoes": [],
+      "texto": "canções ... gemidos. O Senhor já não tolerar o barulho das canções do templo ( 5:23 ), que se tornaria o pranto do luto quando o Senhor veio em julgamento.naquele dia. Ver nota 05:18. muitos corpos mortos. Uma abundância de cadáveres era típico nas cidades derrotadas no antigo Oriente Próximo, especialmente quando conquistada pelos assírios ( Nah. 03:03 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1072,
+        "rotulo_impresso": "8:3"
+      },
+      "citacoes_validadas": [],
+      "links_notas": [
+        {
+          "livro": "Am",
+          "capitulo": 5,
+          "versiculo": 18,
+          "origem_textual": "Ver nota 05:18"
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0117",
+      "referencia": "8:4-8:14",
+      "capitulo": 8,
+      "versiculos": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 8,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "8:4-8:14",
+      "pagina_original": 1072,
+      "remissoes": [],
+      "texto": "Deus cobra Israel com a injustiça social, a desonestidade comercial, e indiferença para com os dias santos.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1072,
+        "rotulo_impresso": "8:4-8:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0118",
+      "referencia": "8:5",
+      "capitulo": 8,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "8:5",
+      "pagina_original": 1072,
+      "remissoes": [],
+      "texto": "lua nova ... sábado. o Festival da Lua Nova foi celebrada a cada quatro semanas, com várias ofertas ( Num.. 28:11-15 ). O sábado, observadas todas as semanas, foi fundada em atos de criação (de Deus Ex. 20:8-11 ) e redenção (Deut. 05:12 nota). O trabalho foi proibido nestes dias. efa. pequenas ... saldos Tais práticas comerciais desonestas eram contra a lei do Senhor, e resultaria em seu julgamento ( Lev 19:36. ; . Dt 25:14 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1072,
+        "rotulo_impresso": "8:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ex. 20:8",
+          "livro": "Ex",
+          "capitulo": 20,
+          "versiculo": 8
+        },
+        {
+          "texto": "Deut. 05:12",
+          "livro": "Dt",
+          "capitulo": 5,
+          "versiculo": 12
+        },
+        {
+          "texto": "Dt 25:14",
+          "livro": "Dt",
+          "capitulo": 25,
+          "versiculo": 14
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0119",
+      "referencia": "8:6",
+      "capitulo": 8,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "8:6",
+      "pagina_original": 1072,
+      "remissoes": [],
+      "texto": "de prata ... sandálias. Veja as notas 02:06. joio do trigo. Lit. \"O refugo do trigo.\" Os proprietários imobiliários vendidos até a palha, que caiu no chão quando o trigo foi trilhada, misturando-o com o trigo e enganar o comprador.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1072,
+        "rotulo_impresso": "8:6"
+      },
+      "citacoes_validadas": [],
+      "links_notas": [
+        {
+          "livro": "Am",
+          "capitulo": 2,
+          "versiculo": 6,
+          "origem_textual": "Veja as notas 02:06"
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0120",
+      "referencia": "8:7",
+      "capitulo": 8,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "8:7",
+      "pagina_original": 1073,
+      "remissoes": [],
+      "texto": "o orgulho de Jacob. Ver nota 06:08. Aqui, a frase pode se referir ao próprio Senhor, ou para a terra de Israel, que é chamado em outro lugar \"nossa herança ... o orgulho de Jacó\" ( Sl. 47:4 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1073,
+        "rotulo_impresso": "8:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Sl. 47:4",
+          "livro": "Sl",
+          "capitulo": 47,
+          "versiculo": 4
+        }
+      ],
+      "links_notas": [
+        {
+          "livro": "Am",
+          "capitulo": 6,
+          "versiculo": 8,
+          "origem_textual": "Ver nota 06:08"
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0121",
+      "referencia": "8:8",
+      "capitulo": 8,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "8:8",
+      "pagina_original": 1073,
+      "remissoes": [],
+      "texto": "sacudido e pia. cada ano o Nilo subiu e transbordou, inundando o campo e deixando ricos depósitos de lodo. O imaginário é usado aqui para descrever um dilúvio vindouro de julgamento, a revolta da invasão assíria (cf. Is. 08:07 , 8 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1073,
+        "rotulo_impresso": "8:8"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is. 08:07",
+          "livro": "Is",
+          "capitulo": 8,
+          "versiculo": 7
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0122",
+      "referencia": "8:9",
+      "capitulo": 8,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "8:9",
+      "pagina_original": 1073,
+      "remissoes": [],
+      "texto": "naquele dia. Ver nota 05:18. . Vou fazer ... escurecer Embora tal idolatria era estritamente proibido pela aliança ( . Dt 04:19 ), Judá e Israel envolvido em estrela e adoração do sol (05:26 nota; . 2 Kin 23:05 , 11 ). As afirmações aqui afirmar que somente Ele é Deus, e que o sol apenas uma de suas criações ( Gênesis 1:16 e notas). a terra. Ou, \"a terra\", já que a terra de Israel era para ser punido. A frase lembra diretamente a praga da escuridão que o Senhor trouxe sobre a terra do Egito (cf. Ex 10:21. , 22 ; . Salmos 105:28 ). Aqui, novamente, o Senhor está prestes a julgar Israel com um julgamento semelhante ao do Egito.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1073,
+        "rotulo_impresso": "8:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Dt 04:19",
+          "livro": "Dt",
+          "capitulo": 4,
+          "versiculo": 19
+        },
+        {
+          "texto": "2 Kin 23:05",
+          "livro": "2Rs",
+          "capitulo": 23,
+          "versiculo": 5
+        },
+        {
+          "texto": "Gênesis 1:16",
+          "livro": "Gn",
+          "capitulo": 1,
+          "versiculo": 16
+        },
+        {
+          "texto": "Ex 10:21",
+          "livro": "Ex",
+          "capitulo": 10,
+          "versiculo": 21
+        },
+        {
+          "texto": "Salmos 105:28",
+          "livro": "Sl",
+          "capitulo": 105,
+          "versiculo": 28
+        }
+      ],
+      "texto_fonte_original": "naquele dia. Ver nota 05:18. . Vou fazer ... escurecer Embora tal idolatria era estritamente proibido pela aliança ( . Dt 04:19 ), Judá e Israel envolvido em estrela e adoração do sol (05:26 nota; . 2 Kin 23:05 , 11 ). As afirmações aqui afirmar que somente Ele é Deus, e que o sol apenas uma de suas criações ( Gênesis 1:16 e notas). a terra. Ou, \"a terra\", já que a terra de Israel era para ser punido. A frase lembra diretamente a praga da escuridão que o Senhor trouxe sobre a terra do Egito (cf. Ex 10:21. , 22 ; . Ester 105:28 ). Aqui, novamente, o Senhor está prestes a julgar Israel com um julgamento semelhante ao do Egito.",
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "nome_livro_incompativel",
+            "original": "Ester 105:28",
+            "corrigido": "Salmos 105:28",
+            "metodo": "Ester não possui este capítulo; o versículo foi encontrado em Salmos"
+          }
+        ]
+      },
+      "links_notas": [
+        {
+          "livro": "Am",
+          "capitulo": 5,
+          "versiculo": 18,
+          "origem_textual": "Ver nota 05:18"
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0123",
+      "referencia": "8:10",
+      "capitulo": 8,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "8:10",
+      "pagina_original": 1073,
+      "remissoes": [],
+      "texto": ". saco Este material grosseiro foi usado como um sinal de luto, para indicar que os prazeres da vida já não importava para o enlutado ( Gênesis 37:34 ; . 2 Sam 03:31 ). calvície em cada cabeça. Raspar a cabeça era um sinal de luto. Foi proibida no pacto ( Lev 21:05. ; . Dt 14:01 ), talvez porque era uma prática pagã de desfiguração física que desgraçou a imagem de Deus ( Is 15:02. ,3 ; . Ez 27:30 , 31 ). Ironicamente, foi profetizado por Israel e Judá (cf. Is 03:24. ; . Mic 1:16 ). amargo. Um termo que descreve as últimas conseqüências do pecado ( 2 Sam 02:26. ; . Pv 05:04 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1073,
+        "rotulo_impresso": "8:10"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 37:34",
+          "livro": "Gn",
+          "capitulo": 37,
+          "versiculo": 34
+        },
+        {
+          "texto": "Dt 14:01",
+          "livro": "Dt",
+          "capitulo": 14,
+          "versiculo": 1
+        },
+        {
+          "texto": "Is 15:02",
+          "livro": "Is",
+          "capitulo": 15,
+          "versiculo": 2
+        },
+        {
+          "texto": "Ez 27:30",
+          "livro": "Ez",
+          "capitulo": 27,
+          "versiculo": 30
+        },
+        {
+          "texto": "Is 03:24",
+          "livro": "Is",
+          "capitulo": 3,
+          "versiculo": 24
+        },
+        {
+          "texto": "Pv 05:04",
+          "livro": "Pv",
+          "capitulo": 5,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0124",
+      "referencia": "8:11",
+      "capitulo": 8,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "8:11",
+      "pagina_original": 1073,
+      "remissoes": [],
+      "texto": ". uma fome ... de ouvir as palavras Esta maldição decorre da lei da aliança ( Dt 32:20. ; . Hos 3:04 ). Assim, também no período dos juízes, quando o pecado abundou ( Jz. 21:25 ), \"a palavra do SENHOR era rara \"( 1 Sam. 03:01 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1073,
+        "rotulo_impresso": "8:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Dt 32:20",
+          "livro": "Dt",
+          "capitulo": 32,
+          "versiculo": 20
+        },
+        {
+          "texto": "Jz. 21:25",
+          "livro": "Jz",
+          "capitulo": 21,
+          "versiculo": 25
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0125",
+      "referencia": "8:12",
+      "capitulo": 8,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "8:12",
+      "pagina_original": 1073,
+      "remissoes": [],
+      "texto": "de mar a mar. Uma frase padrão no antigo Oriente Próximo que denota \"os confins da terra\", isto significa literalmente \"desde o Mediterrâneo até o Golfo Pérsico.\"",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1073,
+        "rotulo_impresso": "8:12"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0126",
+      "referencia": "8:13",
+      "capitulo": 8,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "8:13",
+      "pagina_original": 1073,
+      "remissoes": [],
+      "texto": "adoráveis virgens ... homens jovens. Mesmo o jovem e robusto será no final da sua força (cf. Is. 51:20 ). sede. O foco é a extremidade física (cf. 04:07 , 8 ), embora a sede espiritual pode estar à vista, bem como (v 11 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1073,
+        "rotulo_impresso": "8:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is. 51:20",
+          "livro": "Is",
+          "capitulo": 51,
+          "versiculo": 20
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0127",
+      "referencia": "8:14",
+      "capitulo": 8,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 8,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "8:14",
+      "pagina_original": 1073,
+      "remissoes": [],
+      "texto": "juram pela culpa. Jurar por um deus no antigo Oriente Próximo implicou o reconhecimento ea adoração a esse deus. Israelitas foram ordenados a jurar só pelo Senhor ( Dt 06:13. ; 10:20;. cf . Jer 05:07 ; . Sofonias 1:05 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1073,
+        "rotulo_impresso": "8:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Dt 06:13",
+          "livro": "Dt",
+          "capitulo": 6,
+          "versiculo": 13
+        },
+        {
+          "texto": "Jer 05:07",
+          "livro": "Jr",
+          "capitulo": 5,
+          "versiculo": 7
+        },
+        {
+          "texto": "Sofonias 1:05",
+          "livro": "Sf",
+          "capitulo": 1,
+          "versiculo": 5
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0128",
+      "referencia": "9:1-9:6",
+      "capitulo": 9,
+      "versiculos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 9,
+          "versiculo": 2
+        },
+        {
+          "capitulo": 9,
+          "versiculo": 3
+        },
+        {
+          "capitulo": 9,
+          "versiculo": 4
+        },
+        {
+          "capitulo": 9,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 9,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "9:1-9:6",
+      "pagina_original": 1073,
+      "remissoes": [],
+      "texto": "Nos outros quatro visões, Amos foi um intercessor ou respondente às perguntas do Senhor (07:01-08:03 nota; 07:07 nota). Nesta visão, no entanto, Amos não tem nenhum papel ativo, mas simplesmente registra o que vê.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1073,
+        "rotulo_impresso": "9:1-9:6"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0129",
+      "referencia": "9:1",
+      "capitulo": 9,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "9:1",
+      "pagina_original": 1073,
+      "remissoes": [],
+      "texto": "Greve nas capitais. Ou seja, dos pilares. O comando parece ser para um anjo (cf. 2 Sam 24:16. ; . 2 Kin 19:35 ) (cf. para destruir o templo, trazendo-a para baixo sobre as cabeças daqueles dentro . Jz 16:29 ,30 ) .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1073,
+        "rotulo_impresso": "9:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "2 Kin 19:35",
+          "livro": "2Rs",
+          "capitulo": 19,
+          "versiculo": 35
+        },
+        {
+          "texto": "Jz 16:29",
+          "livro": "Jz",
+          "capitulo": 16,
+          "versiculo": 29
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0130",
+      "referencia": "9:2",
+      "capitulo": 9,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "9:2",
+      "pagina_original": 1074,
+      "remissoes": [],
+      "texto": ". Sheol ... céu Este par expressa poeticamente a abrangência do domínio de Deus ( Sl 139:7-12. ; . Is 07:11 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1074,
+        "rotulo_impresso": "9:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Sl 139:7",
+          "livro": "Sl",
+          "capitulo": 139,
+          "versiculo": 7
+        },
+        {
+          "texto": "Is 07:11",
+          "livro": "Is",
+          "capitulo": 7,
+          "versiculo": 11
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0131",
+      "referencia": "9:3",
+      "capitulo": 9,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "9:3",
+      "pagina_original": 1074,
+      "remissoes": [],
+      "texto": "Carmel. Consulte 01:02 e nota. fundo do mar. Contrastando com a altura do Monte Carmelo. Desde Carmel foi na costa de Israel, próximo vôo levaria para o mar. serpente. Este monstro do mar é, talvez, o Leviatã de Is. 27:1 . Soberania do Senhor sobre toda a criação é poeticamente afirmou; ninguém pode escapar de Sua justiça.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1074,
+        "rotulo_impresso": "9:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is. 27:1",
+          "livro": "Is",
+          "capitulo": 27,
+          "versiculo": 1
+        }
+      ],
+      "links_notas": [
+        {
+          "livro": "Am",
+          "capitulo": 1,
+          "versiculo": 2,
+          "origem_textual": "Consulte 01:02 e nota"
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0132",
+      "referencia": "9:4",
+      "capitulo": 9,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "9:4",
+      "pagina_original": 1074,
+      "remissoes": [],
+      "texto": "cativeiro. Uma das maldições do pacto por desobediência ( Deut. 28:41 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1074,
+        "rotulo_impresso": "9:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Deut. 28:41",
+          "livro": "Dt",
+          "capitulo": 28,
+          "versiculo": 41
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0133",
+      "referencia": "9:5-9:6",
+      "capitulo": 9,
+      "versiculos": [
+        5,
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 5
+        },
+        {
+          "capitulo": 9,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "9:5-9:6",
+      "pagina_original": 1074,
+      "remissoes": [],
+      "texto": "Esta seção constitui um título divino curto (4:13 nota), identificando o Senhor como Juiz.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1074,
+        "rotulo_impresso": "9:5-9:6"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0134",
+      "referencia": "9:5",
+      "capitulo": 9,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "9:5",
+      "pagina_original": 1074,
+      "remissoes": [],
+      "texto": "toques ... derreta. Para expressões semelhantes de incrível poder do Senhor, ver Salmos 46:6 ; 104:32 ; Nah. 01:05 .sobe ... pias. Ver nota 08:08.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1074,
+        "rotulo_impresso": "9:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Salmos 46:6",
+          "livro": "Sl",
+          "capitulo": 46,
+          "versiculo": 6
+        }
+      ],
+      "texto_fonte_original": "toques ... derreta. Para expressões semelhantes de incrível poder do Senhor, ver Ester. 46:6 ; 104:32 ; Nah. 01:05 .sobe ... pias. Ver nota 08:08.",
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "correcoes": [
+          {
+            "tipo": "nome_livro_incompativel",
+            "original": "Ester. 46:6",
+            "corrigido": "Salmos 46:6",
+            "metodo": "Ester não possui este capítulo; o versículo foi encontrado em Salmos"
+          }
+        ]
+      },
+      "links_notas": [
+        {
+          "livro": "Am",
+          "capitulo": 8,
+          "versiculo": 8,
+          "origem_textual": "Ver nota 08:08"
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0135",
+      "referencia": "9:6",
+      "capitulo": 9,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "9:6",
+      "pagina_original": 1074,
+      "remissoes": [],
+      "texto": "câmaras superiores. Isso pode ser traduzido como \"palácio\" ou \"templo\" (cf. Ap 11:19 ). A palavra hebraica significa \"passos\" ou \"escadas\", tais como aqueles usados para entrar no templo, especialmente o templo do tempo do fim ( Ez. 40:6 , 22 , 26 , 31 , 34 ).vault. Aqui, talvez, significa que o arco ou abóbada do céu (Ex. 24:10 nota).o SENHOR é o seu nome. Uma repetição exata da frase em 5:08 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1074,
+        "rotulo_impresso": "9:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ap 11:19",
+          "livro": "Ap",
+          "capitulo": 11,
+          "versiculo": 19
+        },
+        {
+          "texto": "Ez. 40:6",
+          "livro": "Ez",
+          "capitulo": 40,
+          "versiculo": 6
+        },
+        {
+          "texto": "Ex. 24:10",
+          "livro": "Ex",
+          "capitulo": 24,
+          "versiculo": 10
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0136",
+      "referencia": "9:7",
+      "capitulo": 9,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "9:7",
+      "pagina_original": 1074,
+      "remissoes": [],
+      "texto": "gosto do etíopes. Lit. \"Como os filhos dos etíopes\", as tribos de pele escura ao sul do Egito ( Gênesis 10:06 ). Sinful Israel rejeitou a aliança e não mais privilegiada do que os etíopes é. Egito ... Caftor ... Kir. Ao fazer Êxodo de Israel do Egito poeticamente paralelo (e, portanto, implicitamente igual) ao Seu relacionamento com as outras nações, Deus diz a Israel que ela tornou-se não melhor do que os pagãos. Caftor. Creta. Sírios de Quir. Ver nota de 1:5.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1074,
+        "rotulo_impresso": "9:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gênesis 10:06",
+          "livro": "Gn",
+          "capitulo": 10,
+          "versiculo": 6
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0137",
+      "referencia": "9:8",
+      "capitulo": 9,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "9:8",
+      "pagina_original": 1074,
+      "remissoes": [],
+      "texto": "reino pecador. Israel. não destruir totalmente. Um remanescente graciosamente escolhido vai sobreviver.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1074,
+        "rotulo_impresso": "9:8"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0138",
+      "referencia": "9:9",
+      "capitulo": 9,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "9:9",
+      "pagina_original": 1074,
+      "remissoes": [],
+      "texto": "trepidação ... entre todas as nações. O Senhor quer espalhar o seu povo entre as nações, primeiro por meio da Assíria, que muitas vezes reassentados povos conquistados em diferentes partes do seu império. como um sacode. Figurativamente separar o trigo (os fiéis) do joio (os pecadores), a experiência do exílio servirá para purificar a nação de Israel (v. 10 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1074,
+        "rotulo_impresso": "9:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0139",
+      "referencia": "9:10",
+      "capitulo": 9,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "9:10",
+      "pagina_original": 1074,
+      "remissoes": [],
+      "texto": "Disaster não deve ultrapassar. Negação de julgamento, como negação de culpa, é característica do pecado.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1074,
+        "rotulo_impresso": "9:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0140",
+      "referencia": "9:11-9:15",
+      "capitulo": 9,
+      "versiculos": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 9,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 9,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 9,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 9,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "9:11-9:15",
+      "pagina_original": 1074,
+      "remissoes": [],
+      "texto": "Amos conclui com um oráculo de restauração prometida ordenados da seguinte maneira: (a) reconstrução (v. 11 ); (B) conquista (v. 12 ); (C) abundância frutífera (v. 13 ); (D) Na reconstrução e replantio (v. 14 );(E) a segurança duradoura ( 09:15 ). Amos assegura seus leitores que uma vez que o julgamento do exílio é passado, a restauração é tão certo como foi a dispersão.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1074,
+        "rotulo_impresso": "9:11-9:15"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-am-0141",
+      "referencia": "9:11",
+      "capitulo": 9,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "9:11",
+      "pagina_original": 1075,
+      "remissoes": [],
+      "texto": "Naquele dia. O dia do Senhor está aqui descrito como o momento da libertação de Israel (Sofonias 1:07 nota). estande. A \"cabine\" representa a dinastia de Davi, que, aos olhos do profeta, era tão bom quanto caído. Mas o tabernáculo de Davi será reconstruído. Em Jesus, o maior Filho de Davi, a dinastia de Davi foi restabelecido ( Atos 15:16 , 17 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1075,
+        "rotulo_impresso": "9:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Sofonias 1:07",
+          "livro": "Sf",
+          "capitulo": 1,
+          "versiculo": 7
+        },
+        {
+          "texto": "Atos 15:16",
+          "livro": "At",
+          "capitulo": 15,
+          "versiculo": 16
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0142",
+      "referencia": "9:12",
+      "capitulo": 9,
+      "versiculos": [
+        12
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 12
+        }
+      ],
+      "titulo": "9:12",
+      "pagina_original": 1075,
+      "remissoes": [],
+      "texto": "Edom. Embora sujeito a julgamento divino ( 1:11 , 12 ), um remanescente de Edom será trazido sob o reinado redentora do Filho de David. Edom, de fato todas as nações, beneficiará de vir sob o domínio desse futuro rei ( Sl. 02:08 ). Em Atos 15:16 , 17 , Tiago se aplica esta passagem para Deus tomar um povo para Si, dentre os gentios e incluí-los na igreja. e todas as nações. A adição da frase sugere que \"o remanescente de Edom\" representa os remidos de todas as nações. que se chama pelo meu nome. Esta frase diz-nos que alguns, não todos, de cada grupo gentio virá sob o domínio do Filho de Davi. Somente aqueles que levam o nome de Deus entre todas as nações serão incluídos. A frase (literalmente \"sobre os quais o meu nome é chamado de\") indica subordinação ao nome e às vezes é usado de subordinação de Israel à soberania da aliança de Deus ( Dt 28:10. ; . Jer 14:09 ). Amos prevê que o Senhor vai tomar posse do remanescente de todas as nações e reinará sobre eles em uma relação de aliança por meio de Seu Rei messiânico ( Atos 15:13-17 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1075,
+        "rotulo_impresso": "9:12"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Sl. 02:08",
+          "livro": "Sl",
+          "capitulo": 2,
+          "versiculo": 8
+        },
+        {
+          "texto": "Atos 15:16",
+          "livro": "At",
+          "capitulo": 15,
+          "versiculo": 16
+        },
+        {
+          "texto": "Dt 28:10",
+          "livro": "Dt",
+          "capitulo": 28,
+          "versiculo": 10
+        },
+        {
+          "texto": "Jer 14:09",
+          "livro": "Jr",
+          "capitulo": 14,
+          "versiculo": 9
+        },
+        {
+          "texto": "Atos 15:13",
+          "livro": "At",
+          "capitulo": 15,
+          "versiculo": 13
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0143",
+      "referencia": "9:13",
+      "capitulo": 9,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "9:13",
+      "pagina_original": 1075,
+      "remissoes": [],
+      "texto": "A previsão de abundância, na verdade, mais do que a abundância, segue as profecias de desastre e desolação. O ponto culminante da obra redentora do Senhor através do Filho de David é retratado em termos de ciclos intermináveis de fecundidade, que lembra do Éden, mas superando-lo (cf. Joel 3:18 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1075,
+        "rotulo_impresso": "9:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Joel 3:18",
+          "livro": "Jl",
+          "capitulo": 3,
+          "versiculo": 18
+        }
+      ]
+    },
+    {
+      "id": "gen-am-0144",
+      "referencia": "9:14",
+      "capitulo": 9,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 9,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "9:14",
+      "pagina_original": 1075,
+      "remissoes": [],
+      "texto": "restaurar as fortunas. Lit. \"Transformar o cativeiro do meu povo\", uma frase recorrente nas ações do pacto proféticas ( Jer 29:14. ; Ez 16:53. ; . Hos 6:11 ). reconstruir ... habitar ... planta ... bebida. Essas bênçãos reverter as maldições futilidade anteriores ( 5:11 e nota).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1075,
+        "rotulo_impresso": "9:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Jer 29:14",
+          "livro": "Jr",
+          "capitulo": 29,
+          "versiculo": 14
+        },
+        {
+          "texto": "Ez 16:53",
+          "livro": "Ez",
+          "capitulo": 16,
+          "versiculo": 53
+        }
+      ]
+    }
+  ],
+  "artigos": [],
+  "remissoes": []
+}

@@ -1,0 +1,1137 @@
+{
+  "schema": "notas-genebra-v1",
+  "livro": "2Ts",
+  "titulo": "2 Tessalonicenses",
+  "fonte": {
+    "titulo": "Bíblia de Estudo de Genebra",
+    "arquivo": "biblia-de-estudo-genebra.pdf",
+    "paginas_pdf": [
+      1577,
+      1581
+    ],
+    "observacao": "Texto transcrito do PDF fornecido; inconsistências linguísticas da fonte não foram corrigidas por suposição."
+  },
+  "estado_editorial": "revisao_estrutural_lote_2_com_pendencias",
+  "notas": [
+    {
+      "id": "gen-2ts-0001",
+      "referencia": "1:1",
+      "capitulo": 1,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "1:1",
+      "pagina_original": 1577,
+      "remissoes": [],
+      "texto": "Veja a nota 1 Ts. 01:01.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1577,
+        "rotulo_impresso": "1:1"
+      },
+      "citacoes_validadas": [],
+      "revisao_editorial": {
+        "lote": 2,
+        "status": "revalidacao_estrutural",
+        "observacao": "Rótulo da nota validado e ausência de citações explicitamente inexistentes; não equivale à revisão integral do conteúdo.",
+        "nota_curta": "A extensão curta era legítima; referência bíblica de destino existente."
+      }
+    },
+    {
+      "id": "gen-2ts-0003",
+      "referencia": "1:5",
+      "capitulo": 1,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "1:5",
+      "pagina_original": 1577,
+      "remissoes": [],
+      "texto": ". considerado digno Uma vida digna de Deus ( 1 Ts 2:12. ), do chamado de Deus ( 1:11 ; . Ef 4:01 ), do Senhor ( Colossenses 1:10 ), do evangelho ( 01:27 Fp. , 28 ), ou do reino (v. 5 ) é uma vida de paciente, discipulado alegre, mesmo em face de abuso de risco de vida daqueles hostil à fé. Tais vidas certeza evidências de que o juízo de Deus é certo. para que você também está sofrendo. Mesmo enquanto desfruta dos benefícios da cidadania no reino celestial (1 Ts. 2:12 nota), os cristãos ainda deve sofrer por sua causa ( Atos 14:22 ), uma vez que o reino vai inevitavelmente enfrentar oposição diabólica .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1577,
+        "rotulo_impresso": "1:5"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef 4:01",
+          "livro": "Ef",
+          "capitulo": 4,
+          "versiculo": 1
+        },
+        {
+          "texto": "Colossenses 1:10",
+          "livro": "Cl",
+          "capitulo": 1,
+          "versiculo": 10
+        },
+        {
+          "texto": "Atos 14:22",
+          "livro": "At",
+          "capitulo": 14,
+          "versiculo": 22
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0004",
+      "referencia": "1:6",
+      "capitulo": 1,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "1:6",
+      "pagina_original": 1577,
+      "remissoes": [],
+      "texto": "retribuir com aflição. Em Rom. 02:09 a mesma palavra grega para \"tribulação\" (problema) é usado para a desgraça trouxe sobre os malfeitores no Juízo Final. Paul parece estar falando do mesmo acórdão aqui, como os próximos versículos estão preocupados com a felicidade suprema e aflição.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1577,
+        "rotulo_impresso": "1:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 02:09",
+          "livro": "Rm",
+          "capitulo": 2,
+          "versiculo": 9
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0005",
+      "referencia": "1:8",
+      "capitulo": 1,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "1:8",
+      "pagina_original": 1577,
+      "remissoes": [],
+      "texto": "obedecem ao evangelho. O evangelho deve ser aceito, crido e obedecido ( 1 Ped. 4:17 ). Sua ordem divina é para entrega absoluta a Deus através da paz feito por Jesus Cristo.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1577,
+        "rotulo_impresso": "1:8"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Ped. 4:17",
+          "livro": "1Pe",
+          "capitulo": 4,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0006",
+      "referencia": "1:9",
+      "capitulo": 1,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "1:9",
+      "pagina_original": 1577,
+      "remissoes": [],
+      "texto": ". destruição eterna A doutrina medo de punição eterna ( Is 66:24. ; Matt 25:42. , 46 ; Marcos 9:43 , 48 ), cambaleando como é, assegurou aos cristãos de Tessalônica perseguidos da justiça final e perfeito . Eles deviam abster-se de vingança pessoal ( 1 Ts 5:15. ;. cf . Rom 12:17-21 ) para as atrocidades que sofreram (v. 4 ), confiando-se em vez de a Deus \"que julga com justiça\" ( 1 Ped 02:23. ;. cf . Jer 17:10 ; Atos 17:31 ; . Rom 2:06 , 11 , 16 , Ap. 22:12 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1577,
+        "rotulo_impresso": "1:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is 66:24",
+          "livro": "Is",
+          "capitulo": 66,
+          "versiculo": 24
+        },
+        {
+          "texto": "Matt 25:42",
+          "livro": "Mt",
+          "capitulo": 25,
+          "versiculo": 42
+        },
+        {
+          "texto": "Marcos 9:43",
+          "livro": "Mc",
+          "capitulo": 9,
+          "versiculo": 43
+        },
+        {
+          "texto": "Rom 12:17",
+          "livro": "Rm",
+          "capitulo": 12,
+          "versiculo": 17
+        },
+        {
+          "texto": "1 Ped 02:23",
+          "livro": "1Pe",
+          "capitulo": 2,
+          "versiculo": 23
+        },
+        {
+          "texto": "Jer 17:10",
+          "livro": "Jr",
+          "capitulo": 17,
+          "versiculo": 10
+        },
+        {
+          "texto": "Atos 17:31",
+          "livro": "At",
+          "capitulo": 17,
+          "versiculo": 31
+        },
+        {
+          "texto": "Rom 2:06",
+          "livro": "Rm",
+          "capitulo": 2,
+          "versiculo": 6
+        },
+        {
+          "texto": "Ap. 22:12",
+          "livro": "Ap",
+          "capitulo": 22,
+          "versiculo": 12
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0007",
+      "referencia": "1:10",
+      "capitulo": 1,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "1:10",
+      "pagina_original": 1577,
+      "remissoes": [],
+      "texto": "naquele dia. \"Dia do Senhor\" ( 1 Ts. 5:02 ). Embora não temos nenhuma maneira de saber quanto tempo vai durar o dia, a impressão dada é que o julgamento final dos ímpios acompanha de perto a vinda de Cristo para os Seus santos.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1577,
+        "rotulo_impresso": "1:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2ts-0008",
+      "referencia": "1:11",
+      "capitulo": 1,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 1,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "1:11",
+      "pagina_original": 1577,
+      "remissoes": [],
+      "texto": "sua vocação. Essa \"vocação\" deve estar relacionado com 1 Ts. 02:12 , onde Deus é o único que chama; o que somos chamados a é próprio reino e glória de Deus ( 02:14 ).01:12 nosso Deus e do Senhor Jesus Cristo. Tal como está o grego também pode ser traduzida, \"nosso Deus e Senhor, Jesus Cristo.\" Este seria um uso distinto do termo \"Deus\", em referência a Jesus Cristo.Argumentando contra essa tradução é a aplicação freqüente deste termo a Cristo no Novo Testamento ( Rm 9:05. ; Tito 2:13 ; . 2 Pe 1:1 ). Por outro lado, Paulo muitas vezes traz Cristo e por Deus Pai juntos em estreita união em outras frases essas letras (por exemplo, vv. 1 , 2 ; 02:16 ; . 1 Ts 1:01 ; 03:11 ), e ele atribui claramente atributos da divindade de Cristo. Em qualquer tradução da dignidade conjunta do Pai e do Filho é clara.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1577,
+        "rotulo_impresso": "1:11"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rm 9:05",
+          "livro": "Rm",
+          "capitulo": 9,
+          "versiculo": 5
+        },
+        {
+          "texto": "Tito 2:13",
+          "livro": "Tt",
+          "capitulo": 2,
+          "versiculo": 13
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0009",
+      "referencia": "2:1",
+      "capitulo": 2,
+      "versiculos": [
+        1
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 1
+        }
+      ],
+      "titulo": "2:1",
+      "pagina_original": 1577,
+      "remissoes": [],
+      "texto": "a respeito da vinda ... e nossa reunião com ele. Este é o arrebatamento dos santos mencionados em 1 Tessalonicenses. 4:17 (nota). Paulo parece equiparar o tempo da vinda de Cristo eo arrebatamento com o \"dia do Senhor\" ( 1 Tessalonicenses 5:02. , cf. 01:07 1 Coríntios. , 8 ; . Fp 2:16 ). Nesta cena todos os crentes estão reunidos diante do Senhor \"na sua vinda\" ( 1 Ts. 2:19 ) e \"no dia de nosso Senhor Jesus\" ( 2 Coríntios. 01:14 ). A \"rebelião\" deve vir eo \"homem do pecado\" (v. 3 ), deve ser revelado antes do dia do Senhor chega, e, portanto, também deve ocorrer antes do arrebatamento dos santos. Se os falsos mestres estavam dizendo que o dia do Senhor havia chegado (v. 2 ) e estavam antecipando o arrebatamento, a qualquer momento, poderiam ser provado errado pela ausência desses sinais anteriores.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1577,
+        "rotulo_impresso": "2:1"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Tessalonicenses. 4:17",
+          "livro": "1Ts",
+          "capitulo": 4,
+          "versiculo": 17
+        },
+        {
+          "texto": "1 Tessalonicenses 5:02",
+          "livro": "1Ts",
+          "capitulo": 5,
+          "versiculo": 2
+        },
+        {
+          "texto": "Fp 2:16",
+          "livro": "Fp",
+          "capitulo": 2,
+          "versiculo": 16
+        },
+        {
+          "texto": "2 Coríntios. 01:14",
+          "livro": "2Co",
+          "capitulo": 1,
+          "versiculo": 14
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0010",
+      "referencia": "2:2",
+      "capitulo": 2,
+      "versiculos": [
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "2:2",
+      "pagina_original": 1578,
+      "remissoes": [],
+      "texto": "letra. Esta referência não prova que havia uma carta forjada com o nome de Paul já existentes, mas apenas que Paulo viu isso como uma possibilidade. Word pode tê-lo alcançado que o novo ensino estava circulando com alguma pretensão de ter a sua autoridade. Injunção de Paulo é para garantir que nenhum veículo de instrução, até mesmo um suposto ter vindo dele, deve ser atendido, se afirma que o dia do Senhor já veio (cf. Gal. 1:08 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1578,
+        "rotulo_impresso": "2:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Gal. 1:08",
+          "livro": "Gl",
+          "capitulo": 1,
+          "versiculo": 8
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0011",
+      "referencia": "2:3",
+      "capitulo": 2,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "2:3",
+      "pagina_original": 1578,
+      "remissoes": [],
+      "texto": ". rebelião Isso pode se referir a um afastamento de muitos dentro da igreja ( 1 Tm 4:01. ; . 2 Tm 3:1-9 ; Judas 17-19 ), a apostasia do povo judeu, ou a uma rebelião mundial contra Deus. homem do pecado. Esta é uma encarnação individual de maldade, cujo blasfêmias arrogante Paulo lista (cf. 1 João 2:22 ). Ele vai se afastar por engano aqueles já inclinados contra o verdadeiro Deus (v. 10 ) e acabará por cometer o sacrilégio de empurrar-se sobre a humanidade como seu objeto de adoração (v. 4 ). Ele vem pelo poder de Satanás, como Cristo veio pelo poder de Deus, e ele faz maravilhas fraudulentas como Cristo trabalhou verdadeiros (v. 9 ;. cf Atos 2:22 ). Paulo retrata este impostor como uma paródia ou antítese do verdadeiro Cristo. O próprio Paulo não usar o termo \"anticristo\" ( 1 João 2:18 , 22 ; 04:03 ), mas é uma designação adequada. Seu destino está selado; ele será destruído pela vinda de Cristo. Consulte \"O Retorno de Cristo\" em 1 Tess. 04:16 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1578,
+        "rotulo_impresso": "2:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 João 2:22",
+          "livro": "1Jo",
+          "capitulo": 2,
+          "versiculo": 22
+        },
+        {
+          "texto": "Atos 2:22",
+          "livro": "At",
+          "capitulo": 2,
+          "versiculo": 22
+        },
+        {
+          "texto": "1 João 2:18",
+          "livro": "1Jo",
+          "capitulo": 2,
+          "versiculo": 18
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0012",
+      "referencia": "2:4",
+      "capitulo": 2,
+      "versiculos": [
+        4
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 4
+        }
+      ],
+      "titulo": "2:4",
+      "pagina_original": 1578,
+      "remissoes": [],
+      "texto": "se exalta contra todo deus chamado. Esta descrição do homem do pecado ecoa a de pouco \"chifre\" de Daniel ( Dan 7:08. , 20 , 21 ; 8:9-12 ;. cf 11:31 , 36 ) e prenuncia descrição de João da besta do mar (Ap. 13:1-8 ). toma seu lugar no templo de Deus. Alguns concluem a partir deste versículo que o templo em Jerusalém, ainda de pé, quando Paulo escreveu, mas destruído em ANÚNCIO de 70, deve ser reconstruído para o uso de \"o homem do pecado.\" Outros entendem \"templo\" em outro de seus significados do Novo Testamento, como a Igreja ( Ef 2:19-22. ; . 1 Pedro 2:05 ). A referência pode ser uma forma intencionalmente exagerada de falar sobre as aspirações do impostor para poder celestial. Assim como outro protótipo do pecado, o rei da Babilônia queria definir o seu trono nos céus ( Is 14:13. , 14 ;. cf o rei de Tiro, no . Ez 28:2 ), assim o homem da iniqüidade vai se orgulhar de si mesmo como o possuidor de santuário celestial de Deus ( Ap 13:06 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1578,
+        "rotulo_impresso": "2:4"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Dan 7:08",
+          "livro": "Dn",
+          "capitulo": 7,
+          "versiculo": 8
+        },
+        {
+          "texto": "Ap. 13:1",
+          "livro": "Ap",
+          "capitulo": 13,
+          "versiculo": 1
+        },
+        {
+          "texto": "Ef 2:19",
+          "livro": "Ef",
+          "capitulo": 2,
+          "versiculo": 19
+        },
+        {
+          "texto": "1 Pedro 2:05",
+          "livro": "1Pe",
+          "capitulo": 2,
+          "versiculo": 5
+        },
+        {
+          "texto": "Is 14:13",
+          "livro": "Is",
+          "capitulo": 14,
+          "versiculo": 13
+        },
+        {
+          "texto": "Ez 28:2",
+          "livro": "Ez",
+          "capitulo": 28,
+          "versiculo": 2
+        },
+        {
+          "texto": "Ap 13:06",
+          "livro": "Ap",
+          "capitulo": 13,
+          "versiculo": 6
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0013",
+      "referencia": "2:6",
+      "capitulo": 2,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "2:6",
+      "pagina_original": 1578,
+      "remissoes": [],
+      "texto": "A identidade do que é \"cautelar\" o homem do pecado (vv. 6 , 7 ,. cf Ap 20:1-3 ) não é auto-evidente para os leitores de 2 Tessalonicenses. Intérpretes propuseram inúmeras alternativas. O poder de restrição parece ser tanto impessoal (v. 6 , \"o que o detém\") e pessoal (v. 7 , \"aquele que agora o detém\"). Por isso, pode ser uma instituição que também pode ser representado por uma única pessoa, como o Estado romano com o seu imperador, o Estado judeu com o seu líder, ou o ministério universal do evangelho com Paulo como seu ministro-chefe. Qualquer que seja a referência precisa, é claro que por trás do poder de restrição é a vontade de Deus.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1578,
+        "rotulo_impresso": "2:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ap 20:1",
+          "livro": "Ap",
+          "capitulo": 20,
+          "versiculo": 1
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0014",
+      "referencia": "2:7",
+      "capitulo": 2,
+      "versiculos": [
+        7
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 7
+        }
+      ],
+      "titulo": "2:7",
+      "pagina_original": 1579,
+      "remissoes": [],
+      "texto": "já no trabalho. Embora o homem do pecado ainda não apareceu, Paul não vai permitir que seus leitores a baixar a guarda. O mesmo poder satânico que acabará por gerar este enganador profana já estava no trabalho nos dias de Paulo ( 1 João 2:18 ) e é no trabalho em nosso. Porque ele está agora contido, a igreja tem um forte incentivo para levar a cabo a sua missão.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1579,
+        "rotulo_impresso": "2:7"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 João 2:18",
+          "livro": "1Jo",
+          "capitulo": 2,
+          "versiculo": 18
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0015",
+      "referencia": "2:8",
+      "capitulo": 2,
+      "versiculos": [
+        8
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 8
+        }
+      ],
+      "titulo": "2:8",
+      "pagina_original": 1579,
+      "remissoes": [],
+      "texto": "com o sopro de sua boca. A descrição é de Is. 11:04 . Ele reaparece em Ap. 19:15 , 21 , onde está a besta eo falso profeta dele conhecer o seu fim final.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1579,
+        "rotulo_impresso": "2:8"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Is. 11:04",
+          "livro": "Is",
+          "capitulo": 11,
+          "versiculo": 4
+        },
+        {
+          "texto": "Ap. 19:15",
+          "livro": "Ap",
+          "capitulo": 19,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0016",
+      "referencia": "2:9",
+      "capitulo": 2,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "2:9",
+      "pagina_original": 1579,
+      "remissoes": [],
+      "texto": "A vinda de Cristo será precedida pela \"vinda do iníquo.\"",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1579,
+        "rotulo_impresso": "2:9"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2ts-0017",
+      "referencia": "2:13-2:14",
+      "capitulo": 2,
+      "versiculos": [
+        13,
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 2,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "2:13-2:14",
+      "pagina_original": 1579,
+      "remissoes": [],
+      "texto": "Há uma riqueza de instrução nestes dois versículos. Os principais elementos da doutrina bíblica da salvação, eleição, chamada, fé, santificação e glorificação, são apresentados em suas relações mútuas. Há um trabalho harmonioso de todas as três Pessoas da Santíssima Trindade: Deus Pai, escolhendo e chamando, Deus Filho compartilhar Sua glória com o seu povo, e Deus o Espírito Santo dando sua graça santificante ( 1 Pe 1:02. ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1579,
+        "rotulo_impresso": "2:13-2:14"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2ts-0018",
+      "referencia": "2:13",
+      "capitulo": 2,
+      "versiculos": [
+        13
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 13
+        }
+      ],
+      "titulo": "2:13",
+      "pagina_original": 1579,
+      "remissoes": [],
+      "texto": "Mas. Com esta palavra que Paulo começa a assegurar a seus leitores que ele não incluí-los com aqueles que ele tem apenas mencionado em vv. 11 e 12 , que se recusam a amar a verdade e vai ser vítima de fraude. Deus escolheu você. Ver nota 1 Tes. 01:04. Desde o início ( Ef. 1:04 ), Deus escolheulos \"através de\" santificação e acreditando que a verdade, e não \"por causa de\" essas ações. Segundo Paulo, o eleito não pode continuar a viver de uma forma sem Deus depois de serem convertidos.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1579,
+        "rotulo_impresso": "2:13"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Ef. 1:04",
+          "livro": "Ef",
+          "capitulo": 1,
+          "versiculo": 4
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0019",
+      "referencia": "2:14",
+      "capitulo": 2,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "2:14",
+      "pagina_original": 1579,
+      "remissoes": [],
+      "texto": "Para este. Ou seja, para a salvação. ele chamou. On chamado de Deus ver 01:11 ; 1 Ts. 02:12 ; 1 Tm. 06:12 ; nota teológica \"chamada eficaz e de conversão.\" através do nosso evangelho. O evangelho, que diz respeito Filho de Deus ( Rom. 01:03 ), é o meio empregado por Deus para chamar os pecadores para a glória. . obter a glória de nosso Senhor Jesus Cristo Esta é uma outra maneira de falar sobre a salvação para a qual Deus nos chamou ( Rom 8:30. ; . 1 Ts 2:12 ; . 1 Pedro 5:10 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1579,
+        "rotulo_impresso": "2:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom. 01:03",
+          "livro": "Rm",
+          "capitulo": 1,
+          "versiculo": 3
+        },
+        {
+          "texto": "Rom 8:30",
+          "livro": "Rm",
+          "capitulo": 8,
+          "versiculo": 30
+        },
+        {
+          "texto": "1 Pedro 5:10",
+          "livro": "1Pe",
+          "capitulo": 5,
+          "versiculo": 10
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0020",
+      "referencia": "2:15",
+      "capitulo": 2,
+      "versiculos": [
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 2,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "2:15",
+      "pagina_original": 1579,
+      "remissoes": [],
+      "texto": ". espera para as tradições Paulo passou em tradições práticas e doutrinárias oficiais, por palavra e por carta ( Rom 6:17.; 1 Co 11:02. , 23 ; 15:03 ; 2 Tm 1:13. ).carta. Provavelmente 1 Tessalonicenses.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1579,
+        "rotulo_impresso": "2:15"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rom 6:17",
+          "livro": "Rm",
+          "capitulo": 6,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0021",
+      "referencia": "3:1-3:2",
+      "capitulo": 3,
+      "versiculos": [
+        1,
+        2
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 1
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 2
+        }
+      ],
+      "titulo": "3:1-3:2",
+      "pagina_original": 1580,
+      "remissoes": [],
+      "texto": "Paul pede oração para o sucesso do evangelho e para a proteção das pessoas que trazê-lo. Paulo enfrentou perigo físico quase constante durante seus anos de ministério. Este texto, juntamente com Rm. 15:30 ,31 ; 2 Coríntios. 01:11 ;Fp. 1:19 , mostra o quanto ele baseou-se nas orações do povo de Deus para a continuação do seu ministério, se não fosse por sua própria sobrevivência.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1580,
+        "rotulo_impresso": "3:1-3:2"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Rm. 15:30",
+          "livro": "Rm",
+          "capitulo": 15,
+          "versiculo": 30
+        },
+        {
+          "texto": "2 Coríntios. 01:11",
+          "livro": "2Co",
+          "capitulo": 1,
+          "versiculo": 11
+        },
+        {
+          "texto": "Fp. 1:19",
+          "livro": "Fp",
+          "capitulo": 1,
+          "versiculo": 19
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0022",
+      "referencia": "3:3",
+      "capitulo": 3,
+      "versiculos": [
+        3
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 3
+        }
+      ],
+      "titulo": "3:3",
+      "pagina_original": 1580,
+      "remissoes": [],
+      "texto": ". fiel Contrastando com a falta de fé mencionado no versículo anterior é a fidelidade inabalável do nosso Deus imutável ( Malaquias 3:6. ; 1 Co 1:09. ; 10:13 ; 2 Coríntios 1:18. ; Tiago 1: 17 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1580,
+        "rotulo_impresso": "3:3"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Malaquias 3:6",
+          "livro": "Ml",
+          "capitulo": 3,
+          "versiculo": 6
+        },
+        {
+          "texto": "2 Coríntios 1:18",
+          "livro": "2Co",
+          "capitulo": 1,
+          "versiculo": 18
+        },
+        {
+          "texto": "Tiago 1: 17",
+          "livro": "Tg",
+          "capitulo": 1,
+          "versiculo": 17
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0023",
+      "referencia": "3:5",
+      "capitulo": 3,
+      "versiculos": [
+        5
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 5
+        }
+      ],
+      "titulo": "3:5",
+      "pagina_original": 1580,
+      "remissoes": [],
+      "texto": "amor de Deus ... constância de Cristo. Nossos corações devem jornada para estes portos seguros espirituais de meditação; é uma jornada dirigida pelo Senhor.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1580,
+        "rotulo_impresso": "3:5"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2ts-0024",
+      "referencia": "3:6-3:15",
+      "capitulo": 3,
+      "versiculos": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 6
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 7
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 8
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 12
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 13
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 14
+        },
+        {
+          "capitulo": 3,
+          "versiculo": 15
+        }
+      ],
+      "titulo": "3:6-3:15",
+      "pagina_original": 1580,
+      "remissoes": [],
+      "texto": "Ver a Introdução: Características e temas. Paulo toma medidas firmes contra um problema permanente da ociosidade e suas conseqüências (v. 10 ;. cf . 1 Tessalonicenses 4:11 ). Obviamente Paul diz respeito à ofensa tão grave, mas ele trata os infratores como companheiros crentes.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1580,
+        "rotulo_impresso": "3:6-3:15"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Tessalonicenses 4:11",
+          "livro": "1Ts",
+          "capitulo": 4,
+          "versiculo": 11
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0025",
+      "referencia": "3:6",
+      "capitulo": 3,
+      "versiculos": [
+        6
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 6
+        }
+      ],
+      "titulo": "3:6",
+      "pagina_original": 1580,
+      "remissoes": [],
+      "texto": "afastar. Paulo pode ter tido em mente as instruções de Jesus sobre a disciplina da igreja registradas em Matt. 18:15-17 . Ele dá acusações semelhantes em vv. 14 , 15 ; Rom. 16:17 ; 1 Coríntios. 5:9-13 ; 2 Tm.3:1-5 ; Tito 3:10 , 11 .",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1580,
+        "rotulo_impresso": "3:6"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt. 18:15",
+          "livro": "Mt",
+          "capitulo": 18,
+          "versiculo": 15
+        },
+        {
+          "texto": "Rom. 16:17",
+          "livro": "Rm",
+          "capitulo": 16,
+          "versiculo": 17
+        },
+        {
+          "texto": "1 Coríntios. 5:9",
+          "livro": "1Co",
+          "capitulo": 5,
+          "versiculo": 9
+        },
+        {
+          "texto": "Tito 3:10",
+          "livro": "Tt",
+          "capitulo": 3,
+          "versiculo": 10
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0026",
+      "referencia": "3:9",
+      "capitulo": 3,
+      "versiculos": [
+        9
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 9
+        }
+      ],
+      "titulo": "3:9",
+      "pagina_original": 1580,
+      "remissoes": [],
+      "texto": "tem esse direito. Paulo ensina de forma consistente que os que trabalham no evangelho merecem seus salários ( 1 Coríntios. 9:6-18 ). Paul normalmente aceito apoio para o seu ministério, mas quando ele temia seus motivos seriam postas em causa, ou quando (como em Tessalônica), foi necessário um forte exemplo para aqueles que se recusaram a trabalhar, Paul abandonou os seus direitos e não aceitar a compensação.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1580,
+        "rotulo_impresso": "3:9"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Coríntios. 9:6",
+          "livro": "1Co",
+          "capitulo": 9,
+          "versiculo": 6
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0027",
+      "referencia": "3:10",
+      "capitulo": 3,
+      "versiculos": [
+        10
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 10
+        }
+      ],
+      "titulo": "3:10",
+      "pagina_original": 1581,
+      "remissoes": [],
+      "texto": "Aparentemente, o problema da ociosidade tinha aparecido diante de Paulo e seus companheiros deixaram a cidade. Mesmo assim, eles tinham sentiu a necessidade de instar o \"ocioso\" para trabalhar (vv. 6 , 11 ).",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1581,
+        "rotulo_impresso": "3:10"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2ts-0028",
+      "referencia": "3:11",
+      "capitulo": 3,
+      "versiculos": [
+        11
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 11
+        }
+      ],
+      "titulo": "3:11",
+      "pagina_original": 1581,
+      "remissoes": [],
+      "texto": "não ocupado no trabalho, mas intrometidos. Sem qualquer negócio próprio, esses mandriões compareceram ao negócio dos outros.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1581,
+        "rotulo_impresso": "3:11"
+      },
+      "citacoes_validadas": []
+    },
+    {
+      "id": "gen-2ts-0029",
+      "referencia": "3:14",
+      "capitulo": 3,
+      "versiculos": [
+        14
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 14
+        }
+      ],
+      "titulo": "3:14",
+      "pagina_original": 1581,
+      "remissoes": [],
+      "texto": "não tem nada a ver com ele. Veja nota sobre vv. 6-15; \"Igreja Disciplina e Excomunhão\" em Matt. 18:15 . se envergonhar. Isso não é castigo, mas uma tentativa de provocar o arrependimento e, finalmente, a restauração à comunhão na igreja.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1581,
+        "rotulo_impresso": "3:14"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "Matt. 18:15",
+          "livro": "Mt",
+          "capitulo": 18,
+          "versiculo": 15
+        }
+      ]
+    },
+    {
+      "id": "gen-2ts-0030",
+      "referencia": "3:17",
+      "capitulo": 3,
+      "versiculos": [
+        17
+      ],
+      "abrangencia": [
+        {
+          "capitulo": 3,
+          "versiculo": 17
+        }
+      ],
+      "titulo": "3:17",
+      "pagina_original": 1581,
+      "remissoes": [],
+      "texto": "Apesar de Paulo teve a ajuda de secretários, por escrito, as suas cartas, ele costumeiramente escreveu a saudação final ou bênção em sua própria mão. Ele chama a atenção para essa prática, como uma marca de autenticidade da carta, aqui e em 1 Coríntios. 16:21 ; coronel 04:18 . De Gal. 06:11 e Philem. 19 , parece que Paulo escreveu mais do que apenas as frases finais dessas duas letras.",
+      "origem": {
+        "pdf": "biblia-de-estudo-genebra.pdf",
+        "pagina_pdf": 1581,
+        "rotulo_impresso": "3:17"
+      },
+      "citacoes_validadas": [
+        {
+          "texto": "1 Coríntios. 16:21",
+          "livro": "1Co",
+          "capitulo": 16,
+          "versiculo": 21
+        },
+        {
+          "texto": "Gal. 06:11",
+          "livro": "Gl",
+          "capitulo": 6,
+          "versiculo": 11
+        }
+      ]
+    }
+  ],
+  "artigos": [
+    {
+      "id": "genebra-artigo-2ts-001",
+      "titulo": "Chamado eficaz e Conversão",
+      "pagina_original": 1579,
+      "paragrafos": [
+        "\"E chamando ffectual \"é o título do cap. 10 da Confissão de Westminster (1647). O capítulo começa: Todos aqueles que Deus predestinou para a vida, e só esses, Ele é o prazer, no seu tempo determinado e aceito, chamar eficazmente, por sua Palavra e Espírito, para fora daquele estado de pecado e morte em que estão por natureza, para a graça e salvação, por Jesus Cristo; iluminando suas mentes espiritual e salvadora de entender as coisas de Deus, tirando o seu coração de pedra e dando-lhes um coração de carne;renovando as suas vontades, e, pela sua onipotência, determinando-lhes o que é bom e atraindo-os eficazmente a Jesus Cristo: ainda assim, que eles vêm mui livremente, sendo para isso dispostos pela sua graça. O que é descrito aqui é o processo de conversão cristã, envolvendo iluminação, regeneração e transformação da vontade. É uma obra soberana de Deus \"efetivamente\" (isto é, efetivamente) realizada pelo poder do Espírito Santo. A doutrina corresponde ao uso de Paulo da palavra \"chamar\" no sentido de \"levar a fé\", e seu uso de \"chamada\" para significar \"convertido\" ( Rom 1:06. ; 08:28 , 30 ; 9: 24 ; 01:09 1 Coríntios. , 24 , 26 ,07:18 , 21 ; . Gal 1:15 ; . Ef 4:01 , 4 ; . 2 Tessalonicenses 2:14 ). Esta chamada é diferente do convite geral, conforme descrito na explicação de Jesus sobre a parábola do banquete nupcial ( Matt. 22:14 ). O convite geral, externa pode deixar de ser respondida, mas o chamado eficaz é um ato especial de Deus, resultando em regeneração. Ele não pode ser recusado ( João 10:3 , 4 ). O pecado original significa que todos os seres humanos são, por natureza \"morta\", ou não responder a Deus. Através da chamada eficaz, Deus dá vida aos mortos. O chamado externo de Deus à fé em Cristo é comunicada em todos os lugares através da leitura, pregação, e explicando o evangelho. Na chamada interior, eficaz do Espírito Santo ilumina a mente e renova o coração daqueles que Deus escolheu para que o evangelho é aceito como a verdade de Deus, e Deus em Cristo se torna o objeto de amor e carinho. Quando uma vez regenerado e ter a vontade livre para escolher a Deus e para o bem, um pecador se afasta do antigo padrão de vida e recebe Jesus Cristo como Senhor e Salvador, para começar uma nova vida com ele."
+      ]
+    }
+  ],
+  "remissoes": []
+}
